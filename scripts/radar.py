@@ -4,6 +4,7 @@ import json
 import os
 import re
 import tempfile
+import unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -34,17 +35,24 @@ def check_profile(p):
         for k in ("main", "invited"):
             if k in c and type(c[k]) is not bool:
                 raise ValueError("资格应为布尔值")
+        product = c.get("product", "")
+        if not isinstance(product, str) or len(product) > 60 or "@" in product or len(re.sub(r"\D", "", unicodedata.normalize("NFKC", product))) >= 7:
+            raise ValueError("仅填写卡片产品名称，不得填写卡号、手机号或邮箱")
         if not c["bank"] or c["type"] not in ("信用卡", "借记卡"):
             raise ValueError("请检查银行或卡类")
     if re.search(r"\d{7,}", json.dumps(p, ensure_ascii=False)):
         raise ValueError("请勿填写卡号或身份信息")
 
 
+def normalize_product(value):
+    return "".join(unicodedata.normalize("NFKC", value or "").casefold().split())
+
+
 def compatible(c, o):
     return ((o["bank"] == "不限银行卡" or c["bank"] == o["bank"])
             and (not o.get("eligible_banks") or c["bank"] in o["eligible_banks"])
             and (o["type"] == "任意银行卡" or c["type"] == o["type"])
-            and (not o["products"] or not c.get("product") or c["product"] in o["products"])
+            and (not o["products"] or not c.get("product") or normalize_product(c["product"]) in {normalize_product(v) for v in o["products"]})
             and (o["issuer"] == "不限" or not c.get("issuer") or c["issuer"] == o["issuer"])
             and all(not o.get(k) or c.get(k) is not False for k in ("main", "invited")))
 
