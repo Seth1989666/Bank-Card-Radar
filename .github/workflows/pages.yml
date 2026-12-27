@@ -1,0 +1,49 @@
+name: Publish radar experience
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'offers.json'
+      - 'scripts/publish.py'
+      - '.github/workflows/pages.yml'
+  workflow_run:
+    workflows: ["Public offer radar"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: radar-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -B scripts/publish.py
+      - run: |
+          mkdir -p _site/data
+          cp index.html _site/
+          cp data/feed.json data/feed.xml data/scan.json _site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy static public data
+        id: deployment
+        uses: actions/deploy-pages@v4
