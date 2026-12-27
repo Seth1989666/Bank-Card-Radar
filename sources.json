@@ -1,0 +1,170 @@
+[
+  {
+    "bank": "中国工商银行",
+    "domain": "icbc.com.cn",
+    "url": "https://icbc.com.cn/column/1438058474352558110.html",
+    "result": "正文无法访问",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国工商银行",
+    "domain": "icbc.com.cn",
+    "url": "https://www.sh.icbc.com.cn/page/1207983462351855616.html",
+    "result": "正文无法访问",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm",
+    "result": "快捷支付双倍积分",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm",
+    "result": "指定中石油加油站",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国银行",
+    "domain": "boc.cn",
+    "url": "https://www.boc.cn/bcservice/bi2/202511/t20251114_25568422.html",
+    "result": "卓隽系列首年年费",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国银行",
+    "domain": "boc.cn",
+    "url": "https://www.boc.cn/bcservice/bc2/202509/t20250930_25516523.html",
+    "result": "德国发卡，排除",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://m.ccb.com/chn/2026-09/22/article_2026092209025541442.shtml",
+    "result": "北京龙卡新客微信立减金",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "交通银行",
+    "domain": "bankcomm.com",
+    "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20250928094824",
+    "result": "境外指定商户刷卡金",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "交通银行",
+    "domain": "bankcomm.com",
+    "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20260911162233",
+    "result": "11月已结束",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
+    "result": "瑞幸天天好礼",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
+    "result": "微商圈到店",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
+    "result": "微信茶饮与电影",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
+    "result": "支付宝天天减",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "招商银行",
+    "domain": "cmbchina.com",
+    "url": "https://market.cmbchina.com/MPage/online/260630151515932/ctfo.html",
+    "result": "Visa芯片卡境外线下",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中国银联",
+    "domain": "unionpay.com",
+    "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221093226.html",
+    "result": "综合新闻，未分银行",
+    "checked": "2026-12-26"
+  },
+  {
+    "bank": "中信银行",
+    "domain": "ecitic.com",
+    "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中信银行",
+    "domain": "ecitic.com",
+    "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国银行",
+    "domain": "boc.cn",
+    "url": "https://www.boc.cn/bcservice/bi3/",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/bj/faverable/index.shtml",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkxf20261223.htm",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
+    "result": "公开网页，待自动扫描",
+    "checked": "2026-12-27"
+  }
+]

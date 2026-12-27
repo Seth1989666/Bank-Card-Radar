@@ -1,0 +1,110 @@
+{
+  "version": 2,
+  "generated_at": "2026-12-27T23:34:51+08:00",
+  "coverage": {
+    "attempted": 3,
+    "read": 1,
+    "failed_or_unverified": 2,
+    "detail_attempts": 5
+  },
+  "sources": [
+    {
+      "bank": "中国农业银行",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "status": "read",
+      "digest": "da1e0ebd70243c918b2076d9d98e3028a82370acaf86ac271eb9d76e11d83a83",
+      "changed": false,
+      "candidate_count": 5
+    },
+    {
+      "bank": "中国银行",
+      "url": "https://www.boc.cn/bcservice/bi3/",
+      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "status": "robots_or_access_unconfirmed"
+    }
+  ],
+  "leads": [
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261217_495724.html",
+      "title": "携程冰雪季享限定优惠 出游最高立减50元",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:34:51+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "detail_attempted_at": "2026-12-27T23:34:51+08:00",
+      "detail_changed": true,
+      "detail_digest": "2b6e5deded98f0811e53696f3b7866f4de11c782010115b7d17c6570e0a31967",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261203_490849.html",
+      "title": "邮储信用卡领支付宝碰一下6元券包",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:34:51+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "detail_attempted_at": "2026-12-27T23:34:51+08:00",
+      "detail_changed": true,
+      "detail_digest": "4b490f30099d0a8ef88d62b9ac4bce47bda639fbceb97afe2870ef3130d905d7",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
+      "title": "2026年支付宝双12大促 支付“天天减”",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:34:51+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "detail_attempted_at": "2026-12-27T23:34:51+08:00",
+      "detail_changed": true,
+      "detail_digest": "3c5ddd94d5d1ff7ae4170bce1ec1bd0adcbaf1690ed71105838cb85ea236343a",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
+      "title": "中国邮政储蓄银行信用卡中心2026年12月新客开卡礼营销活动方案",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:34:51+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "detail_attempted_at": "2026-12-27T23:34:51+08:00",
+      "detail_changed": true,
+      "detail_digest": "608c8063f1e3258a5eefd3f9ba7d85cc1643a545c6412adc0a400c00fae53197",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
+      "title": "2026年12月-2027年1月邮储银行信用卡支付宝积分抵现活动",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:34:51+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "detail_attempted_at": "2026-12-27T23:34:51+08:00",
+      "detail_changed": true,
+      "detail_digest": "fa776c7b980e64a8b973b75fda1a0849d2e4bf238c7d6ad27a21507f2e89ece5",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:31:39+08:00",
+      "last_seen": "2026-12-27T23:31:39+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/"
+    }
+  ],
+  "notice": "机器发现线索；尚未核验有效期、资格、名额。不可直接当成可领优惠。"
+}

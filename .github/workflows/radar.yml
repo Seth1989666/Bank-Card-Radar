@@ -1,0 +1,32 @@
+name: Public offer radar
+on:
+  schedule:
+    # Beijing 08:17 / 14:17 / 20:17, avoid busy top-of-hour
+    - cron: '17 0,6,12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-radar
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -B -m unittest discover -s scripts -p 'test_*.py'
+      - run: python -B scripts/scan.py
+      - run: python -B scripts/publish.py
+      - name: Commit public scan and dated feed only
+        run: |
+          git config user.name "bank-card-radar[bot]"
+          git config user.email "bank-card-radar[bot]@users.noreply.github.com"
+          git add -- data/scan.json data/feed.json data/feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public radar"
+            git push
+          fi

@@ -1,0 +1,65 @@
+[
+  {
+    "channel": "银行官网",
+    "mode": "public_http",
+    "description": "既有八家银行的活动详情、栏目入口；自动扫描遵循 robots，核验失败单独标记"
+  },
+  {
+    "channel": "银行手机App",
+    "mode": "manual_public_link",
+    "description": "公开分享页可纳入；App登录后专属权益由用户自行核对"
+  },
+  {
+    "channel": "微信公众号",
+    "mode": "manual_public_link",
+    "description": "只纳入作者身份可核验的公开分享链接；不枚举账号或抓私信"
+  },
+  {
+    "channel": "云闪付",
+    "mode": "public_link_discovery",
+    "domain": "unionpay.com",
+    "description": "银联公开活动与银行联名活动；App专属券需手动核实"
+  },
+  {
+    "channel": "支付宝",
+    "mode": "public_link_discovery",
+    "domain": "alipay.com",
+    "description": "支付活动公开规则与银行合作活动；不访问账号"
+  },
+  {
+    "channel": "微信支付",
+    "mode": "public_link_discovery",
+    "domain": "pay.weixin.qq.com",
+    "description": "支付活动公开规则；不读取聊天和支付记录"
+  },
+  {
+    "channel": "淘宝",
+    "mode": "public_link_discovery",
+    "domain": "taobao.com",
+    "description": "淘宝及银行公开支付活动，非个性化券"
+  },
+  {
+    "channel": "京东",
+    "mode": "public_link_discovery",
+    "domain": "jd.com",
+    "description": "京东及银行公开支付活动"
+  },
+  {
+    "channel": "拼多多",
+    "mode": "public_link_discovery",
+    "domain": "pinduoduo.com",
+    "description": "公开支付活动；没有确认的可扫描栏目时不报已覆盖"
+  },
+  {
+    "channel": "得物",
+    "mode": "public_link_discovery",
+    "domain": "dewu.com",
+    "description": "公开支付活动；没有确认的可扫描栏目时不报已覆盖"
+  },
+  {
+    "channel": "美团",
+    "mode": "public_link_discovery",
+    "domain": "meituan.com",
+    "description": "公开联名卡及支付规则"
+  }
+]

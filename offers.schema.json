@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "bank",
+      "title",
+      "type",
+      "products",
+      "region",
+      "exclude",
+      "issuer",
+      "start",
+      "end",
+      "category",
+      "action",
+      "threshold",
+      "benefit",
+      "channel",
+      "quota",
+      "conditions",
+      "url",
+      "checked_at",
+      "source",
+      "eligibility"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "bank": {
+        "enum": [
+          "中信银行",
+          "中国农业银行",
+          "中国工商银行",
+          "中国建设银行",
+          "中国邮政储蓄银行",
+          "中国银行",
+          "交通银行",
+          "招商银行",
+          "不限银行卡"
+        ]
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "type": {
+        "enum": [
+          "借记卡",
+          "信用卡",
+          "任意银行卡"
+        ]
+      },
+      "products": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "region": {
+        "type": "string",
+        "minLength": 1
+      },
+      "exclude": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "issuer": {
+        "type": "string",
+        "minLength": 1
+      },
+      "start": {
+        "type": "string",
+        "format": "date"
+      },
+      "end": {
+        "type": "string",
+        "format": "date"
+      },
+      "category": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "minItems": 1
+      },
+      "action": {
+        "enum": [
+          "报名",
+          "领券",
+          "购买",
+          "自动",
+          "直接支付"
+        ]
+      },
+      "threshold": {
+        "type": "string",
+        "minLength": 1
+      },
+      "benefit": {
+        "type": "string",
+        "minLength": 1
+      },
+      "channel": {
+        "type": "string",
+        "minLength": 1
+      },
+      "quota": {
+        "type": "string",
+        "minLength": 1
+      },
+      "conditions": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://"
+      },
+      "checked_at": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "eligibility": {
+        "type": "string",
+        "minLength": 1
+      },
+      "main": {
+        "type": "boolean"
+      },
+      "invited": {
+        "type": "boolean"
+      },
+      "kind": {
+        "enum": [
+          "existing_card",
+          "opening_offer"
+        ]
+      },
+      "application_end": {
+        "type": "string",
+        "format": "date"
+      },
+      "redemption_note": {
+        "type": "string"
+      },
+      "platforms": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "publisher": {
+        "type": "string"
+      },
+      "eligible_banks": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

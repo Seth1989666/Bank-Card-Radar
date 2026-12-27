@@ -1,0 +1,35 @@
+{
+  "province": "浙江",
+  "city": "杭州",
+  "categories": [
+    "餐饮",
+    "网购",
+    "跨境",
+    "出行"
+  ],
+  "cards": [
+    {
+      "bank": "中国邮政储蓄银行",
+      "type": "借记卡"
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "type": "信用卡"
+    },
+    {
+      "bank": "交通银行",
+      "type": "信用卡",
+      "main": true,
+      "invited": false
+    },
+    {
+      "bank": "中国农业银行",
+      "type": "信用卡",
+      "product": "62开头信用卡",
+      "main": true
+    }
+  ],
+  "claimed": [],
+  "ineligible": [],
+  "registered": []
+}

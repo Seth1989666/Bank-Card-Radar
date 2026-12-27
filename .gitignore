@@ -1,0 +1,7 @@
+profile.json
+state.json
+*.log
+.env*
+__pycache__/
+.venv/
+private/
