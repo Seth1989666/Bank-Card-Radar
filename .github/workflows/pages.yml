@@ -5,6 +5,11 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'push-ui.js'
+      - 'push-config.js'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
       - 'offers.json'
       - 'scripts/publish.py'
       - '.github/workflows/pages.yml'
@@ -38,7 +43,7 @@ jobs:
       - run: python -B scripts/publish.py
       - run: |
           mkdir -p _site/data
-          cp index.html _site/
+          cp index.html push-ui.js push-config.js sw.js manifest.webmanifest icon.svg _site/
           cp data/feed.json data/feed.xml data/scan.json _site/data/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

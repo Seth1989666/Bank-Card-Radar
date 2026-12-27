@@ -1,0 +1,16 @@
+name = "bank-card-radar-push"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-27"
+compatibility_flags = ["nodejs_compat"]
+[vars]
+SITE_ORIGIN = "https://seth1989666.github.io"
+SITE_URL = "https://seth1989666.github.io/Bank-Card-Radar/"
+OFFER_URL = "https://raw.githubusercontent.com/Seth1989666/Bank-Card-Radar/main/offers.json"
+VAPID_SUBJECT = "https://seth1989666.github.io/Bank-Card-Radar/"
+PILOT_LIMIT = "25"
+[triggers]
+crons = ["45 1 * * *"]
+[[d1_databases]]
+binding = "DB"
+database_name = "bank-card-radar-push"
+database_id = "REPLACE_WITH_YOUR_D1_ID"

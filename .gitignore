@@ -5,3 +5,8 @@ state.json
 __pycache__/
 .venv/
 private/
+
+node_modules/
+push/wrangler.toml
+push/.wrangler/
+.dev.vars*
