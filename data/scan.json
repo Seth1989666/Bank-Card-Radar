@@ -1,23 +1,152 @@
 {
   "version": 2,
-  "generated_at": "2026-12-27T23:34:51+08:00",
+  "generated_at": "2026-12-27T23:42:30+08:00",
   "coverage": {
-    "attempted": 3,
-    "read": 1,
-    "failed_or_unverified": 2,
-    "detail_attempts": 5
+    "attempted": 24,
+    "read": 13,
+    "failed_or_unverified": 11,
+    "detail_attempts": 8
   },
   "sources": [
     {
+      "bank": "中国工商银行",
+      "url": "https://icbc.com.cn/column/1438058474352558110.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国工商银行",
+      "url": "https://www.sh.icbc.com.cn/page/1207983462351855616.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "8e5b9e42d04e9d317f842ec7e0be2f291242ee857e422de318cb77f3b63a9306",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
       "bank": "中国农业银行",
-      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
-      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "3090c20aa3f0ff769ee5fcb6bf90ccbb75cdbb315df9f3783f457ad0f4b408fc",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国农业银行",
+      "url": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "3bbe69038b82d810181907a27187abfeffb79379347ec821cc598ba0e90f6fdd",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国银行",
+      "url": "https://www.boc.cn/bcservice/bi2/202511/t20251114_25568422.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国银行",
+      "url": "https://www.boc.cn/bcservice/bc2/202509/t20250930_25516523.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国建设银行",
+      "url": "https://m.ccb.com/chn/2026-09/22/article_2026092209025541442.shtml",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "交通银行",
+      "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20250928094824",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "交通银行",
+      "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20260911162233",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
       "status": "robots_or_access_unconfirmed"
     },
     {
       "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "a33ae760d4184ba898ad6f837a7ade06cacd8b21c6d7fc380479f8cc4c370621",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "735902e4d9460adb0ef48c4afcafd0e5e6344cd96861cfc2cd8f6af2340ee905",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "3a6d4247e0ce9ef43adb6c097d29e74df563e1af20f8f022239d4ce8482bef78",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "3c5ddd94d5d1ff7ae4170bce1ec1bd0adcbaf1690ed71105838cb85ea236343a",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "招商银行",
+      "url": "https://market.cmbchina.com/MPage/online/260630151515932/ctfo.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国银联",
+      "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221093226.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "ef02b06f7df1bbe7b69afde181412e2529c3d1d0a5f51040b2aa6ff6939c7946",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中信银行",
+      "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中信银行",
+      "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国农业银行",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "e7a446d09e5c6660cea47914e2a58d92fe1d1202aa7f8ade6750b9d0e1ff4ec6",
+      "changed": true,
+      "candidate_count": 13
+    },
+    {
+      "bank": "中国邮政储蓄银行",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
-      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
       "status": "read",
       "digest": "da1e0ebd70243c918b2076d9d98e3028a82370acaf86ac271eb9d76e11d83a83",
       "changed": false,
@@ -26,18 +155,78 @@
     {
       "bank": "中国银行",
       "url": "https://www.boc.cn/bcservice/bi3/",
-      "attempted_at": "2026-12-27T23:34:51+08:00",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
       "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国建设银行",
+      "url": "https://www3.ccb.com/chn/bj/faverable/index.shtml",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "robots_or_access_unconfirmed"
+    },
+    {
+      "bank": "中国农业银行",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkxf20261223.htm",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "2adee5a394cc524c43789040abe7b26d6245a35bd0bb51ebfc065d3f5ad98870",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "fa776c7b980e64a8b973b75fda1a0849d2e4bf238c7d6ad27a21507f2e89ece5",
+      "changed": true,
+      "candidate_count": 0
+    },
+    {
+      "bank": "中国邮政储蓄银行",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
+      "attempted_at": "2026-12-27T23:42:30+08:00",
+      "status": "read",
+      "digest": "608c8063f1e3258a5eefd3f9ba7d85cc1643a545c6412adc0a400c00fae53197",
+      "changed": true,
+      "candidate_count": 0
     }
   ],
   "leads": [
+    {
+      "url": "https://www.sh.icbc.com.cn/page/1207983462351855616.html",
+      "title": "中国工商银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国工商银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.sh.icbc.com.cn/page/1207983462351855616.html"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html"
+    },
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261217_495724.html",
       "title": "携程冰雪季享限定优惠 出游最高立减50元",
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-27T23:34:51+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -50,7 +239,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-27T23:34:51+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -63,7 +252,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-27T23:34:51+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -72,12 +261,12 @@
     },
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
-      "title": "中国邮政储蓄银行信用卡中心2026年12月新客开卡礼营销活动方案",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-27T23:34:51+08:00",
-      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
       "detail_digest": "608c8063f1e3258a5eefd3f9ba7d85cc1643a545c6412adc0a400c00fae53197",
@@ -85,16 +274,210 @@
     },
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
-      "title": "2026年12月-2027年1月邮储银行信用卡支付宝积分抵现活动",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-27T23:34:51+08:00",
-      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
       "detail_digest": "fa776c7b980e64a8b973b75fda1a0849d2e4bf238c7d6ad27a21507f2e89ece5",
       "detail_status": "read"
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
+      "title": "中国邮政储蓄银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html"
+    },
+    {
+      "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm",
+      "title": "中国农业银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm"
+    },
+    {
+      "url": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm",
+      "title": "中国农业银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yyzxxffx20261222.htm",
+      "title": "邀约客户专享消费返现活动（2027年一季度）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "b698b3fce20d7a16cdf9b50063078b8d856cc35ae1cd1cf3f27c2e3bb6b8d5d7",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yykhxfwbjf20261222.htm",
+      "title": "邀约客户线上消费五倍积分（2027年一季度）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ylsjpjn20261223.htm",
+      "title": "银联手机Pay境内消费1%返现（哇宝年货节）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "c8ff921675a68e4b95463f478bbbf156a427769b2a76ea893fd4d4c14266ce36",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xyksqqb20261222.htm",
+      "title": "农行信用卡省钱券包活动（12月）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xsxfjflj20261224.htm",
+      "title": "2027年线上消费积分累计活动",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "cbb8260e8e49f37c7daf5ead64fc2acb21f26014ba8395f40837e5381b6c2c0a",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkxf20261223.htm",
+      "title": "中国农业银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkxf20261223.htm"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkjhl20261223.htm",
+      "title": "美团联名信用卡新客激活礼活动（2027年一季度）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "d9a26ef08082dd048dd5922c48f3ae6e9a5b5ee1c29a3303dc2edc9055927e66",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/tzzzsxf20261225.htm",
+      "title": "邀约专享-透支转账手续费享优惠(2027年1月)",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "9613307fb18440c654d8ddfaf9cfa4e94bb165f6c94f009f3baaa35d449ee681",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ttfx20261223.htm",
+      "title": "天天返现（2027年一季度）",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "f8882e9cb674dca6410e999eed30f597b789dc181440cb5f4e258bf5f936324c",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/sjlj20261223.htm",
+      "title": "美团联名信用卡美团支付随机立减(2027年一季度)",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "eecee802780604edf60e43bc1b16a052276d69d44553266f0eaa13bf43bc1391",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/lfyxfdbfx20261217.htm",
+      "title": "乐分易2027年1月消费达标返现",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/hdldhg20261221.htm",
+      "title": "海底捞等火锅品牌单笔满166元立减20-66元",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/fqmj20261223.htm",
+      "title": "美团联名信用卡美团支付分期满减(2027年一季度)",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "detail_attempted_at": "2026-12-27T23:42:30+08:00",
+      "detail_changed": true,
+      "detail_digest": "b72cce057fba236bdbe07958523f5258db4d519cede8e1c6f8cbe820e162c68b",
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
+      "title": "中国农业银行：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国农业银行",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/"
+    },
+    {
+      "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221093226.html",
+      "title": "中国银联：活动页首次读取或内容变化",
+      "bank_or_publisher": "中国银联",
+      "status": "unverified",
+      "first_seen": "2026-12-27T23:42:30+08:00",
+      "last_seen": "2026-12-27T23:42:30+08:00",
+      "source_index": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221093226.html"
     },
     {
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",

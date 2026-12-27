@@ -1,11 +1,11 @@
 {
   "version": 2,
-  "generated_at": "2026-12-27T23:35:18.363574+08:00",
+  "generated_at": "2026-12-27T23:43:25.479860+08:00",
   "scan": {
-    "attempted": 3,
-    "read": 1,
-    "failed_or_unverified": 2,
-    "detail_attempts": 5
+    "attempted": 24,
+    "read": 13,
+    "failed_or_unverified": 11,
+    "detail_attempts": 8
   },
   "offers": [
     {
