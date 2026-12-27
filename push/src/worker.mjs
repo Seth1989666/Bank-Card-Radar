@@ -50,7 +50,7 @@ export async function runDaily(env){
  const now=new Date().toISOString(),d=today();
  await env.DB.prepare('DELETE FROM subscriptions WHERE expires_at<=?').bind(now).run();
  const r=await fetch(env.OFFER_URL,{redirect:'error',signal:AbortSignal.timeout(12000)});
- if(!r.ok)throw Error('public feed unavailable');const offers=await r.json();if(!Array.isArray(offers))throw Error('public feed invalid');
+ if(!r.ok)throw Error('public feed unavailable');const data=await r.json();const offers=Array.isArray(data)?data:data.offers;if(!Array.isArray(offers))throw Error('public feed invalid');
  const rows=(await env.DB.prepare('SELECT * FROM subscriptions LIMIT 25').all()).results||[];
  let accepted=0,eligible=0,failed=0;
  for(const row of rows){

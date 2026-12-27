@@ -2,8 +2,8 @@ import webpush from 'web-push';
 export const normal=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'');
 export const today=(d=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 const clean=s=>typeof s==='string'&&s.length<=60&&s.normalize('NFKC').replace(/\D/g,'').length<7&&!s.includes('@')&&!/[\x00-\x1f]/.test(s);
-const bankset = new Set(['中国工商银行','中国农业银行','中国银行','中国建设银行','交通银行','中国邮政储蓄银行','招商银行','中信银行']);
-const categorySet=new Set(['餐饮','娱乐','购物','商超','网购','出行','跨境','积分','年费','开卡']);
+const bankset = new Set(["中国邮政储蓄银行","中国农业银行","中信银行","中国工商银行","中国建设银行","中国银行","招商银行","交通银行","上海浦东发展银行","杭州银行","北京农村商业银行","华夏银行","渤海银行","中国光大银行","中国民生银行","平安银行","广发银行","恒丰银行","浙商银行","北京银行","宁波银行","兴业银行"]);
+const categorySet=new Set(['餐饮','娱乐','购物','商超','网购','出行','跨境','积分','年费','开卡','旅游','生活缴费']);
 const provinceSet=new Set(['北京','上海','天津','重庆','河北','山西','辽宁','吉林','黑龙江','江苏','浙江','安徽','福建','江西','山东','河南','湖北','湖南','广东','海南','四川','贵州','云南','陕西','甘肃','青海','内蒙古','广西','西藏','宁夏','新疆']);
 export function profile(p){
  if(!p||!Array.isArray(p.cards)||p.cards.length<1||p.cards.length>20)throw Error('cards');
@@ -38,7 +38,7 @@ async function dataKey(secret){const k=unb64(secret||'');if(k.length!==32)throw 
 export async function seal(value,secret,id){const iv=crypto.getRandomValues(new Uint8Array(12)),key=await dataKey(secret);const body=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:new TextEncoder().encode(id)},key,new TextEncoder().encode(JSON.stringify(value)));return b64(iv)+'.'+b64(body)}
 export async function open(envelope,secret,id){const [a,b]=envelope.split('.');const body=await crypto.subtle.decrypt({name:'AES-GCM',iv:unb64(a),additionalData:new TextEncoder().encode(id)},await dataKey(secret),unb64(b));return JSON.parse(new TextDecoder().decode(body))}
 export function matches(o,p,d){
- if(!o||!o.checked_at||!o.start||!o.end||o.start>d||o.end<d||today(new Date(o.checked_at))!==d)return false;
+ if(!o||o.review_required||o.excluded_product_ids?.length||o.card_requirement||o.network||o.cities?.length||o.main||o.invited||(o.status&&o.status!=="verified_today")||!o.checked_at||!o.start||!o.end||o.start>d||o.end<d||today(new Date(o.checked_at))!==d)return false;
  if(o.region!=='全国'&&o.region!==p.province&&!(o.region==='境外'&&p.categories.includes('跨境')))return false;
  if((o.exclude||[]).includes(p.province)||p.categories.length&&!p.categories.some(c=>(o.category||[]).includes(c)))return false;
  if(o.kind==='opening_offer')return p.watch_opening.includes(o.bank);
@@ -49,11 +49,11 @@ export async function dailyCandidates(offers,p,d,seen){
  for(const o of offers){
   if(!matches(o,p,d))continue;
   // Never assume a new coupon is free or an invited/unknown card is eligible.
-  const fingerprint=(await hash(JSON.stringify([o.id,o.title,o.start,o.end,o.products,o.threshold,o.benefit,o.conditions,o.channel]))).slice(0,16);
+  const fingerprint=(await hash(JSON.stringify([o.id,o.title,o.start,o.end,o.products,o.threshold,o.benefit,o.conditions,o.channel,o.quota,o.region,o.exclude,o.action,o.issuer]))).slice(0,16);
   const k=o.id+':'+fingerprint;
   const near=(Date.parse(o.end)-Date.parse(d))/86400000<=3;
   const reason=(!prev.has(k))?'new':near&&!prev.has(k+':expiring')?'expiring':'';
-  if(reason){next.push({o,k,near,reason});}
+  if(reason&&!next.some(x=>x.k===k)){next.push({o,k,near,reason});}
  }
  next.sort((a,b)=>a.o.end.localeCompare(b.o.end)||a.k.localeCompare(b.k));
  const limited=next.slice(0,10);

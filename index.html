@@ -1,28 +1,156 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>银行卡权益雷达</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#12382d"><style>
-:root{font-family:system-ui,-apple-system,sans-serif;color:#18302b;background:#f1f7f3}body{max-width:920px;margin:0 auto;padding:25px}header{background:#12382d;color:#fff;padding:26px;border-radius:22px}h1{margin:0 0 8px;font-size:30px}p{line-height:1.65;margin:8px 0}section{background:#fff;border-radius:16px;margin:16px 0;padding:20px}button,select,input[type=text]{padding:10px;border:1px solid #b3c9bf;border-radius:9px;font-size:15px;margin:4px}button{background:#16634a;color:#fff;cursor:pointer;border:0}button.secondary{background:#e1eee7;color:#234d3c}.muted{font-size:13px;color:#60776b}.card{border-top:1px solid #dce6df;padding:15px 0}a{color:#14664c}label{display:inline-flex;align-items:center;margin:4px 10px 4px 0}.pill{font-size:12px;padding:4px 9px;background:#e2eee6;border-radius:20px}div.filters{display:flex;flex-wrap:wrap} .warning{background:#fff4db;color:#805521;padding:12px;border-radius:10px} strong{font-size:17px}#status{margin:8px 0}
-</style></head><body><header><h1>银行卡权益雷达</h1><p>一次选卡，按需发现公开优惠。没有账户、没有卡号、没有返佣。</p><div class="pill" style="display:inline-block;color:#19382c">本地筛选 · 公开数据 · 可选匿名订阅</div></header>
-<section><h2>1. 选择你持有的卡</h2><div class="filters"><select id="bank" aria-label="银行"></select><select id="type" aria-label="卡类别"><option>信用卡</option><option>借记卡</option></select><input type="text" id="product" list="products" maxlength="60" autocomplete="off" placeholder="卡种：可搜索或手动填写" aria-label="卡片名称（可选）"><datalist id="products"></datalist><button id="add">添加</button></div><div id="card-error" role="alert" style="color:#a22323"></div><div id="cards"></div><p class="muted">填写银行卡产品名称即可，例如“工银环球旅行信用卡”。没有收录也可以添加；不需要卡号、身份证、手机号，卡种仍由公开规则核验。</p><h3>地区（可选）</h3><select id="province" aria-label="省级地区"><option value="">仅看全国活动</option></select><p class="muted">首版支持全国和省级筛选；城市、发卡地和商户范围仍须核对。</p><h3>关注的场景</h3><div id="categories"></div><label><input type="checkbox" id="newcard"> 另外关注所选银行的开卡礼（默认关闭，不推荐为赠品额外办卡）</label><p><button id="export">导出本地 AI 配置</button><button class="secondary" id="clear">清空本机配置</button></p><p class="muted">默认配置仅保存在当前浏览器；若主动开启网页订阅，才会发送最小必要配置。导出后请仅交给信任的 AI，不要上传 GitHub。</p></section>
-<section><h2>2. 开启每日提醒</h2><h3>网页推送（匿名订阅试运行）</h3><p class="muted">无需注册；仅在你确认后，将设备通知地址与所选银行、卡片名称、地区、场景加密存储，90天自动过期，可随时取消删除。没有新权益则不推送。iPhone/iPad 需要先把此网页添加到主屏幕。</p><label><input type="checkbox" id="push-consent"> 我同意匿名网页订阅所需的最小数据处理</label><p><button id="push-enable" disabled>开启每日网页提醒</button><button class="secondary" id="push-test" disabled>发送测试通知</button><button class="secondary" id="push-cancel" disabled>取消并删除订阅</button></p><div id="push-status" role="status" class="muted">检查推送服务…</div><h3>个人 AI 提醒</h3><p class="muted">卡种仍仅留在本地和你选择的 AI；复制专属指令，打开自己的 AI，一次确认定时任务即可。</p><label><input type="checkbox" id="ai-chosen"> 我选择个人 AI 渠道（不要重复开网页提醒）</label><p><button id="ai-copy">复制我的 AI 每日提醒指令</button> <a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">打开 ChatGPT</a></p><div id="ai-status" role="status" class="muted"></div><textarea id="ai-prompt" readonly hidden rows="8" style="width:100%;box-sizing:border-box" aria-label="专属AI提醒指令"></textarea></section><section><h2>3. 匹配权益</h2><div id="status" role="status">正在读取公开数据…</div><div id="results"></div></section><section><h2>4. 公开来源扫描状态</h2><div id="scan"></div><p class="muted">扫描线索未经资格和实际库存确认，不计作已核验优惠。银行 App 和支付平台专属券无法自动保证获取。</p></section>
-<script>
-'use strict';
-const $=x=>document.getElementById(x), key='bank-card-radar-local-v2', categories=['餐饮','娱乐','购物','商超','网购','出行','跨境','积分','年费','开卡'];
-const banks=['中国工商银行','中国农业银行','中国银行','中国建设银行','交通银行','中国邮政储蓄银行','招商银行','中信银行'];
-const provinces=['北京','上海','天津','重庆','河北','山西','辽宁','吉林','黑龙江','江苏','浙江','安徽','福建','江西','山东','河南','湖北','湖南','广东','海南','四川','贵州','云南','陕西','甘肃','青海','内蒙古','广西','西藏','宁夏','新疆'];
-let p={province:'',city:'',categories:[],cards:[],claimed:[],ineligible:[],registered:[],watch_opening:[]}, data=null;
-try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&Array.isArray(saved.cards))p=saved;}catch{}
-function opt(el,v,t=v){const o=document.createElement('option');o.value=v;o.textContent=t;el.append(o);}
-function el(tag,txt,cls){const x=document.createElement(tag);x.textContent=txt;if(cls)x.className=cls;return x}
-function save(){try{localStorage.setItem(key,JSON.stringify(p))}catch{}render()}
-function normalizeProduct(v){return String(v||'').normalize('NFKC').toLowerCase().replace(/\s+/g,'')}
-function productChoices(){ $('products').replaceChildren(); const products=new Set((data?.offers||[]).filter(o=>o.bank===$('bank').value&&o.type===$('type').value).flatMap(o=>o.products||[])); if($('type').value==='信用卡'&&$('bank').value==='中信银行')products.add('i 白金信用卡');if($('type').value==='信用卡'&&$('bank').value==='中国建设银行')products.add('建行生活卡银联 PLUS');[...products].sort().forEach(x=>opt($('products'),x));}
-banks.forEach(x=>opt($('bank'),x));provinces.forEach(x=>opt($('province'),x));$('province').value=p.province||'';$('province').onchange=()=>{p.province=$('province').value;save()};
-$('bank').onchange=$('type').onchange=()=>{$('product').value='';$('card-error').textContent='';productChoices()};
-for(const c of categories){let label=el('label',''),input=document.createElement('input');input.type='checkbox';input.checked=p.categories.includes(c);input.onchange=()=>{p.categories=input.checked?[...new Set([...p.categories,c])]:p.categories.filter(x=>x!==c);save()};label.append(input,document.createTextNode(c));$('categories').append(label)}
-$('newcard').checked=(p.watch_opening||[]).length>0;$('newcard').onchange=()=>{p.watch_opening=$('newcard').checked?[...new Set(p.cards.map(x=>x.bank))]:[];save()};
-$('add').onclick=()=>{let c={bank:$('bank').value,type:$('type').value};let name=$('product').value.trim().normalize('NFKC');$('card-error').textContent='';if(name.replace(/\D/g,'').length>=7||name.includes('@')){$('card-error').textContent='只填写卡片产品名称，请不要输入银行卡号、手机号或邮箱。';return;}if(name)c.product=name;if(!p.cards.some(x=>x.bank===c.bank&&x.type===c.type&&normalizeProduct(x.product)===normalizeProduct(c.product)))p.cards.push(c);$('product').value='';if($('newcard').checked)p.watch_opening=[...new Set(p.cards.map(x=>x.bank))];save()};
-$('clear').onclick=()=>{try{localStorage.removeItem(key)}catch{}location.reload()};
-$('export').onclick=()=>{let a=document.createElement('a');let u=URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:'application/json'}));a.href=u;a.download='profile.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
-function beijingDay(d=new Date()){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
-function render(){let out=$('cards');out.replaceChildren();p.cards.forEach((c,i)=>{let b=el('button',c.bank+' '+c.type+(c.product?' · '+c.product:'')+' ×','secondary');b.onclick=()=>{p.cards.splice(i,1);if($('newcard').checked)p.watch_opening=[...new Set(p.cards.map(x=>x.bank))];save()};out.append(b)});if(!data)return;let d=beijingDay(),res=$('results');res.replaceChildren();let visible=0;for(const o of data.offers){if(o.end<d||p.claimed.includes(o.id)||p.ineligible.includes(o.id))continue;if(o.region!=='全国'&&o.region!==p.province)continue;if((o.exclude||[]).includes(p.province))continue;if(p.categories.length&&!p.categories.some(c=>o.category.includes(c)))continue;let match=o.kind==='opening_offer'?(p.watch_opening||[]).includes(o.bank):p.cards.some(c=>(o.bank==='不限银行卡'||c.bank===o.bank)&&(!o.eligible_banks?.length||o.eligible_banks.includes(c.bank))&&(o.type==='任意银行卡'||c.type===o.type)&&(!o.products.length||!c.product||o.products.some(v=>normalizeProduct(v)===normalizeProduct(c.product))));if(!match)continue;visible++;let state=beijingDay(new Date(o.checked_at))!==d?'待重新核验':o.start>d?'即将开始':'当日已核验公开规则';let div=el('div','','card');div.append(el('span',o.bank+' · '+state,'pill'),el('p',o.title),el('strong',o.benefit),el('p','门槛：'+o.threshold),el('p','适用：'+o.channel),el('p','条件：'+o.conditions),el('p','活动截止：'+o.end+'；核验：'+o.checked_at,'muted'));let a=el('a','查看官方规则（外部网站）');if(o.url.startsWith('https://')){a.href=o.url;a.target='_blank';a.rel='noopener noreferrer';div.append(a)}res.append(div)}$('status').textContent=visible?'匹配 '+visible+' 条候选；待核验、未开始的活动不应直接提醒。':'暂无符合筛选的候选。选卡后再查看。';}
-fetch('data/feed.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{data=x;productChoices();render();$('scan').textContent=x.scan?'最近扫描：'+x.scan.attempted+' 个来源，'+x.scan.read+' 个读到正文，'+x.scan.failed_or_unverified+' 个未确认。更新 '+x.generated_at:'尚无自动扫描记录。'}).catch(()=>{$('status').textContent='无法载入公开数据，请通过项目网页或本地静态服务打开。'});
-</script><script src="push-config.js"></script><script src="push-ui.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="免注册查询银行信用卡、借记卡与支付平台公开优惠。对照门槛、领取路径、到期日和官方公告，也可以只看自己关注的银行卡。">
+  <title>银行卡权益雷达 · 发现优惠</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" href="data/feed.xml" title="当日核验权益">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="stylesheet" href="web/style.css">
+  <script src="push-config.js" defer></script>
+  <script type="module" src="web/app.mjs"></script>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#discover"><img src="icon.svg" width="36" height="36" alt="">银行卡权益雷达</a>
+    <nav aria-label="主导航">
+      <a href="#discover">发现优惠</a>
+      <a href="#catalog">银行卡库</a>
+      <a href="#mine">我的权益<span id="card-count"></span></a>
+      <a href="#coverage">数据覆盖</a>
+    </nav>
+    <a href="#alerts" class="button tint"><i data-icon="bell"></i>提醒设置</a>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>请开启 JavaScript 以浏览和筛选活动，或查看 <a href="data/feed.json">公开权益目录</a>。</noscript>
+  <div id="warning" role="alert" hidden></div>
+  <section id="discover">
+    <div class="hero">
+      <h1>今天刷哪张卡<span>？</span></h1>
+      <form role="search" id="search">
+        <i data-icon="search"></i>
+        <input id="query" type="search" maxlength="60" placeholder="搜银行、商户、平台或优惠" aria-label="搜索优惠" autocomplete="off">
+        <button class="primary">搜索</button>
+      </form>
+      <div id="hot"><span>热门搜索</span></div>
+    </div>
+    <div class="tools">
+      <div id="tabs" class="tabs" aria-label="优惠分类">
+        <button data-tab="all" class="active">全部优惠</button>
+        <button data-tab="new"><i data-icon="flash"></i>近期新增</button>
+        <button data-tab="expiring"><i data-icon="clock"></i>即将到期</button>
+        <button data-tab="year"><i data-icon="calendar"></i>跨年权益</button>
+        <button data-tab="saved"><i data-icon="save"></i>已收藏</button>
+      </div>
+      <label class="switch"><input type="checkbox" id="mine-only"><span></span>只看我的</label>
+    </div>
+    <div class="filters">
+      <button id="filter-toggle" aria-expanded="false" aria-controls="filter-list"><i data-icon="sliders"></i>筛选</button>
+      <div id="filter-list"></div>
+      <select id="status" aria-label="核验状态"></select>
+      <button id="reset" class="quiet"><i data-icon="undo"></i>重置</button>
+    </div>
+    <div class="between sortbar">
+      <div id="count" role="status">正在加载公开优惠…</div>
+      <select id="sort" aria-label="优惠排序">
+        <option value="">综合推荐</option><option value="checked">最近核验</option>
+        <option value="end">最早到期</option><option value="start">最新开始</option>
+      </select>
+    </div>
+    <div id="results" class="grid"></div>
+    <button id="more" class="outline more" hidden>查看更多优惠</button>
+  </section>
+  <section id="catalog" hidden>
+    <div class="title"><h1>银行卡库</h1><p id="catalog-meta"></p></div>
+    <div class="panel">
+      <div class="tabs" id="catalog-tabs"><button data-mode="cards" class="active">官方卡种</button><button data-mode="banks">银行目录</button></div>
+      <div class="row catalog-fields">
+        <input type="search" id="catalog-search" placeholder="搜索银行、卡名或别名" aria-label="搜索银行卡库" autocomplete="off" maxlength="60">
+        <select id="bank" aria-label="筛选银行"></select>
+        <select id="card-type" aria-label="筛选卡类"><option value="">所有卡类</option><option>信用卡</option><option>借记卡</option></select>
+        <select id="bank-group" aria-label="银行类型" hidden></select>
+        <button id="catalog-reset" class="quiet">清除筛选</button>
+      </div>
+      <div class="between small"><span id="catalog-count" role="status"></span><a href="#mine">管理已选卡片 →</a></div>
+      <div id="catalog-list"></div>
+      <button id="catalog-more" class="outline more" hidden>加载更多</button>
+      <p class="small">没有找到卡种？<a target="_blank" rel="noopener noreferrer" href="https://github.com/Seth1989666/Bank-Card-Radar/issues/new?title=建议收录银行卡产品&amp;body=请只附官方产品名称和银行公开链接。请勿提供个人信息或截图。">反馈暂未收录的产品 ↗</a>（GitHub 公开反馈，只提供产品名称与官网链接）。反馈不会用于权益匹配。</p>
+    </div>
+  </section>
+  <section id="mine" hidden>
+    <div class="title"><h1>我的权益</h1><p>选卡和关注条件仅保存在当前浏览器。无需卡号、身份信息或交易记录。</p></div>
+    <div class="panel">
+      <div class="between"><h2>我的银行卡</h2><a class="button primary" href="#catalog"><i data-icon="plus"></i>添加卡片</a></div>
+      <div id="cards"></div>
+      <p class="small">信用卡可补选主附卡和发卡地。未确认的专属资格不自动匹配，仍可在全部优惠中查阅。</p>
+      <details id="preferences" open>
+        <summary>关注条件</summary>
+        <div class="row"><select id="province" aria-label="省份"></select><select id="city" aria-label="城市"></select></div>
+        <p class="small">可选地区只用于判断活动范围，不代表发卡地。未选时仅匹配全国活动，勾选跨境后另含境外活动。</p>
+        <h3>消费场景 <small>不选即不限</small></h3>
+        <div id="categories" class="chips"></div>
+        <h3>支付与消费平台 <small>不选即不限</small></h3>
+        <div id="platforms" class="chips"></div>
+        <label class="check"><input type="checkbox" id="newcard">另看所选银行的开卡礼</label>
+      </details>
+      <div class="row actions">
+        <a class="button primary" href="#alerts"><i data-icon="bell"></i>设置提醒</a>
+        <button class="outline" id="export">导出 AI 配置</button>
+        <button class="quiet" id="clear">清空本机配置</button>
+      </div>
+    </div>
+    <div class="between matches"><h2 id="my-count">匹配优惠</h2><button id="see-mine" class="link">进一步筛选 →</button></div>
+    <div id="matches" class="grid"></div>
+    <section id="hidden-list"></section>
+  </section>
+  <section id="alerts" hidden>
+    <div class="title"><h1>提醒设置</h1><p>只提醒新权益、重要变更和 3 天内到期的活动。没有新消息就保持静默。</p></div>
+    <div class="two">
+      <div class="panel">
+        <h2>个人 AI 定时提醒</h2>
+        <p id="ai-summary"></p>
+        <ol>
+          <li><a href="#catalog">选择银行卡</a>，在<a href="#mine">我的权益</a>设置偏好。</li>
+          <li>复制专属指令，粘贴到支持联网和定时任务的个人 AI。</li>
+          <li>确认每天北京时间 10 点运行，并检查任务列表和通知权限。</li>
+        </ol>
+        <div class="row"><button class="primary" id="ai-copy">复制我的提醒指令</button>
+        <a target="_blank" rel="noopener noreferrer" href="https://chatgpt.com/">打开 ChatGPT ↗</a></div>
+        <p id="ai-status" role="status"></p>
+        <textarea id="ai-prompt" readonly hidden rows="8" aria-label="专属 AI 提醒指令"></textarea>
+        <p class="small">复制不会自动创建任务。粘贴会把选卡与偏好交给所选 AI。修改偏好后请更新原任务，停用时在 AI 的任务列表取消并删除，按需删除对应对话。清空本机配置不会停止外部任务。</p>
+      </div>
+      <div class="panel">
+        <h2>网页通知 <span class="badge" id="push-badge">暂未上线</span></h2>
+        <p id="push-status" role="status">正在检查通知服务…</p>
+        <div id="push-actions" hidden>
+          <p>主动订阅才发送设备通知地址与最小匹配偏好，加密存储 90 天。取消将删除服务端订阅。iPhone 或 iPad 请从主屏幕打开。</p>
+          <label class="check"><input type="checkbox" id="push-consent">同意处理上述订阅数据</label>
+          <label class="check"><input type="checkbox" id="ai-chosen">已使用个人 AI，避免重复订阅</label>
+          <div class="row"><button class="primary" id="push-enable" disabled>开启网页提醒</button>
+          <button class="outline" id="push-test" disabled>测试通知</button>
+          <button class="outline" id="push-cancel" disabled>取消并删除订阅</button></div>
+        </div>
+        <p class="small">仅核验公开活动条款，个人资格、剩余名额和实际减免请在官方渠道确认。本站不会代领、代办或交易。</p>
+      </div>
+    </div>
+  </section>
+  <section id="coverage" hidden>
+    <div class="title"><h1>数据覆盖</h1><p>目录登记、产品收录、页面可读和活动核验分别统计，均以北京时间为准。</p></div>
+    <div id="coverage-info"></div>
+  </section>
+</main>
+<footer class="wrap">
+  <span>仅汇总公开规则，实际资格和名额以官方渠道为准。</span>
+  <div class="row"><a href="#coverage">数据覆盖</a><a href="data/feed.json">JSON</a><a href="data/feed.xml">RSS</a><a href="https://github.com/Seth1989666/Bank-Card-Radar" rel="noopener noreferrer" target="_blank">GitHub ↗</a></div>
+</footer>
+<dialog id="detail" aria-labelledby="detail-title"><div id="detail-body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

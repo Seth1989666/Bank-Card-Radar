@@ -10,3 +10,4 @@ node_modules/
 push/wrangler.toml
 push/.wrangler/
 .dev.vars*
+_site/

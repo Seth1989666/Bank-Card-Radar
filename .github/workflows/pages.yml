@@ -5,6 +5,12 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'web/**'
+      - 'data/catalog.json'
+      - 'sources.json'
+      - 'channels.json'
+      - 'scripts/rules.py'
+      - 'scripts/radar.py'
       - 'push-ui.js'
       - 'push-config.js'
       - 'sw.js'
@@ -40,11 +46,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -B scripts/publish.py
-      - run: |
-          mkdir -p _site/data
-          cp index.html push-ui.js push-config.js sw.js manifest.webmanifest icon.svg _site/
-          cp data/feed.json data/feed.xml data/scan.json _site/data/
+      - run: python -B -m unittest discover -s scripts -p 'test_*.py'
+      - run: python -B scripts/publish.py --site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

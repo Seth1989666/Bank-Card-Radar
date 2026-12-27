@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 276" fill="none">
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2=".98" y2=".87"><stop stop-color="#739aff"/><stop offset=".48" stop-color="#446dff"/><stop offset="1" stop-color="#2c37d4"/></linearGradient>
+  <linearGradient id="orange" x1=".06" y1=".06" x2=".92" y2="1"><stop stop-color="#ffe892"/><stop offset=".43" stop-color="#ffb83c"/><stop offset="1" stop-color="#ff7827"/></linearGradient>
+  <linearGradient id="chip" x2=".9" y2="1"><stop stop-color="#ffdb72"/><stop offset=".5" stop-color="#fff2b5"/><stop offset="1" stop-color="#ffbf35"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#ed811e"/><stop offset=".35" stop-color="#ffb62f"/><stop offset=".65" stop-color="#fff6a4"/><stop offset="1" stop-color="#f79722"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white" stop-opacity=".75"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="2" dy="14" stdDeviation="11" flood-color="#253a96" flood-opacity=".23"/></filter>
+  <filter id="float" x="-80%" y="-80%" width="280%" height="300%"><feDropShadow dx="1" dy="7" stdDeviation="6" flood-color="#45469b" flood-opacity=".24"/></filter>
+  <clipPath id="card"><rect width="226" height="140" rx="17"/></clipPath>
+  <g id="coin">
+    <ellipse cy="6" rx="27" ry="24" fill="url(#edge)"/><path d="M-27 6V0H27V6" fill="url(#edge)"/>
+    <ellipse rx="27" ry="24" fill="url(#chip)" stroke="#fff0b6" stroke-width="1.6"/><ellipse rx="21" ry="18.5" fill="url(#orange)" stroke="#ffb540" stroke-width="1.4"/>
+    <path d="m-9-10 9 10 9-10M-9 0H9M-8 6H8M0 0V13" stroke="#e4841e" stroke-width="4" stroke-linecap="round"/>
+    <path d="m-9-12 9 10 9-10M-9-2H9M-8 4H8M0-2V11" stroke="#fff4ad" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path id="star" d="M0-14Q1-1 12 0Q1 1 0 14Q-1 1-12 0Q-1-1 0-14" fill="#fff"/>
+</defs>
+<g stroke="white" opacity=".58"><circle cx="296" cy="154" r="182"/><circle cx="296" cy="154" r="225"/><circle cx="296" cy="154" r="141"/></g>
+<ellipse cx="273" cy="152" rx="258" ry="59" transform="rotate(-17 273 152)" stroke="white" stroke-width="2" stroke-dasharray="5 8" opacity=".8"/>
+<use href="#star" transform="translate(131 50) scale(1.2)"/><use href="#star" transform="translate(486 151) scale(.85)"/>
+<g transform="translate(270 18) rotate(15)" filter="url(#shadow)">
+ <rect width="202" height="129" rx="17" y="4" fill="#e47e22"/>
+ <rect width="202" height="129" rx="17" fill="url(#orange)" stroke="url(#shine)" stroke-width="2"/>
+ <path d="M0 27H202V52H0Z" fill="#9f521f" opacity=".55"/>
+ <rect x="104" y="63" width="79" height="13" rx="3" fill="white" opacity=".67"/>
+ <path d="M163 103h18" stroke="#fff8d1" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(117 91) rotate(-13) skewX(4)" filter="url(#shadow)">
+ <rect width="226" height="140" rx="17" y="5" fill="#293fc8"/>
+ <rect width="226" height="140" rx="17" fill="url(#blue)"/>
+ <g clip-path="url(#card)">
+  <circle cx="208" cy="166" r="110" fill="#91aeff" opacity=".22"/><circle cx="197" cy="171" r="78" fill="#c1d2ff" opacity=".19"/>
+  <path d="M-25 142C103 127 177 84 186 -12L246-12C204 122 109 112-19 155" fill="url(#shine)" opacity=".28"/>
+  <path d="M-19 134C92 129 184 76 191-11" stroke="white" opacity=".29"/>
+ </g>
+ <rect width="226" height="140" rx="17" stroke="url(#shine)" stroke-width="2"/>
+ <rect x="23" y="32" width="37" height="29" rx="6" fill="url(#chip)" stroke="#ffefb8" stroke-width="1.3"/>
+ <path d="M23 42H35V51H23M60 42H48V51H60M31 32 37 40H46L52 32M31 61 37 53H46L52 61" stroke="#d69232" stroke-width="1.1"/>
+ <g stroke="white" stroke-width="2.6" stroke-linecap="round" opacity=".94"><path d="M184 24q4 4 0 8M189 21q7 7 0 14M194 18q10 10 0 20M199 15q13 13 0 26"/></g>
+ <path d="M25 89h31m16 0h31m16 0h31m16 0h31" stroke="#eaf0ff" opacity=".95" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 9"/>
+ <rect x="22" y="110" width="57" height="5" rx="2.5" fill="white" opacity=".45"/>
+ <circle cx="179" cy="115" r="12" fill="white" opacity=".95"/><circle cx="193" cy="115" r="12" fill="#a7c2ff" opacity=".85"/>
+</g>
+<g filter="url(#float)">
+ <use href="#coin" transform="translate(86 170) rotate(-32) scale(.93 .87)"/><use href="#coin" transform="translate(452 45) rotate(39) scale(.76 .69)"/>
+ <g transform="translate(363 143) rotate(12)">
+  <path d="M10 0H84Q94 0 94 10V24a9 9 0 0 0 0 18V56Q94 66 84 66H10Q0 66 0 56V42a9 9 0 0 0 0-18V10Q0 0 10 0" fill="#fff"/>
+  <path d="M69 5v56" stroke="#c6d4ff" stroke-width="3" stroke-dasharray="5 5"/>
+  <path d="M23 48 50 18" stroke="#ff7146" stroke-width="7" stroke-linecap="round"/><g stroke="#ff7146" stroke-width="5"><circle cx="25" cy="22" r="6"/><circle cx="49" cy="44" r="6"/></g>
+ </g>
+</g>
+<use href="#star" transform="translate(315 221) scale(1.2)"/><circle cx="55" cy="103" r="4" fill="#90aafa"/><circle cx="494" cy="194" r="6" fill="#94abf9"/><circle cx="185" cy="35" r="5" fill="#ffc442"/>
+</svg>

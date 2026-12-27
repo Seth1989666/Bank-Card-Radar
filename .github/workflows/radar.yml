@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "bank-card-radar[bot]"
           git config user.email "bank-card-radar[bot]@users.noreply.github.com"
-          git add -- data/scan.json data/feed.json data/feed.xml
+          git add -- data/scan.json data/feed.json data/feed.xml data/review.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public radar"
             git push

@@ -4,167 +4,502 @@
     "domain": "icbc.com.cn",
     "url": "https://icbc.com.cn/column/1438058474352558110.html",
     "result": "正文无法访问",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "directory"
   },
   {
     "bank": "中国工商银行",
     "domain": "icbc.com.cn",
     "url": "https://www.sh.icbc.com.cn/page/1207983462351855616.html",
     "result": "正文无法访问",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国农业银行",
     "domain": "abchina.com",
     "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm",
     "result": "快捷支付双倍积分",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国农业银行",
     "domain": "abchina.com",
     "url": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm",
     "result": "指定中石油加油站",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国银行",
     "domain": "boc.cn",
     "url": "https://www.boc.cn/bcservice/bi2/202511/t20251114_25568422.html",
     "result": "卓隽系列首年年费",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国银行",
     "domain": "boc.cn",
     "url": "https://www.boc.cn/bcservice/bc2/202509/t20250930_25516523.html",
     "result": "德国发卡，排除",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国建设银行",
     "domain": "ccb.com",
     "url": "https://m.ccb.com/chn/2026-09/22/article_2026092209025541442.shtml",
     "result": "北京龙卡新客微信立减金",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "交通银行",
     "domain": "bankcomm.com",
     "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20250928094824",
     "result": "境外指定商户刷卡金",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行手机App",
+    "scope": "share"
   },
   {
     "bank": "交通银行",
     "domain": "bankcomm.com",
     "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20260911162233",
     "result": "11月已结束",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行手机App",
+    "scope": "share"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
     "result": "瑞幸天天好礼",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
     "result": "微商圈到店",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
     "result": "微信茶饮与电影",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
     "result": "支付宝天天减",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "招商银行",
     "domain": "cmbchina.com",
     "url": "https://market.cmbchina.com/MPage/online/260630151515932/ctfo.html",
     "result": "Visa芯片卡境外线下",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国银联",
     "domain": "unionpay.com",
     "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo/7885004da382485e8bde5a0ba000fdd3/20261221093226.html",
     "result": "综合新闻，未分银行",
-    "checked": "2026-12-26"
+    "checked": "2026-12-26",
+    "channel": "云闪付",
+    "scope": "detail"
   },
   {
     "bank": "中信银行",
     "domain": "ecitic.com",
     "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中信银行",
     "domain": "ecitic.com",
     "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国农业银行",
     "domain": "abchina.com",
     "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "directory"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "directory"
   },
   {
     "bank": "中国银行",
     "domain": "boc.cn",
     "url": "https://www.boc.cn/bcservice/bi3/",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "directory"
   },
   {
     "bank": "中国建设银行",
     "domain": "ccb.com",
     "url": "https://www3.ccb.com/chn/bj/faverable/index.shtml",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "directory"
   },
   {
     "bank": "中国农业银行",
     "domain": "abchina.com",
     "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkxf20261223.htm",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "detail"
   },
   {
     "bank": "中国邮政储蓄银行",
     "domain": "psbc.com",
     "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
     "result": "公开网页，待自动扫描",
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "兴业银行",
+    "domain": "cib.com.cn",
+    "url": "https://creditcard.cib.com.cn/promotion/national/",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "兴业银行",
+    "domain": "cib.com.cn",
+    "url": "https://creditcard.cib.com.cn/promotion/national/20261116_1.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国光大银行",
+    "domain": "cebbank.com",
+    "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/526651.html",
+    "channel": "银行手机App",
+    "scope": "share"
+  },
+  {
+    "bank": "广发银行",
+    "domain": "cgbchina.com.cn",
+    "url": "https://www.cgbchina.com.cn/Channel/1386219",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "上海浦东发展银行",
+    "domain": "spdb.com.cn",
+    "url": "https://ccc.spdb.com.cn/miniSite/2064/157f044/tk.shtml",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "华夏银行",
+    "domain": "hxb.com.cn",
+    "url": "https://creditcard.hxb.com.cn/creditcard/khfw/zygg/2026122117200252374/index.shtml",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国民生银行",
+    "domain": "cmbc.com.cn",
+    "url": "https://creditcard.cmbc.com.cn/tyglweb/statics/tyglweb/home/cn/active/wap/wonderful/active/test/mssmcardWAP/equity.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "平安银行",
+    "domain": "pingan.com",
+    "url": "https://bank.pingan.com/geren/jiejika/aizsk.shtml",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "杭州银行",
+    "domain": "hzbank.com.cn",
+    "url": "https://www.hzbank.com.cn/hzyh/xyk/yhhd/index.html",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国银联",
+    "domain": "unionpay.com",
+    "url": "https://cn.unionpay.com/upowhtml/cn/templates/marketingPromotions/marketingPromotions.html",
+    "channel": "云闪付",
+    "scope": "directory"
+  },
+  {
+    "bank": "支付宝",
+    "domain": "alipay.com",
+    "url": "https://render.alipay.com/p/f/fd-jno9tqgb/index.html",
+    "channel": "支付宝",
+    "scope": "directory"
+  },
+  {
+    "bank": "美团",
+    "domain": "meituan.com",
+    "url": "https://source.meituan.com/meituan-member",
+    "channel": "美团",
+    "scope": "directory"
+  },
+  {
+    "bank": "京东",
+    "domain": "jd.com",
+    "url": "https://m.jr.jd.com/ck/xjkzxlb/index.html",
+    "channel": "京东",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/gd/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/sh/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/tj/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/zj/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/js/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国工商银行",
+    "domain": "icbc.com.cn",
+    "url": "https://www.icbc.com.cn/page/1210582170860838912.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "华夏银行",
+    "domain": "hxb.com.cn",
+    "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "北京农商银行",
+    "domain": "bjrcb.com",
+    "url": "https://wbps2.bjrcb.com/wap/cn/aboutus/gonggao/20261120/236165.shtml",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/xhs20260508.htm",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "美团",
+    "domain": "meituan.com",
+    "url": "https://source.meituan.com/activities",
+    "channel": "美团",
+    "scope": "directory"
+  },
+  {
+    "bank": "得物",
+    "domain": "dewu.com",
+    "url": "https://m.dewu.com/rn-activity/student/activity?navControl=1",
+    "channel": "得物",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qythhd/",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458064.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/tbtm20261010.htm",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/jdzfdbmwq20261214.htm",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中信银行",
+    "domain": "ecitic.com",
+    "url": "https://creditcard.ecitic.com/h5/youhui/261016/index.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国邮政储蓄银行",
+    "domain": "psbc.com",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202609/t20260930_467040.html",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国农业银行",
+    "domain": "abchina.com",
+    "url": "https://www.abchina.com/Cn/PersonalServices/ABCPromotion/National/wxzfsbyh20261027.htm",
+    "channel": "银行官网",
+    "scope": "detail"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/sc/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/sz/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/hb/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国建设银行",
+    "domain": "ccb.com",
+    "url": "https://www3.ccb.com/chn/sd/faverable/index.shtml",
+    "channel": "银行官网",
+    "scope": "directory"
+  },
+  {
+    "bank": "中国光大银行",
+    "domain": "cebbank.com",
+    "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/528036.html",
+    "channel": "银行手机App",
+    "scope": "share"
+  },
+  {
+    "bank": "中国光大银行",
+    "domain": "cebbank.com",
+    "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/471295.html",
+    "channel": "银行手机App",
+    "scope": "share"
+  },
+  {
+    "bank": "中国民生银行",
+    "domain": "cmbc.com.cn",
+    "url": "https://creditcard.cmbc.com.cn/tyglweb/statics/tyglweb/home/cn/active/web/wonderful/active/jhmsrPC/index.html",
+    "channel": "银行官网",
+    "scope": "detail"
   }
 ]

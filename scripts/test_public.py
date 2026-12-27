@@ -21,7 +21,7 @@ class Public(unittest.TestCase):
         self.assertFalse(scan(src,r,fetch=lambda url,d:html,permit=lambda *a:True,delay=0)["sources"][0]["changed"])
         self.assertEqual(scan(src,r,permit=lambda *a:False,delay=0)["coverage"]["read"],0)
     def test_expired_and_stale(self):
-        o=read(ROOT/"offers.json")[0]
+        o=dict(read(ROOT/"offers.json")[0],end="2026-12-31",checked_at="2026-12-26T09:00:00+08:00")
         self.assertEqual(status(o,datetime(2027,1,1,tzinfo=CN)),"expired")
         self.assertEqual(status(o,datetime(2026,12,27,tzinfo=CN)),"needs_recheck")
     def test_open_card_opt_in(self):
@@ -38,9 +38,9 @@ class Public(unittest.TestCase):
         p["cards"]=[{"bank":"中国农业银行","type":"信用卡"}]
         self.assertFalse(match([row],p,date(2026,12,26),[])[0])
     def test_product_normalization(self):
-        row=dict(read(ROOT/"data/first-scan-2026-12-26.json")[0],products=["示例 PLUS 卡"])
+        row=dict(read(ROOT/"data/first-scan-2026-12-26.json")[0],bank="中国工商银行",url="https://www.icbc.com.cn/column/1438058389145272634.html",type="信用卡",products=["工银光芒信用卡（Plus版）"])
         p=read(ROOT/"profile.example.json")
-        p["cards"]=[{"bank":row["bank"],"type":row["type"],"product":"示例ＰＬＵＳ卡"}]
+        p["cards"]=[{"bank":row["bank"],"type":row["type"],"product":"工银光芒信用卡 (ＰＬＵＳ版)"}]
         self.assertTrue(match([row],p,date(2026,12,26),[])[0])
         p["cards"][0]["product"]="另一张卡"
         self.assertFalse(match([row],p,date(2026,12,26),[])[0])

@@ -33,17 +33,9 @@
         "minLength": 1
       },
       "bank": {
-        "enum": [
-          "中信银行",
-          "中国农业银行",
-          "中国工商银行",
-          "中国建设银行",
-          "中国邮政储蓄银行",
-          "中国银行",
-          "交通银行",
-          "招商银行",
-          "不限银行卡"
-        ]
+        "type": "string",
+        "minLength": 1,
+        "description": "data/catalog.json 中的银行正式名称，平台通用活动可填不限银行卡并注明 publisher。"
       },
       "title": {
         "type": "string",
@@ -165,18 +157,119 @@
       "platforms": {
         "type": "array",
         "items": {
-          "type": "string"
-        }
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "适用的商户、电商或生活服务平台。"
       },
       "publisher": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
       },
       "eligible_banks": {
         "type": "array",
         "items": {
-          "type": "string"
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "payments": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "支付渠道，空数组表示没有指定支付平台。"
+      },
+      "deal_type": {
+        "type": "string",
+        "minLength": 1
+      },
+      "short_benefit": {
+        "type": "string",
+        "minLength": 1,
+        "description": "摘要必须保留随机、上限、单位及券包属性。"
+      },
+      "review_required": {
+        "type": "boolean",
+        "description": "未解决的疑点。为 true 时禁止当作已核验权益分发。"
+      },
+      "product_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "对应官方产品库中同一发卡行、卡类的产品 ID。不得从自由填写名称推断。"
+      },
+      "network": {
+        "type": "string",
+        "minLength": 1,
+        "description": "必需的卡组织。未指定时省略。"
+      },
+      "card_requirement": {
+        "type": "string",
+        "minLength": 1,
+        "description": "无法由产品库自动判断的额外卡片要求。不得自动判定符合。"
+      },
+      "cities": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "minItems": 1
+      },
+      "priority": {
+        "type": "integer",
+        "description": "同状态内的人工排序权重，较小的排在前面。"
+      },
+      "excluded_product_ids": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true,
+        "description": "仅用于排除自动匹配的官方产品 ID，按卡逐张检查。包括有明确条款限制、产品不支持相应渠道或无法区分适用版本的产品。",
+        "minItems": 1
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "region": {
+              "const": "指定城市"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "cities"
+          ]
+        }
+      },
+      {
+        "if": {
+          "properties": {
+            "bank": {
+              "const": "不限银行卡"
+            }
+          }
+        },
+        "then": {
+          "required": [
+            "publisher"
+          ]
         }
       }
-    }
-  }
+    ]
+  },
+  "title": "银行卡权益雷达 · 公开权益规则"
 }
