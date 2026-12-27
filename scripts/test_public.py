@@ -37,6 +37,17 @@ class Public(unittest.TestCase):
         self.assertTrue(match([row],p,date(2026,12,26),[])[0])
         p["cards"]=[{"bank":"中国农业银行","type":"信用卡"}]
         self.assertFalse(match([row],p,date(2026,12,26),[])[0])
+    def test_product_normalization(self):
+        row=dict(read(ROOT/"data/first-scan-2026-12-26.json")[0],products=["示例 PLUS 卡"])
+        p=read(ROOT/"profile.example.json")
+        p["cards"]=[{"bank":row["bank"],"type":row["type"],"product":"示例ＰＬＵＳ卡"}]
+        self.assertTrue(match([row],p,date(2026,12,26),[])[0])
+        p["cards"][0]["product"]="另一张卡"
+        self.assertFalse(match([row],p,date(2026,12,26),[])[0])
+    def test_product_reject_sensitive_digits(self):
+        p=read(ROOT/"profile.example.json")
+        p["cards"][0]["product"]="１２３４ ５６７８"
+        with self.assertRaises(ValueError): match([],p,date(2026,12,26),[])
     def test_optional_region(self):
         p=read(ROOT/"profile.example.json")
         p.pop("city"); p.pop("province")
