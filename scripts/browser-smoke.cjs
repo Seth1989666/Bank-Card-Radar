@@ -93,7 +93,7 @@ async function run(browser,width,height){
  assert.match(await $('#push-status').innerText(),/暂未开放/);
  await $('#ai-copy').click();
  assert.match(await $('#ai-prompt').inputValue(),/杭州[\s\S]*云闪付|杭州[\s\S]*静默/);
- await go('coverage');await fit();await snap('coverage');
+ await go('coverage');await $('#coverage-info details').first().waitFor();await fit();await snap('coverage');
  assert.match(await $('#coverage-info').innerText(),/合作方提及/);
  await go('mine');page.once('dialog',d=>d.accept());
  await $('#clear').click();

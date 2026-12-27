@@ -1,4 +1,5 @@
 """Build public feeds and a review queue. A scan is never an editorial check."""
+import html
 import json
 import shutil
 import xml.etree.ElementTree as ET
@@ -84,6 +85,15 @@ def stage(root=ROOT):
                  "data/catalog.json","data/feed.json","data/feed.xml","data/review.json","data/scan.json"]:
         (site/file).parent.mkdir(exist_ok=True, parents=True)
         shutil.copyfile(root/file,site/file)
+
+    # Keep the first paint independent of additional network requests.
+    # Escape all HTML syntax, even a literal closing template in a public rule.
+    snapshot = json.dumps(read(site/"data/feed.json"), ensure_ascii=False, separators=(",",":"))
+    if len(snapshot.encode()) <= 400_000:
+        index = site/"index.html"
+        markup = index.read_text(encoding="utf-8")
+        marker = '<template id="public-feed">'
+        index.write_text(markup.replace(marker,marker+html.escape(snapshot,quote=False),1),encoding="utf-8")
 
 
 if __name__ == "__main__":

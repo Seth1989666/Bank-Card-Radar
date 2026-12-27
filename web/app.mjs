@@ -241,7 +241,14 @@ function initProfile() {
     try{localStorage.removeItem(KEY);location.reload()}catch{warn('浏览器拒绝删除，请检查站点存储权限。')}
   };
 }
+let pendingScan;
 function coverage(){
+  if(scan===undefined && !pendingScan){
+    pendingScan=fetchJSON('scan').catch(()=>null).then(data=>{
+      scan=data;
+      if(page==='coverage')coverage();
+    });
+  }
   const banks=new Set(offers.filter(o=>status(o)==='verified_today').map(o=>o.bank).filter(b=>b!=='不限银行卡'));
   const credit=cd.products.filter(c=>c.type==='信用卡').length;
   const stat=Object.entries(states).map(([k,v])=>v+' '+offers.filter(o=>status(o)===k).length+' 条').join(' · ');
@@ -253,7 +260,7 @@ function coverage(){
     '<p>'+esc(stat)+'</p><p class="small">'+(cd.registry?external(cd.registry.url,'监管机构名单')+' 截至 '+esc(cd.registry.as_of)+'。':'')+
     '登记不代表存续或发卡，收录产品不保证仍可申请。港澳台、海外和开户指南尚未开放。</p></div>'+
     '<div class="panel"><h2>公开规则与扫描线索</h2><p>权益目录生成于 '+dateTime(feed.generated_at)+'。核验当日结束后，未复核活动自动转为待核验。活动日期结束后转入已过期。扫描不会延长核验有效期。</p>';
-  if(!scan){html('coverage-info',out+'<p>暂无可读扫描记录。</p></div>');return}
+  if(!scan){html('coverage-info',out+'<p>'+(scan===undefined?'正在读取扫描记录…':'暂无可读扫描记录。')+'</p></div>');return}
   const c=scan.coverage;
   const leads=scan.leads.filter(l=>!l.related_offers?.length&&!offers.some(o=>o.url===l.url));
   out+='<p>最近扫描 '+dateTime(scan.generated_at)+'，尝试 '+c.attempted+' 个入口，读取 '+c.read+' 个，未确认 '+c.failed_or_unverified+' 个。抓取只限公开页面，不通过登录或验证码访问专属券。</p>'+
@@ -283,20 +290,50 @@ function route() {
   window.scrollTo(0,0);
 }
 async function boot(){
+  const snapshot=$('public-feed')?.content.textContent;
   const catalogTask=fetchJSON('catalog').catch(()=>null);
-  const scanTask=fetchJSON('scan').catch(()=>null);
-  window.addEventListener('hashchange',route);
-  feed=await fetchJSON('feed');offers=feed.offers;
-  initSearch();showOffers();
-  if(location.hash==='#alerts')route();
+  feed=snapshot?JSON.parse(snapshot):await fetchJSON('feed');
+  offers=feed.offers;
+  initSearch();
+  if(!location.hash || location.hash==='#discover'){
+    page='discover';
+    document.querySelector('nav a').setAttribute('aria-current','page');
+    showOffers();
+  }else{
+    txt('count','正在读取银行卡库…');
+  }
   const catalog=await catalogTask;
   if(catalog){cd=catalog;index=catalogIndex(cd)}
   else warn('银行卡库暂时不可用，限定卡种暂停匹配。可继续浏览公开权益，稍后刷新重试。');
-  initCatalog();initProfile();route();
-  scan=await scanTask;if(page==='coverage')coverage();
-  let day=dayCN();
-  function tick(){if(dayCN()!==day){day=dayCN();route()}}
+  initCatalog();initProfile();
+  window.addEventListener('hashchange',route);
+  if(page==='discover' && (!location.hash || location.hash==='#discover'))showOffers(false);
+  else route();
+  let day=dayCN(),last=Date.now();
+  async function tick(){
+    if(document.hidden)return;
+    const changed=dayCN()!==day;
+    if(!changed && Date.now()-last<30*60*1000)return;
+    day=dayCN();last=Date.now();
+    if(changed)route();
+    // Check the public snapshot after a day boundary or a long-lived tab.
+    // Never send private filter values. Re-render only when the feed changed.
+    try{
+      const next=await fetchJSON('feed');
+      if(Date.parse(next.generated_at)>Date.parse(feed.generated_at)){
+        feed=next;offers=feed.offers;
+        scan=undefined;pendingScan=null;
+        if(page==='discover')showOffers(false);
+        if(page==='mine')showMatches();
+        if(page==='coverage')coverage();
+        if(page==='catalog')showCatalog(false);
+        if($('detail').open)$('detail').close();
+        toast('公开权益已更新');
+      }
+    }catch{warn('暂时无法更新。仍显示上次公开数据，跨日活动会转为待核验。')}
+  }
   setInterval(tick,60000);
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+  document.addEventListener('visibilitychange',tick);
+  if(dayCN(new Date(feed.generated_at))!==day){last=0;tick()}
 }
 boot().catch(e=>{console.error(e);warn('数据加载异常，请刷新重试。不会将未读取的活动标为已核验。');txt('count','数据未完整载入')});

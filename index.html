@@ -12,6 +12,11 @@
   <link rel="alternate" type="application/rss+xml" href="data/feed.xml" title="当日核验权益">
   <meta name="theme-color" content="#ffffff">
   <link rel="stylesheet" href="web/style.css">
+  <link rel="modulepreload" href="web/model.mjs">
+  <link rel="modulepreload" href="web/view.mjs">
+  <link rel="modulepreload" href="web/regions.mjs">
+  <link rel="modulepreload" href="push-ui.js">
+  <link rel="preload" as="image" href="web/cards.svg">
   <script src="push-config.js" defer></script>
   <script type="module" src="web/app.mjs"></script>
 </head>
@@ -153,4 +158,5 @@
 </footer>
 <dialog id="detail" aria-labelledby="detail-title"><div id="detail-body"></div></dialog>
 <div id="toast" role="status" hidden></div>
+  <template id="public-feed"></template>
 </body></html>
