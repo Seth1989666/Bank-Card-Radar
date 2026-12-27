@@ -1,6 +1,13 @@
 # 银行卡权益雷达 · 0.2 框架
 **公共优惠数据，私人持卡配置。** 不需要自建服务器、银行账号或者 API 密钥。不代办开卡、不代领券、不进行交易。
 
+## 立即使用
+
+- [网页版：本地选卡与筛选](https://seth1989666.github.io/Bank-Card-Radar/)
+- [公共权益 feed（JSON）](https://seth1989666.github.io/Bank-Card-Radar/data/feed.json) · [RSS](https://seth1989666.github.io/Bank-Card-Radar/data/feed.xml)
+- [扫描线索与覆盖日志](https://seth1989666.github.io/Bank-Card-Radar/data/scan.json) · [自动扫描运行记录](https://github.com/Seth1989666/Bank-Card-Radar/actions/workflows/radar.yml)
+- 安装 Skill 后仍须在自己的 AI 中开启定时任务；网页版不收集持卡配置，也不直接替人发通知。
+
 ## 路线
 
 银行官网 / 公开 App 分享页 / 公众号公开文章 / 云闪付 / 支付宝 / 微信支付 / 电商与生活平台 → 发现线索（机器） → 核验官方细则（独立 AI 或维护者） → 公共 JSON / RSS → 个人 AI 筛选 → 私聊提醒。
@@ -24,7 +31,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ## 无服务器部署
 
-公开仓库 GitHub Actions [官方定时触发说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) 的工作流每天 08:17、14:17、20:17（北京时间）尝试执行，每次只提交公共扫描和 feed。定时存在延迟和失败可能；公开库 60 日无活动可能被 GitHub 暂停定时工作流，不能承诺实时扫描或全网覆盖。不需要服务器，但需要启用 Actions 和工作流 contents 写权限；首次手动触发并查看 Actions 日志及实际提交。GitHub Pages 选主分支根目录可启用本地筛选页。仓库实际创建、Actions / Pages 启用和在线验证是分开的步骤。
+公开仓库 GitHub Actions [官方定时触发说明](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) 的工作流每天 08:17、14:17、20:17（北京时间）尝试执行，每次只提交公共扫描和 feed。定时存在延迟和失败可能；公开库 60 日无活动可能被 GitHub 暂停定时工作流，不能承诺实时扫描或全网覆盖。不需要服务器，但需要启用 Actions 和工作流 contents 写权限；首次手动触发并查看 Actions 日志及实际提交。GitHub Pages 已启用 GitHub Actions 方式部署；独立 Pages 工作流在扫描完成或核验目录更新时生成静态页面，仅上传公开数据。
 
 ## AI 个性化提醒
 
@@ -36,4 +43,4 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 公开来源 URL 与最小必要的事实摘要；不复制完整公号文章或活动正文。贡献新的公开官方链接时不得附个人截图、返佣/邀请链接或隐私信息；未审核线索不直接推送。无追踪与无代办；用户只在实际支付前自己验证资格、库存与折扣。所有活动以银行/平台公告和实际收银台为准。未指定开源许可证，发布前由仓库所有者选定；公开可见不等于授权任意再分发。
 
-当前为 v0.2 框架；GitHub Actions 与在线入口的部署状态需以仓库 Actions 日志和 Pages 状态为准。已验证 20 项本地测试通过；真实初次轮询 3 个来源，1 个官网正常发现并实际读取 5 个候选详情，2 个 robots/访问状态未确认。公开搜索已获取下一季度农行开卡礼及邮储跨年积分活动规则。
+当前 v0.2 已公开部署；首次 GitHub Actions 实际成功扫描 24 个来源，13 个读取成功，11 个无法确认，共发现 27 条候选。网页版已完成空白选择、添加测试卡匹配、清空本机配置的检查。每日继续核验公开候选。已验证 20 项本地测试通过；真实初次轮询 3 个来源，1 个官网正常发现并实际读取 5 个候选详情，2 个 robots/访问状态未确认。公开搜索已获取下一季度农行开卡礼及邮储跨年积分活动规则。
