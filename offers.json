@@ -2483,10 +2483,10 @@
     ],
     "action": "领券",
     "threshold": "当月绑卡消费累计满1000元，立减金满10.01元可用",
-    "benefit": "有机会领取10元微信立减金，领取起7天内使用",
-    "channel": "次月10日至20日每天10点起在阳光惠生活“椰刷刷”领取，前往我的 → 订单绑定至微信，微信支付选光大信用卡",
-    "quota": "每月10日一次放量，系列每人每月1次，总额与月度配额以 App 确认为准",
-    "conditions": "首卡归属海南，限2026年新客，含全部销户满两年后再申请者。交易、记账须同月，云闪付、实体刷卡等不计。官方总量与月度数字口径待核",
+    "benefit": "有机会领取10元微信立减金，领取日起7日内绑定微信，绑定日起7日内使用",
+    "channel": "达标次月10日至20日每天10点至23:59到阳光惠生活「椰刷刷」领取，在我的 → 订单绑定微信，微信商业支付选光大信用卡",
+    "quota": "10日一次放量，系列每人每月限1次。官方总量1000份与每月释放250份的口径待核，余量未知",
+    "conditions": "首卡归属海南，限2026年新客，含全部销户满两年后再申请者。交易、记账须同月，云闪付、实体刷卡等不计。不叠加多张立减金，个人收款码不可用",
     "eligibility": "个人资格与剩余名额以官方页面为准",
     "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/528036.html",
     "checked_at": "2026-12-28T00:40:40+08:00",
@@ -2649,5 +2649,1155 @@
       "cn-afc046672d7de416b23e",
       "cn-256173401892dbbdf47b"
     ]
+  },
+  {
+    "id": "abc-taobao-autopay-2610",
+    "bank": "中国农业银行",
+    "title": "淘宝下单开通支付宝免密立减",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-10-09",
+    "end": "2026-12-31",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "支付宝"
+    ],
+    "platforms": [
+      "淘宝"
+    ],
+    "deal_type": "满减",
+    "short_benefit": "满100减5元",
+    "threshold": "商家优惠后单笔满100元，须在下单页开通免密",
+    "benefit": "符合条件的订单有机会立减5元",
+    "channel": "淘宝 App 下单页勾选农行免密优惠，按提示开通支付宝免密并将农行信用卡设为首选扣款卡。会改变后续付款授权，请按需选择",
+    "quota": "活动共8万份，每人限1次",
+    "conditions": "限大陆实名且绑定有效大陆手机号的支付宝用户。自行设置、已免密订单、代付及电脑端不参加。排除单位、准贷记、仅境外外币单标及分期专用卡。天猫超市、天猫国际、部分店铺、虚拟和国补商品、定金及运费等除外，不叠加银行优惠",
+    "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/tbtm20261010.htm",
+    "checked_at": "2026-12-28T11:25:51+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-wx-first-2612",
+    "bank": "中国农业银行",
+    "title": "微信支付首次绑卡送两张刷卡金券",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "action": "自动",
+    "payments": [
+      "微信支付"
+    ],
+    "platforms": [],
+    "deal_type": "首绑礼",
+    "short_benefit": "2张8元刷卡金券",
+    "threshold": "历史首次在微信支付绑定农行信用卡，获券后合格线上消费单笔满8.01元",
+    "benefit": "送2张8元刷卡金返现券，每笔用1张，自发放起7天内有效",
+    "channel": "微信支付首绑后，当日到农行掌银 → 信用卡 → 优惠 → 我的优惠券 → 刷卡金查券，微信支付选择该行信用卡消费",
+    "quota": "主附卡合并限1次，系统延迟时5个工作日内补发",
+    "conditions": "解绑重绑不计。单位、仅境外外币单标及分期专用卡除外，云闪付、税费等交易不参加。达标后10日内入账，只抵后续消费，不可提现",
+    "url": "https://www.abchina.com/Cn/PersonalServices/ABCPromotion/National/wxzfsbyh20261027.htm",
+    "checked_at": "2026-12-28T11:25:54+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-pdd-tier-2612",
+    "bank": "中国农业银行",
+    "title": "拼多多跨年多多支付三档满减",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-12-29",
+    "end": "2027-01-14",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "payments": [
+      "多多支付"
+    ],
+    "platforms": [
+      "拼多多"
+    ],
+    "action": "直接支付",
+    "deal_type": "满减",
+    "short_benefit": "满50减3元起",
+    "threshold": "每天9点至24点，单笔银行卡应付满50、100或200元",
+    "benefit": "满50减3元，满100减5元，满200减8元",
+    "channel": "拼多多 App 下单 → 多多支付 → 选择已绑农行信用卡，确认收银台显示优惠再付款",
+    "quota": "全期同一持卡人每档限1次，三档每日合计不少于3468个名额，先到先得",
+    "conditions": "单位卡、仅境外外币单标卡及仅有专项分期额度的卡不参加，分期专用卡的普通额度可参加。部分特殊商品除外，不叠加多多支付或农行其他支付优惠，退款不退名额",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ddzfjtmj20261228.htm",
+    "checked_at": "2026-12-28T11:26:55+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-pdd-first-2701",
+    "bank": "中国农业银行",
+    "title": "多多钱包首次绑定农行信用卡",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-11",
+    "end": "2027-03-05",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "payments": [
+      "多多支付"
+    ],
+    "platforms": [
+      "拼多多"
+    ],
+    "action": "自动",
+    "deal_type": "首绑礼",
+    "short_benefit": "首绑可得5元立减",
+    "threshold": "历史首次绑定，获赠后单笔农行信用卡应付满5.01元",
+    "benefit": "有机会获得5元立减权益，自获赠起7×24小时内有效",
+    "channel": "在拼多多或中国农业银行 App 通过多多钱包首绑，拼多多 App → 个人中心 → 优惠券查看，下单用多多支付选农行信用卡",
+    "quota": "每日0点起不少于1000份，全期每人限1次",
+    "conditions": "解绑重绑、换账号、改绑同类卡均不算首绑。单位卡、仅境外外币单标卡及仅有专项分期额度的卡不参加，分期专用卡的普通额度可参加。部分特殊商品除外，不叠加多多支付或农行其他支付优惠，退款不退名额",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/nhddzfsblj20261228.htm",
+    "checked_at": "2026-12-28T11:26:55+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-invited-points-27q1",
+    "bank": "中国农业银行",
+    "title": "受邀主卡线上消费五倍积分",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "main": true,
+    "invited": true,
+    "payments": [
+      "微信支付",
+      "支付宝",
+      "京东支付",
+      "美团支付",
+      "多多支付",
+      "抖音支付",
+      "程支付"
+    ],
+    "platforms": [
+      "京东",
+      "美团",
+      "大众点评",
+      "拼多多",
+      "抖音",
+      "携程",
+      "去哪儿"
+    ],
+    "excluded_product_ids": [
+      "cn-fb7ef5cb3e70c30019d7"
+    ],
+    "category": [
+      "积分",
+      "网购"
+    ],
+    "action": "自动",
+    "deal_type": "积分",
+    "short_benefit": "受邀享5倍积分",
+    "threshold": "收到短信邀约并获券，获券当日起通过指定渠道人民币网上消费或网上支付",
+    "benefit": "合格消费享5倍积分，积分有效期最长13个月",
+    "channel": "农行掌银 → 信用卡 → 优惠 → 我的优惠券查券。微信、支付宝、京东、美团、多多、抖音或程支付选农行信用卡，消费2日后查积分明细",
+    "quota": "每户每月上限2万积分，主附卡与全部渠道合并",
+    "conditions": "单位、准贷记、仅境外外币单标、航空、百联通、华润通联名卡及其附属卡不参加。分期、税费、云闪付等不计。可叠加2027年线上消费积分累计活动，不叠加其他多倍积分",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yykhxfwbjf20261222.htm",
+    "checked_at": "2026-12-28T11:25:33+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-invited-rebate-27q1",
+    "bank": "中国农业银行",
+    "title": "受邀指定主卡消费返刷卡金",
+    "type": "信用卡",
+    "products": [
+      "银联尊然白金信用卡"
+    ],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "main": true,
+    "invited": true,
+    "product_ids": [
+      "cn-ba7326d2443669ba9aed"
+    ],
+    "card_requirement": "仅短信邀约并获资格券的指定主卡，已列部分卡种，完整18款见官方名单",
+    "category": [
+      "购物",
+      "网购"
+    ],
+    "action": "自动",
+    "payments": [],
+    "platforms": [],
+    "deal_type": "返现",
+    "short_benefit": "满10返10元刷卡金",
+    "threshold": "受邀并获资格券当日起，指定主卡任意渠道单笔人民币消费满10元",
+    "benefit": "每笔达标返10元刷卡金，仅抵入账后的消费",
+    "channel": "农行掌银 → 信用卡 → 优惠 → 我的优惠券 → 报名券查资格，消费后在「刷卡金」查返现",
+    "quota": "活动期内名下所有合格卡合计限返5次",
+    "conditions": "限银联尊然白金信用卡等公告指定主卡。达标后10日内入账，不能取现、转账或还款，同笔不重复返，退货可能撤销奖励",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yyzxxffx20261222.htm",
+    "checked_at": "2026-12-28T11:26:29+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-meituan-activate-27q1",
+    "bank": "中国农业银行",
+    "title": "美团联名主卡新客激活礼",
+    "type": "信用卡",
+    "products": [
+      "美团联名信用卡"
+    ],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "product_ids": [
+      "cn-7cdd160e5c0f82891bb7"
+    ],
+    "payments": [
+      "美团支付"
+    ],
+    "platforms": [
+      "美团",
+      "美团外卖",
+      "大众点评"
+    ],
+    "main": true,
+    "kind": "opening_offer",
+    "application_end": "2027-03-31",
+    "category": [
+      "开卡",
+      "餐饮",
+      "网购"
+    ],
+    "action": "自动",
+    "deal_type": "开卡礼",
+    "short_benefit": "18元美团现金券",
+    "threshold": "活动期首次核发建账农行信用卡且为美团联名主卡，核卡60天内激活",
+    "benefit": "激活次日自动发1张18元美团现金券，自激活当日起30天有效",
+    "channel": "美团或大众点评 App → 我的 → 钱包 → 现金券。美团、美团外卖或大众点评下单，用美团支付选择该联名卡",
+    "quota": "共3000份，每名新客限1次，先到先得",
+    "conditions": "2026年底前整户注销的客户以银行认定为准。不再参加农行新客1分购。手机充值除外，订单不足10.8元可能无法抵扣，至少实付0.01元。退款不补，不可提现，办卡费用另核",
+    "redemption_note": "3月31日为核卡截止日，激活和用券分别按核卡日、激活日计算",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkjhl20261223.htm",
+    "checked_at": "2026-12-28T11:26:29+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-meituan-installment-27q1",
+    "bank": "中国农业银行",
+    "title": "美团联名卡分期付款满减",
+    "type": "信用卡",
+    "products": [
+      "美团联名信用卡"
+    ],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "product_ids": [
+      "cn-7cdd160e5c0f82891bb7"
+    ],
+    "payments": [
+      "美团支付"
+    ],
+    "platforms": [
+      "美团",
+      "美团外卖",
+      "大众点评"
+    ],
+    "category": [
+      "网购",
+      "餐饮"
+    ],
+    "action": "直接支付",
+    "deal_type": "满减",
+    "short_benefit": "分期满200减3元起",
+    "threshold": "平台及商家优惠后，单笔分期金额满200元起",
+    "benefit": "分期满200、300、500、800、1000元分别减3、5、8、10、15元",
+    "channel": "美团、美团外卖或大众点评 App → 美团支付 → 选农行美团联名卡分期，核对收银台优惠、分期利息和年化利率",
+    "quota": "每日五档合计5000份，每单只享符合条件的最高一档",
+    "conditions": "分期可能产生高于优惠的费用，提前还款可能撤回优惠。无需领券，不与国家或地方以旧换新补贴叠加，以收银台为准",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/fqmj20261223.htm",
+    "checked_at": "2026-12-28T11:25:36+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-daily-cashback-27q1",
+    "bank": "中国农业银行",
+    "title": "天天返现每月报名领随机刷卡金",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-03-31",
+    "main": true,
+    "category": [
+      "购物",
+      "网购"
+    ],
+    "action": "报名",
+    "deal_type": "返现",
+    "short_benefit": "满18元随机返",
+    "payments": [
+      "微信支付",
+      "支付宝",
+      "京东支付",
+      "美团支付",
+      "多多支付",
+      "抖音支付",
+      "程支付",
+      "云闪付",
+      "农行掌银"
+    ],
+    "platforms": [
+      "京东",
+      "美团",
+      "大众点评",
+      "拼多多",
+      "抖音",
+      "携程",
+      "去哪儿"
+    ],
+    "threshold": "成功领报名券5分钟后，当月券有效期内单笔人民币线上消费满18元",
+    "benefit": "随机金额刷卡金，达标次日起10天内入账，只抵后续消费",
+    "channel": "每月到农行掌银 → 信用卡 → 优惠 → 热门活动领当月「天天返现」券，再通过掌银、微信、支付宝、京东、美团、多多、抖音、携程、云闪付等支付",
+    "quota": "每月150万份报名券，主附卡合并每日最多1笔，1至3月分别最多31、28、31笔",
+    "conditions": "主卡报名，具体报名时间见活动页，提前报名不提前生效。按银行入账时间统计。单位卡、仅境外外币单标卡、专项分期额度不参加，分期、退货等不计，不可取现",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ttfx20261223.htm",
+    "checked_at": "2026-12-28T11:36:34+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "abc-mastercard-pos-2701",
+    "bank": "中国农业银行",
+    "title": "万事达芯片卡线下消费领支付宝立减金",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "main": true,
+    "network": "万事达",
+    "card_requirement": "限农行万事达一芯双应用卡或开通人民币功能的万事达单标信用卡（EMV版）",
+    "category": [
+      "购物"
+    ],
+    "action": "报名",
+    "deal_type": "立减金",
+    "short_benefit": "达标可领30或50元",
+    "payments": [
+      "支付宝"
+    ],
+    "platforms": [],
+    "threshold": "1月中国大陆线下POS刷卡、挥卡或拍卡，人民币单笔满3000元或累计满1万元",
+    "benefit": "单笔达标有机会领30元，累计达标有机会领50元支付宝立减金",
+    "channel": "农行掌银 → 信用卡 → 优惠 → 消费礼分别报名，消费和报名不分先后。达标后留意2月20日前短信，到掌银信用卡优惠「新客礼」对应页面兑换",
+    "quota": "每项限3万人报名，单笔礼2000份、累计礼5000份，每人每项限1份，先领先得",
+    "conditions": "主卡报名，主附卡合并。单位卡及其附属卡、分期、退货不计。支付宝绑定该卡使用。礼品说明写满30.01或50.01元，使用细则要求大于相应金额，临界值待核",
+    "redemption_note": "2027年2月28日前完成领码和兑换，自兑换当天起30天有效",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/wsdkxfyl20261224.htm",
+    "checked_at": "2026-12-28T11:27:40+08:00",
+    "source": "公开规则",
+    "eligibility": "用券门槛存在冲突，待确认，暂不提醒",
+    "review_required": true
+  },
+  {
+    "id": "abc-invited-draw-2701",
+    "bank": "中国农业银行",
+    "title": "受邀客户登录掌银抽刷卡金或积分券",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-01-31",
+    "main": true,
+    "invited": true,
+    "payments": [
+      "微信支付",
+      "支付宝",
+      "京东支付",
+      "美团支付",
+      "多多支付",
+      "抖音支付",
+      "程支付"
+    ],
+    "platforms": [
+      "京东",
+      "美团",
+      "大众点评",
+      "拼多多",
+      "抖音",
+      "携程",
+      "去哪儿"
+    ],
+    "excluded_product_ids": [
+      "cn-fb7ef5cb3e70c30019d7"
+    ],
+    "category": [
+      "积分",
+      "网购"
+    ],
+    "action": "报名",
+    "deal_type": "抽奖",
+    "short_benefit": "抽刷卡金或积分券",
+    "threshold": "获短信邀约的主卡客户登录指定页面抽奖。刷卡金券须指定线上支付满88元",
+    "benefit": "有机会抽中刷卡金券或线上支付额外1倍、2倍积分券，积分券分别最多加赠1000、2000积分",
+    "channel": "农行掌银 → 信用卡 → 指定活动页抽奖，中奖10分钟后到优惠 → 我的优惠券查刷卡金或积分券",
+    "quota": "总计30万份，每名受邀客户限抽1次，最多获奖1份",
+    "conditions": "中奖起至2月15日，限微信、支付宝、京东、美团、多多、抖音或程支付指定交易。单位、准贷记、仅境外外币单标、航空、百联、华润通联名卡及其附属卡除外。刷卡金只抵后续消费",
+    "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yyzxdlzy20261223.htm",
+    "checked_at": "2026-12-28T11:27:40+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "ccb-bj-4in1-claim-2612",
+    "bank": "中国建设银行",
+    "title": "北京四合一已达标客户领奖（消费期已结束）",
+    "type": "信用卡",
+    "products": [
+      "尊享白金信用卡"
+    ],
+    "region": "北京",
+    "exclude": [],
+    "issuer": "北京",
+    "start": "2026-12-22",
+    "end": "2027-01-15",
+    "main": true,
+    "invited": true,
+    "card_requirement": "北京四合一特邀客户新办尊享白金信用卡，须已达标",
+    "category": [
+      "购物"
+    ],
+    "action": "领券",
+    "deal_type": "立减金",
+    "short_benefit": "达标领300元立减金",
+    "payments": [
+      "微信支付"
+    ],
+    "platforms": [
+      "建行生活"
+    ],
+    "threshold": "9月1日至11月30日成功办理北京四合一产品的特邀客户，10至11月已用新办尊享白金信用卡消费3笔，单笔金额不限",
+    "benefit": "有机会领1张300元微信立减金，满300.01元可用，收到起15天有效",
+    "channel": "2026年12月22日12点至2027年1月15日结束前，在建行生活 App 或「约惠北京建行」公众号进入「一体化聚力 四合一启新」活动页领取",
+    "quota": "2500名，每名符合条件客户限1张，领完即止",
+    "conditions": "所示日期为领奖期。2026年11月30日后新增消费不能达标，预授权、分期、取现、退款等不计",
+    "url": "https://www3.ccb.com/chn/2026-10/08/article_2026100811342229587.shtml",
+    "checked_at": "2026-12-28T11:36:49+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准"
+  },
+  {
+    "id": "psbc-ctrip-first-2601",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "携程首次绑信用卡首单立减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "携程"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-01-19",
+    "end": "2026-12-31",
+    "deal_type": "首绑礼",
+    "short_benefit": "首单减6元",
+    "benefit": "首次绑卡支付指定订单，首单有机会减6元",
+    "threshold": "实付须大于6.01元，且该卡自2016年6月1日起未在携程各平台支付过",
+    "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」首次绑定并选本人邮储信用卡，确认优惠后支付",
+    "quota": "每日不少于200个名额，0点更新，每人多卡合计限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-ctrip-monthly-2601",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "携程旅行月度满减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "携程"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-01-19",
+    "end": "2027-02-28",
+    "deal_type": "满减",
+    "short_benefit": "满300减6元",
+    "benefit": "指定订单有机会立减6元",
+    "threshold": "单笔实付满300元",
+    "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
+    "quota": "每日不少于200个名额，0点更新，每人每自然月限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-ctrip-spring-2612",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "携程春节出游两档满减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "携程"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-12-20",
+    "end": "2027-02-10",
+    "deal_type": "满减",
+    "short_benefit": "最高减50元",
+    "benefit": "满2000元有机会减30元，满5000元有机会减50元",
+    "threshold": "单笔实付满2000元或5000元",
+    "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
+    "quota": "两档每日分别不少于50、20个名额，0点更新，每人全期每档限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-qunar-first-2601",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "去哪儿首次绑信用卡首单立减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "去哪儿"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-01-19",
+    "end": "2026-12-31",
+    "deal_type": "首绑礼",
+    "short_benefit": "首单减6元",
+    "benefit": "首次绑卡支付指定订单，首单有机会减6元",
+    "threshold": "实付须大于6.01元，且该卡自2016年6月1日起未在去哪儿各平台支付过",
+    "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」首次绑定并选本人邮储信用卡，确认优惠后支付",
+    "quota": "每日不少于200个名额，0点更新，每人多卡合计限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-qunar-monthly-2601",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "去哪儿旅行月度满减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "去哪儿"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-01-19",
+    "end": "2027-02-28",
+    "deal_type": "满减",
+    "short_benefit": "满300减6元",
+    "benefit": "指定订单有机会立减6元",
+    "threshold": "单笔实付满300元",
+    "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
+    "quota": "每日不少于200个名额，0点更新，每人每自然月限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-qunar-spring-2612",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "去哪儿春节出游两档满减",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "category": [
+      "出行",
+      "旅游"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "程支付"
+    ],
+    "platforms": [
+      "去哪儿"
+    ],
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5",
+      "cn-ca81494b81ec14cf9d5a",
+      "cn-f222ffaf2798be08fb2b"
+    ],
+    "start": "2026-12-20",
+    "end": "2027-02-10",
+    "deal_type": "满减",
+    "short_benefit": "最高减50元",
+    "benefit": "满2000元有机会减30元，满5000元有机会减50元",
+    "threshold": "单笔实付满2000元或5000元",
+    "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
+    "quota": "两档每日分别不少于50、20个名额，0点更新，每人全期每档限1次",
+    "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。"
+  },
+  {
+    "id": "psbc-taobao-first-autopay-2610",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "淘宝首次开通邮储信用卡免密支付",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/yhhd/202609/t20260930_467040.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "start": "2026-10-01",
+    "end": "2027-03-31",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "action": "直接支付",
+    "payments": [
+      "支付宝"
+    ],
+    "platforms": [
+      "淘宝"
+    ],
+    "deal_type": "满减",
+    "short_benefit": "满100减6元",
+    "benefit": "首次签约并支付符合条件的订单，有机会立减6元",
+    "threshold": "单笔满100元，淘宝账号从未签约邮储信用卡免密支付",
+    "channel": "仅限淘宝 App，先将邮储信用卡绑至关联的支付宝，结算时核对免密授权条款和优惠提示，自愿首次开通后支付",
+    "quota": "每日0点起，全期预计32万个名额，同卡或同淘宝账户合计1次",
+    "conditions": "限大陆实名且绑定有效大陆手机号的支付宝用户。天猫超市、天猫国际、苹果官方旗舰店、闲鱼、百亿补贴及虚拟商品等除外。不与支付宝其他优惠叠加。免密会改变后续支付授权，请按需选择。",
+    "excluded_product_ids": [
+      "cn-f37100748f7b2ee35cdf",
+      "cn-22161f2e9efc20f8d7cb",
+      "cn-6e0ba3e991a10f88cca5"
+    ]
+  },
+  {
+    "id": "psbc-opening-gift-2612",
+    "bank": "中国邮政储蓄银行",
+    "type": "信用卡",
+    "title": "12月指定主卡新客激活礼包",
+    "region": "全国",
+    "issuer": "不限",
+    "exclude": [],
+    "products": [
+      "邮储银行美国运通®生活+卡",
+      "万事达耀享世界卡",
+      "万事达悦享世界卡"
+    ],
+    "source": "公开规则",
+    "eligibility": "个人资格与剩余名额以官方页面为准",
+    "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
+    "checked_at": "2026-12-28T11:28:18+08:00",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "application_end": "2026-12-31",
+    "kind": "opening_offer",
+    "main": true,
+    "category": [
+      "开卡"
+    ],
+    "action": "领券",
+    "payments": [
+      "微信支付",
+      "支付宝"
+    ],
+    "platforms": [],
+    "deal_type": "开卡礼",
+    "short_benefit": "208元券包",
+    "benefit": "天天福利版含1张满60减30元券（7天有效），次日起连续89天每天1张满10减2元券（仅当天可用）。非现金。",
+    "threshold": "12月核发指定主卡并激活。限未持有过邮储信用卡主卡的新客或特定邀约客户",
+    "channel": "激活达标后7天内（含当天），邮储银行 App → 信用卡 → 信用卡活动 → 2026年12月新客开卡礼，微信或支付宝二选一，选定不可改",
+    "quota": "共75752份，每人1次，领完即止",
+    "conditions": "另含部分银联单标、美运及万事达卡，部分专案渠道、分期卡及京东、盒马、瑞幸等卡除外。须本人用邮储信用卡支付，部分商户和交易除外，不叠加。未持有过他行信用卡主卡的初心尊享客户还可改选大额惊喜版，部分券门槛达8000元。",
+    "redemption_note": "12月31日为核卡截止日。激活达标日起7天内且最晚2027年1月31日前（含当日）领取，以较早者为准。",
+    "card_requirement": "仅列部分指定产品，更多适用卡种及专案码限制见官方细则第2至4条。本人资格和可选礼包以活动页为准。",
+    "product_ids": [
+      "cn-bacfad20bd04a569c271",
+      "cn-0d73930aaf64e238f30f",
+      "cn-e79c78a1489f2f94de91"
+    ]
+  },
+  {
+    "id": "hxb-ctrip-202607",
+    "bank": "华夏银行",
+    "title": "携程旅行银联支付三档优惠",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-07-05",
+    "end": "2027-06-30",
+    "category": [
+      "旅游"
+    ],
+    "action": "直接支付",
+    "threshold": "单笔实付满300、3000或8000元",
+    "benefit": "满300随机减6至66元，满3000减26元，满8000减66元，达标后选一档",
+    "channel": "先在华彩生活开通并升级云闪付网络支付授权，再到携程旅行App选择云闪付或华彩生活，使用绑定的华夏银联信用卡支付",
+    "quota": "三档每日分别245、20、8名，每人每月1次，全期4次",
+    "conditions": "主附卡均可，须银联转接。民宿、到店付或担保房型、保险、12306火车票、储值类等不参加，不与携程积分、红包、会员卡同享",
+    "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026082116471843918/index.shtml",
+    "checked_at": "2026-12-28T11:33:18+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准",
+    "payments": [
+      "云闪付",
+      "华彩生活"
+    ],
+    "platforms": [
+      "携程"
+    ],
+    "deal_type": "随机减",
+    "short_benefit": "满300随机减6至66元",
+    "network": "银联",
+    "card_requirement": "须为62开头的银联信用卡"
+  },
+  {
+    "id": "hxb-monthly-202612",
+    "bank": "华夏银行",
+    "title": "月刷越有礼达标用积分换券",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "category": [
+      "购物"
+    ],
+    "action": "领券",
+    "threshold": "12月入账累计满3000、10000、30000元，每档另需10积分",
+    "benefit": "三档分别兑换5、10、30元微信及支付宝混合券包，或每档选5000奖励积分",
+    "channel": "华彩生活App → 权益平台 → 月刷越有礼，达标次日且最早12月7日起至2027年1月5日，三档每日分别13:00、13:30、14:00起至23:59兑换",
+    "quota": "每档限兑1次，最多3档，限量先到先得",
+    "conditions": "附卡交易并主卡，取现、转账、消费转分期不计，退款冲减。券到账30天内提领，绑定或领取后15天内使用，1、2、5、10元券分别满10、20、50、100元可用",
+    "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026120115090934540/index.shtml",
+    "checked_at": "2026-12-28T11:33:18+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准",
+    "payments": [
+      "微信支付",
+      "支付宝"
+    ],
+    "platforms": [],
+    "deal_type": "积分",
+    "short_benefit": "最高45元券包",
+    "main": true,
+    "network": "银联",
+    "card_requirement": "限62开头的银联信用卡主卡，卡产品须在活动前已发行"
+  },
+  {
+    "id": "hxb-bind-202608",
+    "bank": "华夏银行",
+    "title": "快捷支付首次绑卡分月领券",
+    "type": "信用卡",
+    "products": [],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-08-01",
+    "end": "2026-12-31",
+    "category": [
+      "购物"
+    ],
+    "action": "领券",
+    "threshold": "首次绑定指定支付渠道，每张3元券满20元可用",
+    "benefit": "微信支付、支付宝、云闪付每个渠道各3张3元券，分3个月生效",
+    "channel": "华彩生活App搜索“一键绑卡”办理，达标次月第10个工作日14点至月底，进入权益平台 → 活动中心 → 快捷支付绑卡有礼领取",
+    "quota": "每渠道限一次，解绑重绑、绑定后解绑均不计",
+    "conditions": "仅主卡，券到账后30天内提领，绑定后到账起7天内有效，须使用华夏信用卡，每笔限1张",
+    "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026082116423840303/index.shtml",
+    "checked_at": "2026-12-28T11:33:18+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准",
+    "payments": [
+      "微信支付",
+      "支付宝",
+      "云闪付"
+    ],
+    "platforms": [],
+    "deal_type": "赠礼",
+    "short_benefit": "每渠道9元券，最高27元",
+    "main": true,
+    "network": "银联",
+    "card_requirement": "2026年1月前开卡的银联或银联双标信用卡主卡，须符合官方首次绑卡条件"
+  },
+  {
+    "id": "hxb-gold-2027",
+    "bank": "华夏银行",
+    "title": "易达金卡交易免次年年费",
+    "type": "信用卡",
+    "products": [
+      "华夏易达金卡"
+    ],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2027-01-01",
+    "end": "2027-12-31",
+    "category": [
+      "年费"
+    ],
+    "action": "自动",
+    "threshold": "每年交易1笔",
+    "benefit": "主卡核卡首年免年费，每年交易1笔免次年年费，金卡主卡标准价200元/年",
+    "channel": "持卡交易后核对账单，疑问咨询华夏银行信用卡客服",
+    "quota": "按卡每年核算",
+    "conditions": "首年按核发起12个账期计算，实际收费以银行为准",
+    "url": "https://creditcard.hxb.com.cn/creditcard/khfw/zygg/2026122117200252374/index.shtml",
+    "checked_at": "2026-12-28T11:33:18+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准",
+    "payments": [],
+    "platforms": [],
+    "deal_type": "减免",
+    "short_benefit": "1笔免次年年费",
+    "main": true,
+    "product_ids": [
+      "cn-bbcd54584fada94444ca"
+    ]
+  },
+  {
+    "id": "hxb-new-202604",
+    "bank": "华夏银行",
+    "title": "畅享新户礼每月达标领券",
+    "type": "信用卡",
+    "products": [
+      "华夏信用卡银联人民币白金卡",
+      "华夏精英·尊尚白金信用卡",
+      "华夏国潮动漫卡（白金卡）",
+      "畅行华夏·尊尚白金信用卡",
+      "畅行华夏·白金信用卡"
+    ],
+    "region": "全国",
+    "exclude": [],
+    "issuer": "不限",
+    "start": "2026-04-01",
+    "end": "2026-12-31",
+    "category": [
+      "购物"
+    ],
+    "action": "领券",
+    "threshold": "核卡当月起7个自然月，每月累计消费满599元",
+    "benefit": "每月30元，微信或支付宝立减金、滴滴快车或美团外卖券四选一",
+    "channel": "达标次日收到短信后至达标日起第30天，在华彩生活App → 权益平台 → 活动中心领取",
+    "quota": "每月限1次，库存有限",
+    "conditions": "从未持有华夏信用卡主卡或距最近销户超过12个自然月，按活动期首张核发卡判断。按入账统计，退款、撤销、冲正、消费转分期不计，领后30天内绑定或兑换，微信券满30减5。年费另按卡种核实",
+    "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026051202580471101/index.shtml",
+    "checked_at": "2026-12-28T11:33:18+08:00",
+    "source": "公开规则",
+    "eligibility": "个人资格和剩余名额以官方页面为准",
+    "payments": [
+      "微信支付",
+      "支付宝"
+    ],
+    "platforms": [
+      "滴滴",
+      "美团"
+    ],
+    "deal_type": "赠礼",
+    "short_benefit": "最高210元券",
+    "kind": "opening_offer",
+    "application_end": "2026-12-31",
+    "main": true,
+    "redemption_note": "核卡当月起7个自然月内逐月达标领取",
+    "product_ids": [
+      "cn-76fb5c9689fd90501059",
+      "cn-fd9f69efc200f1844394",
+      "cn-2316166b91c4e9b0f0e9",
+      "cn-1d3679a26e17bf55ff0d",
+      "cn-03e0fbc21c9d30e4972d"
+    ]
+  },
+  {
+    "bank": "中信银行",
+    "type": "信用卡",
+    "products": [],
+    "exclude": [],
+    "issuer": "不限",
+    "end": "2026-12-31",
+    "payments": [],
+    "platforms": [],
+    "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
+    "source": "官方公开活动规则",
+    "eligibility": "个人资格、库存和最终优惠以活动页为准",
+    "checked_at": "2026-12-28T11:29:05+08:00",
+    "id": "citic-nine-26q4",
+    "main": true,
+    "title": "中信9分享兑达标换品牌券",
+    "category": [
+      "积分",
+      "餐饮",
+      "购物"
+    ],
+    "start": "2026-10-01",
+    "region": "全国",
+    "action": "领券",
+    "threshold": "当月合格交易满1999、3999、9999元，各解锁1次对应档位兑换",
+    "benefit": "每次凭达标资格加9积分，换星巴克、京东等品牌券或指定礼品",
+    "channel": "动卡空间 App 搜“9分享兑”，每天10点起在对应档位兑换，无需报名",
+    "quota": "每月最多3次，礼品每日限量，不可跨档",
+    "conditions": "须持卡超过12个月、卡片正常且无逾期，仅持公务卡或蓝卡者除外。多卡合并，附属卡交易计入主卡。达标资格可能延迟1至4天到账",
+    "redemption_note": "规则列明资格一般至次月5日有效，本期活动截至12月31日，跨年能否兑换须查看 App。",
+    "card_requirement": "中信信用卡主卡，持卡超过12个月，非仅持公务卡或蓝卡",
+    "deal_type": "积分",
+    "short_benefit": "达标加9积分兑券"
+  },
+  {
+    "bank": "不限银行卡",
+    "type": "任意银行卡",
+    "products": [],
+    "exclude": [],
+    "issuer": "不限",
+    "end": "2026-12-31",
+    "payments": [
+      "云闪付"
+    ],
+    "platforms": [
+      "美团",
+      "美团闪购"
+    ],
+    "url": "https://source.meituan.com/flash-sale/national-subsidy-month",
+    "source": "官方公开活动规则",
+    "eligibility": "个人资格、库存和最终优惠以活动页为准",
+    "checked_at": "2026-12-28T11:29:05+08:00",
+    "id": "meituan-sh-digital-26",
+    "publisher": "美团",
+    "region": "指定城市",
+    "cities": [
+      "上海"
+    ],
+    "start": "2026-01-01",
+    "title": "上海美团闪购数码购新补贴",
+    "category": [
+      "网购",
+      "购物"
+    ],
+    "action": "领券",
+    "threshold": "指定手机、平板或智能手表手环，单件优惠后售价不超过6000元",
+    "benefit": "按最终售价补贴15%，每件最高500元",
+    "channel": "美团 App 搜“国家补贴”，领取上海资格券，选活动商品单独下单，云闪付绑定62开头银行卡支付",
+    "quota": "每人每类1件，手表和手环合并计算，须先获补贴资格",
+    "conditions": "限个人，定位和收货地址均在上海。美团、云闪付实名和付款人需一致。手机平板按要求验机激活。须在资格券有效期内使用，最迟12月31日完成购买并开票",
+    "network": "银联",
+    "card_requirement": "云闪付绑定的62开头银行卡",
+    "deal_type": "补贴",
+    "short_benefit": "补贴15% 最高500元"
+  },
+  {
+    "bank": "不限银行卡",
+    "type": "任意银行卡",
+    "products": [],
+    "exclude": [],
+    "issuer": "不限",
+    "end": "2026-12-31",
+    "payments": [],
+    "platforms": [
+      "美团",
+      "美团外卖"
+    ],
+    "url": "https://source.meituan.com/food-delivery/xindian-shichi-fanxian",
+    "source": "官方公开活动规则",
+    "eligibility": "个人资格、库存和最终优惠以活动页为准",
+    "checked_at": "2026-12-28T11:29:05+08:00",
+    "id": "meituan-new-store-2610",
+    "publisher": "美团",
+    "region": "以活动页门店为准",
+    "start": "2026-10-19",
+    "title": "美团外卖新店试吃返现",
+    "category": [
+      "餐饮"
+    ],
+    "action": "报名",
+    "threshold": "先抢门店名额，30分钟内在同店下单，不得晚于当日24点",
+    "benefit": "按门店比例返至美团钱包，官方示例为实付返40%、封顶10元，具体比例和上限看报名页",
+    "channel": "美团 App 进入外卖，找“新店邀你来试吃”会场，报名后从会场下单。订单完成后约24小时查美团钱包",
+    "quota": "每天最多报名5家，同店每天最多1次、每周最多3次，取消报名占名额",
+    "conditions": "仅限本会场商户。全部或部分退款、拼好饭、自取、神枪手商品券、使用超级外卖福利或叠叠券页面优惠券的订单不返。预订单须次日23:59前完成",
+    "deal_type": "返现",
+    "short_benefit": "门店返现 示例最高10元"
+  },
+  {
+    "bank": "不限银行卡",
+    "type": "任意银行卡",
+    "products": [],
+    "exclude": [],
+    "issuer": "不限",
+    "end": "2026-12-31",
+    "payments": [],
+    "platforms": [
+      "美团",
+      "美团外卖"
+    ],
+    "url": "https://source.meituan.com/food-delivery/tiantian-jintie-fanxian",
+    "source": "官方公开活动规则",
+    "eligibility": "个人资格、库存和最终优惠以活动页为准",
+    "checked_at": "2026-12-28T11:29:05+08:00",
+    "id": "meituan-allowance-2610",
+    "publisher": "美团",
+    "region": "部分城市随机开放",
+    "start": "2026-10-19",
+    "title": "美团外卖天天津贴叠加优惠",
+    "category": [
+      "餐饮"
+    ],
+    "action": "领券",
+    "threshold": "实付须达到券面门槛，限在津贴页下单配送",
+    "benefit": "随机发放津贴，可叠加满减、折扣、神券。官方展示的新客示例为满20减3.5元，实际看券面",
+    "channel": "美团 App 搜“天天津贴”，在津贴页查看本人额度、门槛及有效期，从本页选店下单",
+    "quota": "部分城市随机向部分用户开放，发放数量和可用时段以当地会场为准",
+    "conditions": "自取订单不参与。新客三单任务不计抽返现页面订单。多张津贴由平台决定抵扣顺序，部分退款不退津贴",
+    "deal_type": "满减",
+    "short_benefit": "随机津贴 示例减3.5元"
   }
 ]
