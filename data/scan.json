@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "generated_at": "2026-12-28T14:54:08+08:00",
-  "completed_at": "2026-12-28T14:55:17+08:00",
+  "generated_at": "2026-12-29T06:38:59+08:00",
+  "completed_at": "2026-12-29T06:40:09+08:00",
   "coverage": {
     "registered": 128,
     "attempted": 128,
@@ -9,10 +9,10 @@
     "failed_or_unverified": 74,
     "skipped": 0,
     "detail_attempts": 16,
-    "detail_read": 3,
+    "detail_read": 7,
     "offer_checks": 97,
     "offer_checks_read": 48,
-    "review_required": 0
+    "review_required": 3
   },
   "sources": [
     {
@@ -24,7 +24,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "a11e9b2ccd92cd68e7043a5410c32cb53fa0ca691d2639289cdb42a9ba9b6790",
       "last_read_at": "2026-12-28T00:48:18+08:00",
-      "attempted_at": "2026-12-28T14:54:08+08:00"
+      "attempted_at": "2026-12-29T06:38:59+08:00"
     },
     {
       "bank": "中国工商银行",
@@ -34,8 +34,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "8e5b9e42d04e9d317f842ec7e0be2f291242ee857e422de318cb77f3b63a9306",
-      "last_read_at": "2026-12-28T14:54:10+08:00",
-      "attempted_at": "2026-12-28T14:54:10+08:00",
+      "last_read_at": "2026-12-29T06:39:02+08:00",
+      "attempted_at": "2026-12-29T06:39:02+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -50,7 +50,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "3090c20aa3f0ff769ee5fcb6bf90ccbb75cdbb315df9f3783f457ad0f4b408fc",
       "last_read_at": "2026-12-28T00:48:18+08:00",
-      "attempted_at": "2026-12-28T14:54:08+08:00"
+      "attempted_at": "2026-12-29T06:38:59+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -61,7 +61,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "3bbe69038b82d810181907a27187abfeffb79379347ec821cc598ba0e90f6fdd",
       "last_read_at": "2026-12-28T00:48:21+08:00",
-      "attempted_at": "2026-12-28T14:54:10+08:00"
+      "attempted_at": "2026-12-29T06:39:01+08:00"
     },
     {
       "bank": "中国银行",
@@ -70,7 +70,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00"
+      "attempted_at": "2026-12-29T06:38:59+08:00"
     },
     {
       "bank": "中国银行",
@@ -79,7 +79,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:11+08:00"
+      "attempted_at": "2026-12-29T06:39:02+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -90,7 +90,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "1627b773e9d6244eab8aca6166bb919131e10e649fa3d0f45e4244c6efaac21a",
       "last_read_at": "2026-12-28T00:48:18+08:00",
-      "attempted_at": "2026-12-28T14:54:08+08:00"
+      "attempted_at": "2026-12-29T06:38:59+08:00"
     },
     {
       "bank": "交通银行",
@@ -99,7 +99,7 @@
       "scope": "share",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00"
+      "attempted_at": "2026-12-29T06:38:59+08:00"
     },
     {
       "bank": "交通银行",
@@ -108,7 +108,7 @@
       "scope": "share",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:10+08:00"
+      "attempted_at": "2026-12-29T06:39:00+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -118,8 +118,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "a33ae760d4184ba898ad6f837a7ade06cacd8b21c6d7fc380479f8cc4c370621",
-      "last_read_at": "2026-12-28T14:54:10+08:00",
-      "attempted_at": "2026-12-28T14:54:10+08:00",
+      "last_read_at": "2026-12-29T06:39:00+08:00",
+      "attempted_at": "2026-12-29T06:39:00+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -135,8 +135,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "735902e4d9460adb0ef48c4afcafd0e5e6344cd96861cfc2cd8f6af2340ee905",
-      "last_read_at": "2026-12-28T14:54:13+08:00",
-      "attempted_at": "2026-12-28T14:54:13+08:00",
+      "last_read_at": "2026-12-29T06:39:05+08:00",
+      "attempted_at": "2026-12-29T06:39:05+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -152,8 +152,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "3a6d4247e0ce9ef43adb6c097d29e74df563e1af20f8f022239d4ce8482bef78",
-      "last_read_at": "2026-12-28T14:54:15+08:00",
-      "attempted_at": "2026-12-28T14:54:15+08:00",
+      "last_read_at": "2026-12-29T06:39:07+08:00",
+      "attempted_at": "2026-12-29T06:39:07+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -169,8 +169,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "3c5ddd94d5d1ff7ae4170bce1ec1bd0adcbaf1690ed71105838cb85ea236343a",
-      "last_read_at": "2026-12-28T14:54:17+08:00",
-      "attempted_at": "2026-12-28T14:54:17+08:00",
+      "last_read_at": "2026-12-29T06:39:09+08:00",
+      "attempted_at": "2026-12-29T06:39:09+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -185,7 +185,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:14+08:00"
+      "attempted_at": "2026-12-29T06:39:04+08:00"
     },
     {
       "bank": "中国银联",
@@ -195,8 +195,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "ef02b06f7df1bbe7b69afde181412e2529c3d1d0a5f51040b2aa6ff6939c7946",
-      "last_read_at": "2026-12-28T14:54:20+08:00",
-      "attempted_at": "2026-12-28T14:54:20+08:00",
+      "last_read_at": "2026-12-29T06:39:08+08:00",
+      "attempted_at": "2026-12-29T06:39:08+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -210,8 +210,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -228,8 +228,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "748f05b69ef30ab8cd12b2bc2c7e70b8e0c608a6480f4661e9279be525c41257",
-      "last_read_at": "2026-12-28T14:54:29+08:00",
-      "attempted_at": "2026-12-28T14:54:29+08:00",
+      "last_read_at": "2026-12-29T06:39:17+08:00",
+      "attempted_at": "2026-12-29T06:39:17+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -247,7 +247,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "e7a446d09e5c6660cea47914e2a58d92fe1d1202aa7f8ade6750b9d0e1ff4ec6",
       "last_read_at": "2026-12-28T00:48:23+08:00",
-      "attempted_at": "2026-12-28T14:54:11+08:00"
+      "attempted_at": "2026-12-29T06:39:02+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -256,12 +256,12 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "read",
-      "digest": "da1e0ebd70243c918b2076d9d98e3028a82370acaf86ac271eb9d76e11d83a83",
-      "last_read_at": "2026-12-28T14:54:19+08:00",
-      "attempted_at": "2026-12-28T14:54:19+08:00",
-      "changed": false,
+      "digest": "f636a47d4e7916173ca238e63498604ea87cf2f023a72f20b5b056ca47ca132a",
+      "last_read_at": "2026-12-29T06:39:11+08:00",
+      "attempted_at": "2026-12-29T06:39:11+08:00",
+      "changed": true,
       "first_read": false,
-      "candidate_count": 5,
+      "candidate_count": 6,
       "partner_mentions": [
         "支付宝"
       ]
@@ -273,7 +273,7 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:13+08:00"
+      "attempted_at": "2026-12-29T06:39:03+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -284,7 +284,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "e4cfc2d09a8e81750fc9ebdfc99c8db3868ad654caa1ffa53e8d228900d291b7",
       "last_read_at": "2026-12-28T00:48:22+08:00",
-      "attempted_at": "2026-12-28T14:54:12+08:00"
+      "attempted_at": "2026-12-29T06:39:01+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -295,7 +295,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "2adee5a394cc524c43789040abe7b26d6245a35bd0bb51ebfc065d3f5ad98870",
       "last_read_at": "2026-12-28T00:48:24+08:00",
-      "attempted_at": "2026-12-28T14:54:13+08:00"
+      "attempted_at": "2026-12-29T06:39:03+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -305,8 +305,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "fa776c7b980e64a8b973b75fda1a0849d2e4bf238c7d6ad27a21507f2e89ece5",
-      "last_read_at": "2026-12-28T14:54:22+08:00",
-      "attempted_at": "2026-12-28T14:54:22+08:00",
+      "last_read_at": "2026-12-29T06:39:13+08:00",
+      "attempted_at": "2026-12-29T06:39:13+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -323,8 +323,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "608c8063f1e3258a5eefd3f9ba7d85cc1643a545c6412adc0a400c00fae53197",
-      "last_read_at": "2026-12-28T14:54:23+08:00",
-      "attempted_at": "2026-12-28T14:54:23+08:00",
+      "last_read_at": "2026-12-29T06:39:15+08:00",
+      "attempted_at": "2026-12-29T06:39:15+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -343,7 +343,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "bb83bc3c05d75e76256638c0deb3944b0a60409bdad5ce17baf6188f8122c55d",
       "last_read_at": "2026-12-28T00:48:26+08:00",
-      "attempted_at": "2026-12-28T14:54:14+08:00"
+      "attempted_at": "2026-12-29T06:39:05+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -353,8 +353,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "06f5a2917d7f4d243158592c207581242bc03c9b5af400d43a9630394aa8daa5",
-      "last_read_at": "2026-12-28T14:54:26+08:00",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
+      "last_read_at": "2026-12-29T06:39:17+08:00",
+      "attempted_at": "2026-12-29T06:39:17+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 10,
@@ -372,8 +372,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "ea4a111e5a6bbdb67582bf51a85328578591ed3f3729395cbe8b43fe7252cf96",
-      "last_read_at": "2026-12-28T14:54:27+08:00",
-      "attempted_at": "2026-12-28T14:54:27+08:00",
+      "last_read_at": "2026-12-29T06:39:18+08:00",
+      "attempted_at": "2026-12-29T06:39:18+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 4,
@@ -388,7 +388,7 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:26+08:00"
+      "attempted_at": "2026-12-29T06:39:15+08:00"
     },
     {
       "bank": "兴业银行",
@@ -397,7 +397,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:29+08:00"
+      "attempted_at": "2026-12-29T06:39:17+08:00"
     },
     {
       "bank": "中国光大银行",
@@ -407,8 +407,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "9f8790dfa3d99b06a755d986f88e1821ad652621207ddb315527cc964ea0bb69",
-      "last_read_at": "2026-12-28T14:54:26+08:00",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
+      "last_read_at": "2026-12-29T06:39:19+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -423,7 +423,7 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "unreadable_or_access_gate",
-      "attempted_at": "2026-12-28T14:54:35+08:00"
+      "attempted_at": "2026-12-29T06:39:26+08:00"
     },
     {
       "bank": "上海浦东发展银行",
@@ -434,7 +434,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "3ed60d3a9a6a9d8dd085d74011e658010941cb6d5579383509f1757c63cd1c2f",
       "last_read_at": "2026-12-28T00:48:42+08:00",
-      "attempted_at": "2026-12-28T14:54:38+08:00"
+      "attempted_at": "2026-12-29T06:39:28+08:00"
     },
     {
       "bank": "华夏银行",
@@ -444,8 +444,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c84e5e4ca872a51bd48dce7505e9662b3496a03044c14ffdfb5a6698317a8a9e",
-      "last_read_at": "2026-12-28T14:54:38+08:00",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "last_read_at": "2026-12-29T06:39:28+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -460,7 +460,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00"
+      "attempted_at": "2026-12-29T06:39:29+08:00"
     },
     {
       "bank": "平安银行",
@@ -470,8 +470,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c2faa5e74039dad8fc7806708e40ef5ab9595b172d1c05467566b124fa4c9000",
-      "last_read_at": "2026-12-28T14:54:40+08:00",
-      "attempted_at": "2026-12-28T14:54:40+08:00",
+      "last_read_at": "2026-12-29T06:39:30+08:00",
+      "attempted_at": "2026-12-29T06:39:30+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -488,7 +488,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "a6997359b5747a79a0b0d40c8dd346e2c3790df39f77cad0d67d7f7524a2bad7",
       "last_read_at": "2026-12-28T00:46:42+08:00",
-      "attempted_at": "2026-12-28T14:54:42+08:00"
+      "attempted_at": "2026-12-29T06:39:31+08:00"
     },
     {
       "bank": "中国银联",
@@ -498,8 +498,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "42fcbaaac6ec181ad514f7bc0ff6435f7b1df6bc92d1cf6349153907a3e7e372",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -514,7 +514,7 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:44+08:00"
+      "attempted_at": "2026-12-29T06:39:33+08:00"
     },
     {
       "bank": "美团",
@@ -524,8 +524,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "380112b6069d2007b0f8e275fee1f84caf4a479564bc8094eef3dc8741bd33a7",
-      "last_read_at": "2026-12-28T14:54:45+08:00",
-      "attempted_at": "2026-12-28T14:54:45+08:00",
+      "last_read_at": "2026-12-29T06:39:34+08:00",
+      "attempted_at": "2026-12-29T06:39:34+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 1,
@@ -538,7 +538,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:45+08:00"
+      "attempted_at": "2026-12-29T06:39:35+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -549,7 +549,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "4d33e63faf3c26c7c33aab1d9c451d5e900e654622af1c8512a772ab36af129c",
       "last_read_at": "2026-12-28T00:48:25+08:00",
-      "attempted_at": "2026-12-28T14:54:14+08:00"
+      "attempted_at": "2026-12-29T06:39:03+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -560,7 +560,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "27b2c37e681c438fe8cb55f2cc3fabadc373ad79765b59bf0b99f03288c839cc",
       "last_read_at": "2026-12-28T00:48:26+08:00",
-      "attempted_at": "2026-12-28T14:54:16+08:00"
+      "attempted_at": "2026-12-29T06:39:04+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -571,7 +571,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "9dfb28109cbde4f014173e090393409e27895c63fda8e3ff0daf8b6def4d9ebc",
       "last_read_at": "2026-12-28T00:48:28+08:00",
-      "attempted_at": "2026-12-28T14:54:17+08:00"
+      "attempted_at": "2026-12-29T06:39:05+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -582,7 +582,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "05640ecedbd2dba937b0649688d1368a84dc5097c0336681b9c3dbc45a9ec6d5",
       "last_read_at": "2026-12-28T00:48:30+08:00",
-      "attempted_at": "2026-12-28T14:54:18+08:00"
+      "attempted_at": "2026-12-29T06:39:06+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -593,7 +593,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "9b2c89650435466ed115bf46730a497f80179c0beff4f3cc739a49fb1e380b48",
       "last_read_at": "2026-12-28T00:48:31+08:00",
-      "attempted_at": "2026-12-28T14:54:19+08:00"
+      "attempted_at": "2026-12-29T06:39:08+08:00"
     },
     {
       "bank": "中国工商银行",
@@ -603,8 +603,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "9bd194d7066198daf94c546e45b7b2e8ef4d6e2e991a14b00f10351914682d45",
-      "last_read_at": "2026-12-28T14:54:15+08:00",
-      "attempted_at": "2026-12-28T14:54:15+08:00",
+      "last_read_at": "2026-12-29T06:39:06+08:00",
+      "attempted_at": "2026-12-29T06:39:06+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -622,8 +622,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "4305d87906a66c212f9d2fbf2bf8e713a54f947ac0708ab10adb4b8c5a67d25b",
-      "last_read_at": "2026-12-28T14:54:43+08:00",
-      "attempted_at": "2026-12-28T14:54:43+08:00",
+      "last_read_at": "2026-12-29T06:39:33+08:00",
+      "attempted_at": "2026-12-29T06:39:33+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 4,
@@ -637,8 +637,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "a5223057e469d14d0ca8adc63025f51658cb5c2014a80e0d1368807f4677a198",
-      "last_read_at": "2026-12-28T14:54:47+08:00",
-      "attempted_at": "2026-12-28T14:54:47+08:00",
+      "last_read_at": "2026-12-29T06:39:35+08:00",
+      "attempted_at": "2026-12-29T06:39:35+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -653,7 +653,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "e99e24c8bdd31a4d744ecf378a4ae9901f50f5d0e1cfe2d95285032ca8a4f59a",
       "last_read_at": "2026-12-28T00:48:27+08:00",
-      "attempted_at": "2026-12-28T14:54:15+08:00"
+      "attempted_at": "2026-12-29T06:39:06+08:00"
     },
     {
       "bank": "美团",
@@ -663,8 +663,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "17bba5eb87705a0b22697185a7868bb8fadebbd9409e1e6a6a7a32881e4aec0b",
-      "last_read_at": "2026-12-28T14:54:49+08:00",
-      "attempted_at": "2026-12-28T14:54:49+08:00",
+      "last_read_at": "2026-12-29T06:39:39+08:00",
+      "attempted_at": "2026-12-29T06:39:39+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 6,
@@ -679,7 +679,7 @@
       "scope": "directory",
       "trust": "official_host",
       "status": "no_payment_content",
-      "attempted_at": "2026-12-28T14:54:47+08:00"
+      "attempted_at": "2026-12-29T06:39:36+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -689,8 +689,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c363fe56b9ee06b54bdae3d0a5b04c10918fcaa024675980b27d52d1ed198e55",
-      "last_read_at": "2026-12-28T14:54:29+08:00",
-      "attempted_at": "2026-12-28T14:54:29+08:00",
+      "last_read_at": "2026-12-29T06:39:21+08:00",
+      "attempted_at": "2026-12-29T06:39:21+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -704,8 +704,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "6c6ff1820c176b94f678db161fa9698b2a47fc9f318b74189d3a71c002d6c914",
-      "last_read_at": "2026-12-28T14:54:31+08:00",
-      "attempted_at": "2026-12-28T14:54:31+08:00",
+      "last_read_at": "2026-12-29T06:39:22+08:00",
+      "attempted_at": "2026-12-29T06:39:22+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -722,7 +722,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "9e58677063b75f1d81b05cecf613dc33c390230058e77741f3e57394531128bf",
       "last_read_at": "2026-12-28T00:48:29+08:00",
-      "attempted_at": "2026-12-28T14:54:16+08:00"
+      "attempted_at": "2026-12-29T06:39:07+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -733,7 +733,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "9f1403780238e6aa0d47be429c579f4bb524619ecea9077d52abf8b7d8a8ffae",
       "last_read_at": "2026-12-28T00:48:30+08:00",
-      "attempted_at": "2026-12-28T14:54:17+08:00"
+      "attempted_at": "2026-12-29T06:39:08+08:00"
     },
     {
       "bank": "中信银行",
@@ -743,8 +743,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "f26725115203bcce688d398d29747ba43146a41dd7a29dbf3dca0d006df1cabb",
-      "last_read_at": "2026-12-28T14:54:32+08:00",
-      "attempted_at": "2026-12-28T14:54:32+08:00",
+      "last_read_at": "2026-12-29T06:39:20+08:00",
+      "attempted_at": "2026-12-29T06:39:20+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -765,8 +765,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c3cd0757022378196b26e02dc100f5214575536e222737325f7a91095495907c",
-      "last_read_at": "2026-12-28T14:54:33+08:00",
-      "attempted_at": "2026-12-28T14:54:33+08:00",
+      "last_read_at": "2026-12-29T06:39:24+08:00",
+      "attempted_at": "2026-12-29T06:39:24+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -784,7 +784,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "c762ff847381eac8c56dcd4692cdddce5f47a6a226c3d9276f9d2853ce4deeb6",
       "last_read_at": "2026-12-28T00:48:32+08:00",
-      "attempted_at": "2026-12-28T14:54:19+08:00"
+      "attempted_at": "2026-12-29T06:39:09+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -795,7 +795,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "cf15b5ca936238057a9b99e3c896d53f923c1b2b61c77c8bc24a3d3f9892b720",
       "last_read_at": "2026-12-28T00:48:34+08:00",
-      "attempted_at": "2026-12-28T14:54:20+08:00"
+      "attempted_at": "2026-12-29T06:39:09+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -806,7 +806,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "92de40367f8d05b22ee265876e477e7065ca93b7b45ac69b1b15cbe88dedb992",
       "last_read_at": "2026-12-28T00:48:36+08:00",
-      "attempted_at": "2026-12-28T14:54:22+08:00"
+      "attempted_at": "2026-12-29T06:39:10+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -817,7 +817,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "f18a1976f2910f5067bbc9ffa337e813365aaf14582bd39c8da320f74d90a907",
       "last_read_at": "2026-12-28T00:48:37+08:00",
-      "attempted_at": "2026-12-28T14:54:23+08:00"
+      "attempted_at": "2026-12-29T06:39:11+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -828,7 +828,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "1c3b707790aa1cb728bc92a92d6123aef2d7b63bb00d9814febe3688bacb9369",
       "last_read_at": "2026-12-28T00:48:39+08:00",
-      "attempted_at": "2026-12-28T14:54:24+08:00"
+      "attempted_at": "2026-12-29T06:39:12+08:00"
     },
     {
       "bank": "中国光大银行",
@@ -838,8 +838,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c3517169b30c76efc2a381f3385311f3a6443ef6e3df5b93ea8eae13b75874ba",
-      "last_read_at": "2026-12-28T14:54:32+08:00",
-      "attempted_at": "2026-12-28T14:54:32+08:00",
+      "last_read_at": "2026-12-29T06:39:25+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -856,8 +856,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "12caac66f51dec535cac15d49248f9d00ad7650517d4eedf58140f61f1e670cf",
-      "last_read_at": "2026-12-28T14:54:34+08:00",
-      "attempted_at": "2026-12-28T14:54:34+08:00",
+      "last_read_at": "2026-12-29T06:39:27+08:00",
+      "attempted_at": "2026-12-29T06:39:27+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -872,7 +872,7 @@
       "scope": "detail",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:42+08:00"
+      "attempted_at": "2026-12-29T06:39:31+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -883,7 +883,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "610d312879c4bc7c33e615a6dae9cc54331f9b55ea2d867c335fe649ed9dbd89",
       "last_read_at": "2026-12-28T00:48:41+08:00",
-      "attempted_at": "2026-12-28T14:54:25+08:00"
+      "attempted_at": "2026-12-29T06:39:14+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -894,7 +894,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "5b6c871119be685ad2672c4b00390742b64af20addafb2f303591d7d70052930",
       "last_read_at": "2026-12-28T00:48:33+08:00",
-      "attempted_at": "2026-12-28T14:54:20+08:00"
+      "attempted_at": "2026-12-29T06:39:11+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -905,7 +905,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "9dfa181feb6ba92aa98f106067374d411b63ba225649a58d76bdaeed13a507b9",
       "last_read_at": "2026-12-28T00:48:34+08:00",
-      "attempted_at": "2026-12-28T14:54:21+08:00"
+      "attempted_at": "2026-12-29T06:39:12+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -916,7 +916,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "c8ff921675a68e4b95463f478bbbf156a427769b2a76ea893fd4d4c14266ce36",
       "last_read_at": "2026-12-28T00:48:36+08:00",
-      "attempted_at": "2026-12-28T14:54:22+08:00"
+      "attempted_at": "2026-12-29T06:39:13+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -927,7 +927,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "f752a1812ec177bc6c1727a33488cfb9f2ba8210a85690fd141ccb0c10721f3b",
       "last_read_at": "2026-12-28T00:48:37+08:00",
-      "attempted_at": "2026-12-28T14:54:23+08:00"
+      "attempted_at": "2026-12-29T06:39:14+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -938,7 +938,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "0353462c4708e539368e121db07cefa649f78c7dac3b3ad826661e1112a915b0",
       "last_read_at": "2026-12-28T00:48:39+08:00",
-      "attempted_at": "2026-12-28T14:54:25+08:00"
+      "attempted_at": "2026-12-29T06:39:15+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -949,7 +949,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "eecee802780604edf60e43bc1b16a052276d69d44553266f0eaa13bf43bc1391",
       "last_read_at": "2026-12-28T00:48:40+08:00",
-      "attempted_at": "2026-12-28T14:54:26+08:00"
+      "attempted_at": "2026-12-29T06:39:17+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -960,7 +960,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "cbb8260e8e49f37c7daf5ead64fc2acb21f26014ba8395f40837e5381b6c2c0a",
       "last_read_at": "2026-12-28T00:48:42+08:00",
-      "attempted_at": "2026-12-28T14:54:27+08:00"
+      "attempted_at": "2026-12-29T06:39:18+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -970,8 +970,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "1e61bc1165c60bbe58619e8025a6555dc4b94f3a8001bce313d8de219f074bab",
-      "last_read_at": "2026-12-28T14:54:35+08:00",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "last_read_at": "2026-12-29T06:39:26+08:00",
+      "attempted_at": "2026-12-29T06:39:26+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -988,8 +988,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "db1f8d063544aa48ab2f733d47b52c33f71d23e042dd43c9ddc402d6762dd348",
-      "last_read_at": "2026-12-28T14:54:37+08:00",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "last_read_at": "2026-12-29T06:39:28+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1007,8 +1007,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "4b490f30099d0a8ef88d62b9ac4bce47bda639fbceb97afe2870ef3130d905d7",
-      "last_read_at": "2026-12-28T14:54:38+08:00",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "last_read_at": "2026-12-29T06:39:30+08:00",
+      "attempted_at": "2026-12-29T06:39:30+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1025,8 +1025,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "285ce2a71f3ebf2e51cd078953d25d4a5b2a7f443ce7a92241b053ed7f70ade7",
-      "last_read_at": "2026-12-28T14:54:40+08:00",
-      "attempted_at": "2026-12-28T14:54:40+08:00",
+      "last_read_at": "2026-12-29T06:39:32+08:00",
+      "attempted_at": "2026-12-29T06:39:32+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1042,8 +1042,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "2fd698b61e5bb47a0eb2ab0acdd7e08a191ce45e32554cab54adc16e608b544a",
-      "last_read_at": "2026-12-28T14:54:42+08:00",
-      "attempted_at": "2026-12-28T14:54:42+08:00",
+      "last_read_at": "2026-12-29T06:39:34+08:00",
+      "attempted_at": "2026-12-29T06:39:34+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1060,8 +1060,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "56cc9fd6448955869ba3347e79255db8a5b0d41e297ef980444131129efa4a1a",
-      "last_read_at": "2026-12-28T14:54:44+08:00",
-      "attempted_at": "2026-12-28T14:54:44+08:00",
+      "last_read_at": "2026-12-29T06:39:36+08:00",
+      "attempted_at": "2026-12-29T06:39:36+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1077,8 +1077,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "c9a05510bc9c7e6b0a9d543395cb869fc57ce0f6f7d450afa8c63ead2a5e3a77",
-      "last_read_at": "2026-12-28T14:54:46+08:00",
-      "attempted_at": "2026-12-28T14:54:46+08:00",
+      "last_read_at": "2026-12-29T06:39:38+08:00",
+      "attempted_at": "2026-12-29T06:39:38+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1092,8 +1092,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "1e6e61c6e3ddfb790bfdc811b9942bc755ae1bd97b8bd1351c11124afc96e7a5",
-      "last_read_at": "2026-12-28T14:54:48+08:00",
-      "attempted_at": "2026-12-28T14:54:48+08:00",
+      "last_read_at": "2026-12-29T06:39:39+08:00",
+      "attempted_at": "2026-12-29T06:39:39+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1109,8 +1109,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "32856e7a2085866feeb179d765822ac48bb52b256f5db7cbc3810ba509d15caa",
-      "last_read_at": "2026-12-28T14:54:49+08:00",
-      "attempted_at": "2026-12-28T14:54:49+08:00",
+      "last_read_at": "2026-12-29T06:39:41+08:00",
+      "attempted_at": "2026-12-29T06:39:41+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1126,8 +1126,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "07b4f276470cb351ddbdede5fa22cad3976fce3fd34ce1e41bb540b25c4b1626",
-      "last_read_at": "2026-12-28T14:54:51+08:00",
-      "attempted_at": "2026-12-28T14:54:51+08:00",
+      "last_read_at": "2026-12-29T06:39:43+08:00",
+      "attempted_at": "2026-12-29T06:39:43+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1144,8 +1144,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "0714ee17b93e98584b3660cda311aebf42ac831cd4879dc126887b5f30257d05",
-      "last_read_at": "2026-12-28T14:54:53+08:00",
-      "attempted_at": "2026-12-28T14:54:53+08:00",
+      "last_read_at": "2026-12-29T06:39:45+08:00",
+      "attempted_at": "2026-12-29T06:39:45+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1162,8 +1162,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "7d1614426c1148299189bccc98a301ef4e96ea2b56d1c472e133d1d4ad73be5c",
-      "last_read_at": "2026-12-28T14:54:35+08:00",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "last_read_at": "2026-12-29T06:39:22+08:00",
+      "attempted_at": "2026-12-29T06:39:22+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1180,8 +1180,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "05e990f4d9b5889271d800aa8349d27cd9581f90ef182e060920c38c2dbaa1bf",
-      "last_read_at": "2026-12-28T14:54:37+08:00",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "last_read_at": "2026-12-29T06:39:25+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1197,8 +1197,8 @@
       "trust": "official_host",
       "status": "read",
       "digest": "e10cf62874a78d12cc3880701786b29312c259f6554da7a988cc921a6e8009ee",
-      "last_read_at": "2026-12-28T14:54:55+08:00",
-      "attempted_at": "2026-12-28T14:54:55+08:00",
+      "last_read_at": "2026-12-29T06:39:47+08:00",
+      "attempted_at": "2026-12-29T06:39:47+08:00",
       "changed": false,
       "first_read": false,
       "candidate_count": 0,
@@ -1213,7 +1213,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:30+08:00"
+      "attempted_at": "2026-12-29T06:39:19+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1222,7 +1222,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:31+08:00"
+      "attempted_at": "2026-12-29T06:39:20+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1231,7 +1231,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:32+08:00"
+      "attempted_at": "2026-12-29T06:39:21+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1240,7 +1240,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:34+08:00"
+      "attempted_at": "2026-12-29T06:39:22+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1249,7 +1249,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:35+08:00"
+      "attempted_at": "2026-12-29T06:39:23+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1258,7 +1258,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:36+08:00"
+      "attempted_at": "2026-12-29T06:39:25+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1267,7 +1267,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:37+08:00"
+      "attempted_at": "2026-12-29T06:39:26+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1276,7 +1276,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00"
+      "attempted_at": "2026-12-29T06:39:27+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1285,7 +1285,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:40+08:00"
+      "attempted_at": "2026-12-29T06:39:28+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1294,7 +1294,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:41+08:00"
+      "attempted_at": "2026-12-29T06:39:29+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1303,7 +1303,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:42+08:00"
+      "attempted_at": "2026-12-29T06:39:31+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1312,7 +1312,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:43+08:00"
+      "attempted_at": "2026-12-29T06:39:32+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1321,7 +1321,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:44+08:00"
+      "attempted_at": "2026-12-29T06:39:33+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1330,7 +1330,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:46+08:00"
+      "attempted_at": "2026-12-29T06:39:34+08:00"
     },
     {
       "bank": "兴业银行",
@@ -1339,7 +1339,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:47+08:00"
+      "attempted_at": "2026-12-29T06:39:35+08:00"
     },
     {
       "bank": "中国工商银行",
@@ -1348,10 +1348,10 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "digest": "42b19645fcfa9a724f9c0f1fd85097f4eb2eda514faa9075c79fe63322b477f8",
-      "last_read_at": "2026-12-28T14:54:19+08:00",
-      "attempted_at": "2026-12-28T14:54:19+08:00",
-      "changed": false,
+      "digest": "f923c6b18f6d04f58f5907a461b43b09fde9fa3b91db2ba921e60927e9ce6ff2",
+      "last_read_at": "2026-12-29T06:39:10+08:00",
+      "attempted_at": "2026-12-29T06:39:10+08:00",
+      "changed": true,
       "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
@@ -1367,10 +1367,10 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "digest": "f03a4ca52edb2db7622f97cc7ca21f762e57ba56862b714ce10abf771278573b",
-      "last_read_at": "2026-12-28T14:54:22+08:00",
-      "attempted_at": "2026-12-28T14:54:22+08:00",
-      "changed": false,
+      "digest": "ac8caae7c7a3c0db8d781ea638a2badb868028a8e2cb63febd9235d6a091b5a7",
+      "last_read_at": "2026-12-29T06:39:13+08:00",
+      "attempted_at": "2026-12-29T06:39:13+08:00",
+      "changed": true,
       "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
@@ -1387,10 +1387,10 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "digest": "d1921b274717cb336b573c7a31359755677c2be10b759af83f756a0adea25dc0",
-      "last_read_at": "2026-12-28T14:54:26+08:00",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
-      "changed": false,
+      "digest": "8923c48b494d07976c53eb9cc7ac993c73d2fa6ddc9f1cf18793f646b2f1a04b",
+      "last_read_at": "2026-12-29T06:39:19+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
+      "changed": true,
       "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
@@ -1410,7 +1410,7 @@
       "status": "robots_or_access_unconfirmed",
       "digest": "634e70a2772cd73e5d96111bac75345eaae67f2dd5d9df862ac416a43a3be731",
       "last_read_at": "2026-12-28T00:48:45+08:00",
-      "attempted_at": "2026-12-28T14:54:40+08:00"
+      "attempted_at": "2026-12-29T06:39:30+08:00"
     },
     {
       "bank": "中国银行",
@@ -1419,7 +1419,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:14+08:00"
+      "attempted_at": "2026-12-29T06:39:04+08:00"
     },
     {
       "bank": "招商银行",
@@ -1428,7 +1428,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:19+08:00"
+      "attempted_at": "2026-12-29T06:39:07+08:00"
     },
     {
       "bank": "招商银行",
@@ -1437,7 +1437,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:20+08:00"
+      "attempted_at": "2026-12-29T06:39:08+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1446,7 +1446,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:28+08:00"
+      "attempted_at": "2026-12-29T06:39:19+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1455,7 +1455,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:29+08:00"
+      "attempted_at": "2026-12-29T06:39:20+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1464,7 +1464,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:31+08:00"
+      "attempted_at": "2026-12-29T06:39:21+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1473,7 +1473,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:32+08:00"
+      "attempted_at": "2026-12-29T06:39:23+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1482,7 +1482,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:33+08:00"
+      "attempted_at": "2026-12-29T06:39:24+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1491,7 +1491,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:34+08:00"
+      "attempted_at": "2026-12-29T06:39:25+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1500,7 +1500,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:35+08:00"
+      "attempted_at": "2026-12-29T06:39:26+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1509,7 +1509,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:37+08:00"
+      "attempted_at": "2026-12-29T06:39:27+08:00"
     },
     {
       "bank": "中国农业银行",
@@ -1518,7 +1518,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00"
+      "attempted_at": "2026-12-29T06:39:29+08:00"
     },
     {
       "bank": "中国建设银行",
@@ -1527,7 +1527,7 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:26+08:00"
+      "attempted_at": "2026-12-29T06:39:15+08:00"
     },
     {
       "bank": "中国邮政储蓄银行",
@@ -1536,11 +1536,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
       "digest": "2b6689fd37b3cf18123c37944939af8560f6c8c0a57b9b5c611f8645fca74f65",
+      "last_read_at": "2026-12-29T06:39:49+08:00",
+      "attempted_at": "2026-12-29T06:39:49+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
         "支付宝",
@@ -1554,11 +1554,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:59+08:00",
       "digest": "2ee3c129284ccafa82aa124263bb3de13d85a6712e7a3e0ebf94e91a367e0a61",
+      "last_read_at": "2026-12-29T06:39:50+08:00",
+      "attempted_at": "2026-12-29T06:39:50+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:59+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
         "支付宝",
@@ -1572,11 +1572,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:45+08:00",
       "digest": "663f98bdae0d82e3756ff5dd928878ca908d8eee7287144b075e0c6854889ab0",
+      "last_read_at": "2026-12-29T06:39:36+08:00",
+      "attempted_at": "2026-12-29T06:39:36+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:45+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": []
     },
@@ -1587,11 +1587,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:47+08:00",
       "digest": "680c031c38d4e1307e78de54a9afc46f08da6d69d9d8b07676d7bfc5b4f35d6e",
+      "last_read_at": "2026-12-29T06:39:38+08:00",
+      "attempted_at": "2026-12-29T06:39:38+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:47+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": []
     },
@@ -1602,11 +1602,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:49+08:00",
       "digest": "c88ca72f0b3bfd320da2b943a735726daa14998a8f3a5bf28d35da0fb07110f7",
+      "last_read_at": "2026-12-29T06:39:40+08:00",
+      "attempted_at": "2026-12-29T06:39:40+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:49+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": []
     },
@@ -1617,11 +1617,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:51+08:00",
       "digest": "098c164c7f4d812edfdec116924d7cfb785b2f1ebf1e944191790bdc34aa2810",
+      "last_read_at": "2026-12-29T06:39:42+08:00",
+      "attempted_at": "2026-12-29T06:39:42+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:51+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
         "支付宝",
@@ -1636,11 +1636,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:54+08:00",
       "digest": "a3a6850480a1d14c32656ba44ec9204fb36ed057fa3247004bc62edd92f19083",
+      "last_read_at": "2026-12-29T06:39:47+08:00",
+      "attempted_at": "2026-12-29T06:39:47+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:54+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": [
         "云闪付"
@@ -1653,11 +1653,11 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
       "digest": "f00ad8be8c825c8a47c6ace557ac0d6b9b69291ff17667a6ec903020c9303942",
+      "last_read_at": "2026-12-29T06:39:51+08:00",
+      "attempted_at": "2026-12-29T06:39:51+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": []
     },
@@ -1668,23 +1668,79 @@
       "scope": "offer",
       "trust": "official_host",
       "status": "read",
-      "attempted_at": "2026-12-28T14:55:02+08:00",
       "digest": "b3acea49ec6cf1a97222ca9abbc35f1266be612d03a64d37ee6326d64dd0a3c7",
+      "last_read_at": "2026-12-29T06:39:55+08:00",
+      "attempted_at": "2026-12-29T06:39:55+08:00",
       "changed": false,
-      "first_read": true,
-      "last_read_at": "2026-12-28T14:55:02+08:00",
+      "first_read": false,
       "candidate_count": 0,
       "partner_mentions": []
     }
   ],
   "leads": [
     {
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261228_499155.html",
+      "first_seen": "2026-12-29T06:38:59+08:00",
+      "title": "2027年1月至3月邮储信用卡“越刷越精彩，万元享好礼”大额达标营销活动",
+      "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "last_seen": "2026-12-29T06:38:59+08:00",
+      "status": "unverified",
+      "trust": "official_host",
+      "detail_attempted_at": "2026-12-29T06:39:57+08:00",
+      "detail_status": "read",
+      "detail_changed": false,
+      "detail_digest": "781539a85c5d3c2056d6e8cee444ff3f0548f7812e96ccbefa27fbfb13bfaf12"
+    },
+    {
+      "url": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
+      "first_seen": "2026-12-28T00:46:14+08:00",
+      "title": "中国工商银行：活动页首次读取或内容变化",
+      "source_index": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
+      "bank_or_publisher": "中国工商银行",
+      "last_seen": "2026-12-29T06:38:59+08:00",
+      "status": "unverified",
+      "trust": "official_host",
+      "related_offers": [
+        "icbc-ev-2601"
+      ],
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.icbc.com.cn/column/1438058476973998439.html",
+      "first_seen": "2026-12-28T00:46:14+08:00",
+      "title": "中国工商银行：活动页首次读取或内容变化",
+      "source_index": "https://www.icbc.com.cn/column/1438058476973998439.html",
+      "bank_or_publisher": "中国工商银行",
+      "last_seen": "2026-12-29T06:38:59+08:00",
+      "status": "unverified",
+      "trust": "official_host",
+      "related_offers": [
+        "icbc-shangrila-2602"
+      ],
+      "detail_status": "read"
+    },
+    {
+      "url": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
+      "first_seen": "2026-12-28T00:46:14+08:00",
+      "title": "中国工商银行：活动页首次读取或内容变化",
+      "source_index": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
+      "bank_or_publisher": "中国工商银行",
+      "last_seen": "2026-12-29T06:38:59+08:00",
+      "status": "unverified",
+      "trust": "official_host",
+      "related_offers": [
+        "icbc-guangmang-26"
+      ],
+      "detail_status": "read"
+    },
+    {
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202612/t20261208_492379.html",
       "first_seen": "2026-12-28T00:44:47+08:00",
       "title": "中国邮政储蓄银行借记卡“邮惠多多”首次绑定抖音支付享最高立减16.88元活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1698,7 +1754,7 @@
       "title": "中国邮政储蓄银行借记卡“邮惠多多”美团酒店住宿随机立减最高18.8元活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1712,7 +1768,7 @@
       "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1726,7 +1782,7 @@
       "title": "中国邮政储蓄银行借记卡“邮惠多多”携程首绑立减、消费满减活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1740,7 +1796,7 @@
       "title": "中国邮政储蓄银行借记卡“邮惠多多”去哪儿首绑立减6元活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1754,7 +1810,7 @@
       "title": "中国邮政储蓄银行借记卡“邮惠多多”拼多多首绑立减5元活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -1768,10 +1824,10 @@
       "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:04+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:03+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "8157251c3913cff7dd9df93df8caa1734ab8096d0dd494af8f48471376068a3e"
@@ -1782,10 +1838,10 @@
       "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T00:49:08+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:00+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "708b7b8c7502acdc076a98ea0be873bd8bde23b5f3e56196963331bddc897853"
@@ -1796,10 +1852,10 @@
       "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T00:49:07+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:58+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "19bcc37d32b7878789d0c3f5f2b65abed202597ac1e992a39c95e7b16fc386bf"
@@ -1810,7 +1866,7 @@
       "title": "邮储信用卡绑定携程支付享优惠 春节出游最高立减50元",
       "source_index": "https://www.psbc.com/cn/grfw/yhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:05+08:00",
@@ -1829,7 +1885,7 @@
       "title": "邮储信用卡绑定去哪儿支付享优惠 春节出游最高立减50元",
       "source_index": "https://www.psbc.com/cn/grfw/yhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:03+08:00",
@@ -1848,10 +1904,10 @@
       "title": "美团会员4件套5.2折起活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:08+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:08+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "840f45d7e7c9b442da5407059b98ccc914566df3fb7caa0250bc8ae4da30e47d"
@@ -1862,7 +1918,7 @@
       "title": "美团外卖新店邀你来试吃 下单返现无门槛活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:45:40+08:00",
@@ -1879,10 +1935,10 @@
       "title": "美团外卖天天津贴-下单返现金活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:05+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:04+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "31f0cbbebdbbd95ac09288552395463e6327c38bf997bdf6870ad31f309863c0"
@@ -1893,7 +1949,7 @@
       "title": "美团外卖天天津贴-叠加津贴更划算 下单抽10万份返现活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:06+08:00",
@@ -1910,10 +1966,10 @@
       "title": "美团外卖热烤四件套 5折起活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T00:49:04+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:58+08:00",
       "detail_status": "read",
       "detail_changed": false,
       "detail_digest": "412673f0c204b8322a550dbb3279a8cb44391abd067438dba5e39fdd817702ab"
@@ -1924,7 +1980,7 @@
       "title": "美团闪购超级国补月 购机享立减活动",
       "source_index": "https://source.meituan.com/activities",
       "bank_or_publisher": "美团",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:02+08:00",
@@ -1941,7 +1997,7 @@
       "title": "12月”月刷越有礼“活动",
       "source_index": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/index.shtml",
       "bank_or_publisher": "华夏银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:07+08:00",
@@ -1958,7 +2014,7 @@
       "title": "携程最高立减66元",
       "source_index": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/index.shtml",
       "bank_or_publisher": "华夏银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:05+08:00",
@@ -1975,7 +2031,7 @@
       "title": "快捷支付，绑卡有礼",
       "source_index": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/index.shtml",
       "bank_or_publisher": "华夏银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:04+08:00",
@@ -1992,7 +2048,7 @@
       "title": "2026年4-12月新户礼活动细则",
       "source_index": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/index.shtml",
       "bank_or_publisher": "华夏银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "detail_attempted_at": "2026-12-28T00:49:02+08:00",
@@ -2009,7 +2065,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:42:30+08:00",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/",
       "trust": "official_host",
       "related_offers": [
@@ -2023,7 +2079,7 @@
       "title": "携程冰雪季享限定优惠 出游最高立减50元",
       "source_index": "https://www.psbc.com/cn/grfw/yhhd/",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "status": "unverified",
       "trust": "official_host",
       "related_offers": [
@@ -2040,7 +2096,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -2060,7 +2116,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -2077,7 +2133,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -2094,7 +2150,7 @@
       "bank_or_publisher": "中国邮政储蓄银行",
       "status": "unverified",
       "first_seen": "2026-12-27T23:31:39+08:00",
-      "last_seen": "2026-12-28T14:54:08+08:00",
+      "last_seen": "2026-12-29T06:38:59+08:00",
       "source_index": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/",
       "detail_attempted_at": "2026-12-27T23:34:51+08:00",
       "detail_changed": true,
@@ -2215,7 +2271,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:11+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:04+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "8ea02e490c8194def893ea681047206b317edb8f568103b679c2777972a9015b"
@@ -2229,7 +2285,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:10+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:03+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "acae58a96791d216a98fdcbb48004e538cab059e1a0a3ccfd64e809c99ea3c68"
@@ -2243,7 +2299,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:09+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:02+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "38d4953d8fe4686b65b6b8da4924a68574af028e71c05e1b04494ac6d1e2e18d"
@@ -2257,7 +2313,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:08+08:00",
+      "detail_attempted_at": "2026-12-29T06:40:00+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "02e7d8942fe8aa05ec1af4d8477f305d3a19d48c118ff40c96eeadb8325f52de"
@@ -2271,7 +2327,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:07+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:59+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "4664330090a6a6a848ed51b3caee45522e132775477a751c53854ef06c95be52"
@@ -2285,7 +2341,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:05+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:58+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "fa82ef42a6bd02b2a4e60e91dbd0c289ad84673e9717ed180daa83bf78a2629d"
@@ -2299,7 +2355,7 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "status": "unverified",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T14:55:04+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:57+08:00",
       "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "b77b0d30adac6da35a8e2d44c858d27f99492997b57911d4b515dae5ba6dd558"
@@ -2477,8 +2533,8 @@
       "last_seen": "2026-12-28T00:48:18+08:00",
       "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
       "trust": "official_host",
-      "detail_attempted_at": "2026-12-28T00:49:07+08:00",
-      "detail_status": "read",
+      "detail_attempted_at": "2026-12-29T06:39:57+08:00",
+      "detail_status": "robots_or_access_unconfirmed",
       "detail_changed": false,
       "detail_digest": "4a3426b83607ab3f35f865c15e9f51523e138014675e6c522ea489f5d0c6d5b0"
     },
@@ -2512,48 +2568,6 @@
       "related_offers": [
         "abc-meituan-installment-27q1"
       ]
-    },
-    {
-      "url": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
-      "first_seen": "2026-12-28T00:46:14+08:00",
-      "title": "中国工商银行：活动页首次读取或内容变化",
-      "source_index": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
-      "bank_or_publisher": "中国工商银行",
-      "last_seen": "2026-12-28T00:46:14+08:00",
-      "status": "unverified",
-      "trust": "official_host",
-      "related_offers": [
-        "icbc-ev-2601"
-      ],
-      "detail_status": "read"
-    },
-    {
-      "url": "https://www.icbc.com.cn/column/1438058476973998439.html",
-      "first_seen": "2026-12-28T00:46:14+08:00",
-      "title": "中国工商银行：活动页首次读取或内容变化",
-      "source_index": "https://www.icbc.com.cn/column/1438058476973998439.html",
-      "bank_or_publisher": "中国工商银行",
-      "last_seen": "2026-12-28T00:46:14+08:00",
-      "status": "unverified",
-      "trust": "official_host",
-      "related_offers": [
-        "icbc-shangrila-2602"
-      ],
-      "detail_status": "read"
-    },
-    {
-      "url": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
-      "first_seen": "2026-12-28T00:46:14+08:00",
-      "title": "中国工商银行：活动页首次读取或内容变化",
-      "source_index": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
-      "bank_or_publisher": "中国工商银行",
-      "last_seen": "2026-12-28T00:46:14+08:00",
-      "status": "unverified",
-      "trust": "official_host",
-      "related_offers": [
-        "icbc-guangmang-26"
-      ],
-      "detail_status": "read"
     },
     {
       "url": "https://ccc.spdb.com.cn/miniSite/2240/d763c97/tk2.shtml",
@@ -2973,7 +2987,7 @@
       "first_seen": "2026-12-27T23:42:30+08:00",
       "last_seen": "2026-12-27T23:42:30+08:00",
       "source_index": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/",
-      "detail_attempted_at": "2026-12-28T14:55:04+08:00",
+      "detail_attempted_at": "2026-12-29T06:39:58+08:00",
       "detail_changed": false,
       "detail_digest": "9613307fb18440c654d8ddfaf9cfa4e94bb165f6c94f009f3baaa35d449ee681",
       "detail_status": "robots_or_access_unconfirmed"
@@ -3012,47 +3026,47 @@
   "offer_checks": [
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:15+08:00",
+      "attempted_at": "2026-12-29T06:39:07+08:00",
       "changed": false,
       "digest": "3a6d4247e0ce9ef43adb6c097d29e74df563e1af20f8f022239d4ce8482bef78",
-      "last_read_at": "2026-12-28T14:54:15+08:00",
+      "last_read_at": "2026-12-29T06:39:07+08:00",
       "id": "psbc-wx-2611",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:10+08:00",
+      "attempted_at": "2026-12-29T06:39:00+08:00",
       "changed": false,
       "digest": "a33ae760d4184ba898ad6f837a7ade06cacd8b21c6d7fc380479f8cc4c370621",
-      "last_read_at": "2026-12-28T14:54:10+08:00",
+      "last_read_at": "2026-12-29T06:39:00+08:00",
       "id": "psbc-coffee-2610",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:13+08:00",
+      "attempted_at": "2026-12-29T06:39:05+08:00",
       "changed": false,
       "digest": "735902e4d9460adb0ef48c4afcafd0e5e6344cd96861cfc2cd8f6af2340ee905",
-      "last_read_at": "2026-12-28T14:54:13+08:00",
+      "last_read_at": "2026-12-29T06:39:05+08:00",
       "id": "psbc-store-2609",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:17+08:00",
+      "attempted_at": "2026-12-29T06:39:09+08:00",
       "changed": false,
       "digest": "3c5ddd94d5d1ff7ae4170bce1ec1bd0adcbaf1690ed71105838cb85ea236343a",
-      "last_read_at": "2026-12-28T14:54:17+08:00",
+      "last_read_at": "2026-12-29T06:39:09+08:00",
       "id": "psbc-ali-2612",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00",
+      "attempted_at": "2026-12-29T06:38:59+08:00",
       "digest": "3090c20aa3f0ff769ee5fcb6bf90ccbb75cdbb315df9f3783f457ad0f4b408fc",
       "last_read_at": "2026-12-28T00:48:18+08:00",
       "id": "abc-points-2612",
@@ -3061,7 +3075,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:10+08:00",
+      "attempted_at": "2026-12-29T06:39:01+08:00",
       "digest": "3bbe69038b82d810181907a27187abfeffb79379347ec821cc598ba0e90f6fdd",
       "last_read_at": "2026-12-28T00:48:21+08:00",
       "id": "abc-fuel-2612",
@@ -3070,14 +3084,14 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00",
+      "attempted_at": "2026-12-29T06:38:59+08:00",
       "id": "boc-fee-2026",
       "url": "https://www.boc.cn/bcservice/bi2/202511/t20251114_25568422.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00",
+      "attempted_at": "2026-12-29T06:38:59+08:00",
       "digest": "1627b773e9d6244eab8aca6166bb919131e10e649fa3d0f45e4244c6efaac21a",
       "last_read_at": "2026-12-28T00:48:18+08:00",
       "id": "ccb-bj-26q4",
@@ -3086,31 +3100,31 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:08+08:00",
+      "attempted_at": "2026-12-29T06:38:59+08:00",
       "id": "bcm-trip-2604",
       "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20250928094824",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:14+08:00",
+      "attempted_at": "2026-12-29T06:39:04+08:00",
       "id": "cmb-visa-26h2",
       "url": "https://market.cmbchina.com/MPage/online/260630151515932/ctfo.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:22+08:00",
+      "attempted_at": "2026-12-29T06:39:13+08:00",
       "changed": false,
       "digest": "fa776c7b980e64a8b973b75fda1a0849d2e4bf238c7d6ad27a21507f2e89ece5",
-      "last_read_at": "2026-12-28T14:54:22+08:00",
+      "last_read_at": "2026-12-29T06:39:13+08:00",
       "id": "psbc-alipay-points-2612",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261126_488526.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:13+08:00",
+      "attempted_at": "2026-12-29T06:39:03+08:00",
       "digest": "2adee5a394cc524c43789040abe7b26d6245a35bd0bb51ebfc065d3f5ad98870",
       "last_read_at": "2026-12-28T00:48:24+08:00",
       "id": "abc-meituan-new-2701",
@@ -3119,64 +3133,64 @@
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
       "id": "citic-kfc-2612",
       "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
       "id": "citic-watsons-2612",
       "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:10+08:00",
+      "attempted_at": "2026-12-29T06:39:00+08:00",
       "id": "bcm-wx-2611",
       "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20260911162233",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
       "id": "citic-hotpot-2612",
       "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
       "id": "citic-fuel-2612",
       "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:24+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "changed": false,
       "digest": "70bde36c86a44b6342f0fd15bd65b784328b6fb69ac89ef514b8362ba4addd24",
-      "last_read_at": "2026-12-28T14:54:24+08:00",
+      "last_read_at": "2026-12-29T06:39:12+08:00",
       "id": "citic-meiyijia-2612",
       "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:25+08:00",
+      "attempted_at": "2026-12-29T06:39:14+08:00",
       "digest": "610d312879c4bc7c33e615a6dae9cc54331f9b55ea2d867c335fe649ed9dbd89",
       "last_read_at": "2026-12-28T00:48:41+08:00",
       "id": "ccb-bj-666-26q4",
@@ -3191,7 +3205,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:20+08:00",
+      "attempted_at": "2026-12-29T06:39:11+08:00",
       "digest": "5b6c871119be685ad2672c4b00390742b64af20addafb2f303591d7d70052930",
       "last_read_at": "2026-12-28T00:48:33+08:00",
       "id": "abc-hotpot-2612",
@@ -3200,7 +3214,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:21+08:00",
+      "attempted_at": "2026-12-29T06:39:12+08:00",
       "digest": "9dfa181feb6ba92aa98f106067374d411b63ba225649a58d76bdaeed13a507b9",
       "last_read_at": "2026-12-28T00:48:34+08:00",
       "id": "abc-qunar-2612",
@@ -3209,7 +3223,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:22+08:00",
+      "attempted_at": "2026-12-29T06:39:13+08:00",
       "digest": "c8ff921675a68e4b95463f478bbbf156a427769b2a76ea893fd4d4c14266ce36",
       "last_read_at": "2026-12-28T00:48:36+08:00",
       "id": "abc-mobilepay-2612",
@@ -3218,7 +3232,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:23+08:00",
+      "attempted_at": "2026-12-29T06:39:14+08:00",
       "digest": "f752a1812ec177bc6c1727a33488cfb9f2ba8210a85690fd141ccb0c10721f3b",
       "last_read_at": "2026-12-28T00:48:37+08:00",
       "id": "abc-jd-2612",
@@ -3227,7 +3241,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:25+08:00",
+      "attempted_at": "2026-12-29T06:39:15+08:00",
       "digest": "0353462c4708e539368e121db07cefa649f78c7dac3b3ad826661e1112a915b0",
       "last_read_at": "2026-12-28T00:48:39+08:00",
       "id": "abc-transit-2611",
@@ -3236,7 +3250,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
+      "attempted_at": "2026-12-29T06:39:17+08:00",
       "digest": "eecee802780604edf60e43bc1b16a052276d69d44553266f0eaa13bf43bc1391",
       "last_read_at": "2026-12-28T00:48:40+08:00",
       "id": "abc-meituan-pay-27q1",
@@ -3245,7 +3259,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:27+08:00",
+      "attempted_at": "2026-12-29T06:39:18+08:00",
       "digest": "cbb8260e8e49f37c7daf5ead64fc2acb21f26014ba8395f40837e5381b6c2c0a",
       "last_read_at": "2026-12-28T00:48:42+08:00",
       "id": "abc-online-points-2027",
@@ -3254,302 +3268,308 @@
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "attempted_at": "2026-12-29T06:39:26+08:00",
       "changed": false,
       "digest": "1e61bc1165c60bbe58619e8025a6555dc4b94f3a8001bce313d8de219f074bab",
-      "last_read_at": "2026-12-28T14:54:35+08:00",
+      "last_read_at": "2026-12-29T06:39:26+08:00",
       "id": "psbc-ctrip-snow-2612",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202612/t20261217_495725.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:31+08:00",
+      "attempted_at": "2026-12-29T06:39:22+08:00",
       "changed": false,
       "digest": "6c6ff1820c176b94f678db161fa9698b2a47fc9f318b74189d3a71c002d6c914",
-      "last_read_at": "2026-12-28T14:54:31+08:00",
+      "last_read_at": "2026-12-29T06:39:22+08:00",
       "id": "psbc-duoduo-2609",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458064.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "changed": false,
       "digest": "db1f8d063544aa48ab2f733d47b52c33f71d23e042dd43c9ddc402d6762dd348",
-      "last_read_at": "2026-12-28T14:54:37+08:00",
+      "last_read_at": "2026-12-29T06:39:28+08:00",
       "id": "psbc-unionpay-2605",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202605/t20260507_419782.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "attempted_at": "2026-12-29T06:39:30+08:00",
       "changed": false,
       "digest": "4b490f30099d0a8ef88d62b9ac4bce47bda639fbceb97afe2870ef3130d905d7",
-      "last_read_at": "2026-12-28T14:54:38+08:00",
+      "last_read_at": "2026-12-29T06:39:30+08:00",
       "id": "psbc-alipay-tap-2612",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261203_490849.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:40+08:00",
+      "attempted_at": "2026-12-29T06:39:32+08:00",
       "changed": false,
       "digest": "285ce2a71f3ebf2e51cd078953d25d4a5b2a7f443ce7a92241b053ed7f70ade7",
-      "last_read_at": "2026-12-28T14:54:40+08:00",
+      "last_read_at": "2026-12-29T06:39:32+08:00",
       "id": "psbc-kfc-2612",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490111.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:42+08:00",
+      "attempted_at": "2026-12-29T06:39:34+08:00",
       "changed": false,
       "digest": "2fd698b61e5bb47a0eb2ab0acdd7e08a191ce45e32554cab54adc16e608b544a",
-      "last_read_at": "2026-12-28T14:54:42+08:00",
+      "last_read_at": "2026-12-29T06:39:34+08:00",
       "id": "psbc-wanda-mall-2611",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202610/t20261029_479334.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:42+08:00",
+      "attempted_at": "2026-12-29T06:39:34+08:00",
       "changed": false,
       "digest": "2fd698b61e5bb47a0eb2ab0acdd7e08a191ce45e32554cab54adc16e608b544a",
-      "last_read_at": "2026-12-28T14:54:42+08:00",
+      "last_read_at": "2026-12-29T06:39:34+08:00",
       "id": "psbc-wanda-parking-2611",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202610/t20261029_479334.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:44+08:00",
+      "attempted_at": "2026-12-29T06:39:36+08:00",
       "changed": false,
       "digest": "56cc9fd6448955869ba3347e79255db8a5b0d41e297ef980444131129efa4a1a",
-      "last_read_at": "2026-12-28T14:54:44+08:00",
+      "last_read_at": "2026-12-29T06:39:36+08:00",
       "id": "psbc-snacks-2611",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202610/t20261029_479332.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:46+08:00",
+      "attempted_at": "2026-12-29T06:39:38+08:00",
       "changed": false,
       "digest": "c9a05510bc9c7e6b0a9d543395cb869fc57ce0f6f7d450afa8c63ead2a5e3a77",
-      "last_read_at": "2026-12-28T14:54:46+08:00",
+      "last_read_at": "2026-12-29T06:39:38+08:00",
       "id": "psbc-douyin-debit-2612",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202612/t20261208_492379.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:48+08:00",
+      "attempted_at": "2026-12-29T06:39:39+08:00",
       "changed": false,
       "digest": "1e6e61c6e3ddfb790bfdc811b9942bc755ae1bd97b8bd1351c11124afc96e7a5",
-      "last_read_at": "2026-12-28T14:54:48+08:00",
+      "last_read_at": "2026-12-29T06:39:39+08:00",
       "id": "psbc-meituan-hotel-2608",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202607/t20260727_447304.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:49+08:00",
+      "attempted_at": "2026-12-29T06:39:41+08:00",
       "changed": false,
       "digest": "32856e7a2085866feeb179d765822ac48bb52b256f5db7cbc3810ba509d15caa",
-      "last_read_at": "2026-12-28T14:54:49+08:00",
+      "last_read_at": "2026-12-29T06:39:41+08:00",
       "id": "psbc-pdd-debit-2607",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435966.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:51+08:00",
+      "attempted_at": "2026-12-29T06:39:43+08:00",
       "changed": false,
       "digest": "07b4f276470cb351ddbdede5fa22cad3976fce3fd34ce1e41bb540b25c4b1626",
-      "last_read_at": "2026-12-28T14:54:51+08:00",
+      "last_read_at": "2026-12-29T06:39:43+08:00",
       "id": "psbc-qunar-debit-2608",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435969.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:53+08:00",
+      "attempted_at": "2026-12-29T06:39:45+08:00",
       "changed": false,
       "digest": "0714ee17b93e98584b3660cda311aebf42ac831cd4879dc126887b5f30257d05",
-      "last_read_at": "2026-12-28T14:54:53+08:00",
+      "last_read_at": "2026-12-29T06:39:45+08:00",
       "id": "psbc-ctrip-debit-2607",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435970.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "attempted_at": "2026-12-29T06:39:22+08:00",
       "changed": false,
       "digest": "7d1614426c1148299189bccc98a301ef4e96ea2b56d1c472e133d1d4ad73be5c",
-      "last_read_at": "2026-12-28T14:54:35+08:00",
+      "last_read_at": "2026-12-29T06:39:22+08:00",
       "id": "citic-jdmart-2609",
       "url": "https://creditcard.ecitic.com/heyue/xieyi500.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "changed": false,
       "digest": "05e990f4d9b5889271d800aa8349d27cd9581f90ef182e060920c38c2dbaa1bf",
-      "last_read_at": "2026-12-28T14:54:37+08:00",
+      "last_read_at": "2026-12-29T06:39:25+08:00",
       "id": "citic-cyts-2609",
       "url": "https://creditcard.ecitic.com/heyue/xieyi488.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:55+08:00",
+      "attempted_at": "2026-12-29T06:39:47+08:00",
       "changed": false,
       "digest": "e10cf62874a78d12cc3880701786b29312c259f6554da7a988cc921a6e8009ee",
-      "last_read_at": "2026-12-28T14:54:55+08:00",
+      "last_read_at": "2026-12-29T06:39:47+08:00",
       "id": "psbc-debit-draw-2612",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202607/t20260703_437077.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:30+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
       "id": "cib-pdd-cash-2608",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:31+08:00",
+      "attempted_at": "2026-12-29T06:39:20+08:00",
       "id": "cib-pdd-first-2608",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:32+08:00",
+      "attempted_at": "2026-12-29T06:39:21+08:00",
       "id": "cib-meituan-first-2611",
       "url": "https://creditcard.cib.com.cn/promotion/national/20261116.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:34+08:00",
+      "attempted_at": "2026-12-29T06:39:22+08:00",
       "id": "cib-jd-first-2607",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260707_3.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "attempted_at": "2026-12-29T06:39:23+08:00",
       "id": "cib-ali-first-2610",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260916.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:36+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "id": "cib-douyin-26q4",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260930.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "attempted_at": "2026-12-29T06:39:26+08:00",
       "id": "cib-douyin-first-2608",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260812.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "attempted_at": "2026-12-29T06:39:27+08:00",
       "id": "cib-bank-douyin-2607",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260707.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:40+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "id": "cib-vip-2608",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260812_2.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:41+08:00",
+      "attempted_at": "2026-12-29T06:39:29+08:00",
       "id": "cib-didi-first-2608",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260819.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:42+08:00",
+      "attempted_at": "2026-12-29T06:39:31+08:00",
       "id": "cib-bank-didi-2607",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260707_1.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:43+08:00",
+      "attempted_at": "2026-12-29T06:39:32+08:00",
       "id": "cib-ctrip-2609",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260917.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:44+08:00",
+      "attempted_at": "2026-12-29T06:39:33+08:00",
       "id": "cib-qunar-2609",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260917_1.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:46+08:00",
+      "attempted_at": "2026-12-29T06:39:34+08:00",
       "id": "cib-draw-26q4",
       "url": "https://creditcard.cib.com.cn/promotion/national/20261008.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:47+08:00",
+      "attempted_at": "2026-12-29T06:39:35+08:00",
       "id": "cib-platinum-fee-2610",
       "url": "https://creditcard.cib.com.cn/promotion/national/20260928_1.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:19+08:00",
-      "changed": false,
-      "digest": "42b19645fcfa9a724f9c0f1fd85097f4eb2eda514faa9075c79fe63322b477f8",
-      "last_read_at": "2026-12-28T14:54:19+08:00",
+      "attempted_at": "2026-12-29T06:39:10+08:00",
+      "changed": true,
+      "digest": "f923c6b18f6d04f58f5907a461b43b09fde9fa3b91db2ba921e60927e9ce6ff2",
+      "last_read_at": "2026-12-29T06:39:10+08:00",
+      "reason": "page_changed",
+      "flagged_at": "2026-12-29T06:39:10+08:00",
       "id": "icbc-ev-2601",
       "url": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
-      "review_required": false
+      "review_required": true
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:22+08:00",
-      "changed": false,
-      "digest": "f03a4ca52edb2db7622f97cc7ca21f762e57ba56862b714ce10abf771278573b",
-      "last_read_at": "2026-12-28T14:54:22+08:00",
+      "attempted_at": "2026-12-29T06:39:13+08:00",
+      "changed": true,
+      "digest": "ac8caae7c7a3c0db8d781ea638a2badb868028a8e2cb63febd9235d6a091b5a7",
+      "last_read_at": "2026-12-29T06:39:13+08:00",
+      "reason": "page_changed",
+      "flagged_at": "2026-12-29T06:39:13+08:00",
       "id": "icbc-guangmang-26",
       "url": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
-      "review_required": false
+      "review_required": true
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
-      "changed": false,
-      "digest": "d1921b274717cb336b573c7a31359755677c2be10b759af83f756a0adea25dc0",
-      "last_read_at": "2026-12-28T14:54:26+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
+      "changed": true,
+      "digest": "8923c48b494d07976c53eb9cc7ac993c73d2fa6ddc9f1cf18793f646b2f1a04b",
+      "last_read_at": "2026-12-29T06:39:19+08:00",
+      "reason": "page_changed",
+      "flagged_at": "2026-12-29T06:39:19+08:00",
       "id": "icbc-shangrila-2602",
       "url": "https://www.icbc.com.cn/column/1438058476973998439.html",
-      "review_required": false
+      "review_required": true
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "digest": "3ed60d3a9a6a9d8dd085d74011e658010941cb6d5579383509f1757c63cd1c2f",
       "last_read_at": "2026-12-28T00:48:42+08:00",
       "id": "spdb-jd-261228",
@@ -3558,7 +3578,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:40+08:00",
+      "attempted_at": "2026-12-29T06:39:30+08:00",
       "digest": "634e70a2772cd73e5d96111bac75345eaae67f2dd5d9df862ac416a43a3be731",
       "last_read_at": "2026-12-28T00:48:45+08:00",
       "id": "spdb-yishenghuo-26",
@@ -3567,48 +3587,48 @@
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:32+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "changed": false,
       "digest": "c3517169b30c76efc2a381f3385311f3a6443ef6e3df5b93ea8eae13b75874ba",
-      "last_read_at": "2026-12-28T14:54:32+08:00",
+      "last_read_at": "2026-12-29T06:39:25+08:00",
       "id": "ceb-hn-2602",
       "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/528036.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
       "changed": false,
       "digest": "9f8790dfa3d99b06a755d986f88e1821ad652621207ddb315527cc964ea0bb69",
-      "last_read_at": "2026-12-28T14:54:26+08:00",
+      "last_read_at": "2026-12-29T06:39:19+08:00",
       "id": "ceb-kfc-261225",
       "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/526651.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:14+08:00",
+      "attempted_at": "2026-12-29T06:39:04+08:00",
       "id": "boc-fee-2027",
       "url": "https://www.boc.cn/bcservice/bi2/202611/t20261116_25706329.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:19+08:00",
+      "attempted_at": "2026-12-29T06:39:07+08:00",
       "id": "cmb-life-fee-2607",
       "url": "https://market.cmbchina.com/MPage/online/241030163521870/zyb/index.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:20+08:00",
+      "attempted_at": "2026-12-29T06:39:08+08:00",
       "id": "cmb-classic-chip-2609",
       "url": "https://market.cmbchina.com/MPage/online/260914114710187/ctfo.html",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:16+08:00",
+      "attempted_at": "2026-12-29T06:39:07+08:00",
       "digest": "9e58677063b75f1d81b05cecf613dc33c390230058e77741f3e57394531128bf",
       "last_read_at": "2026-12-28T00:48:29+08:00",
       "id": "abc-taobao-autopay-2610",
@@ -3617,7 +3637,7 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:19+08:00",
+      "attempted_at": "2026-12-29T06:39:09+08:00",
       "digest": "c762ff847381eac8c56dcd4692cdddce5f47a6a226c3d9276f9d2853ce4deeb6",
       "last_read_at": "2026-12-28T00:48:32+08:00",
       "id": "abc-wx-first-2612",
@@ -3626,240 +3646,240 @@
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:28+08:00",
+      "attempted_at": "2026-12-29T06:39:19+08:00",
       "id": "abc-pdd-tier-2612",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ddzfjtmj20261228.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:29+08:00",
+      "attempted_at": "2026-12-29T06:39:20+08:00",
       "id": "abc-pdd-first-2701",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/nhddzfsblj20261228.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:31+08:00",
+      "attempted_at": "2026-12-29T06:39:21+08:00",
       "id": "abc-invited-points-27q1",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yykhxfwbjf20261222.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:32+08:00",
+      "attempted_at": "2026-12-29T06:39:23+08:00",
       "id": "abc-invited-rebate-27q1",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yyzxxffx20261222.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:33+08:00",
+      "attempted_at": "2026-12-29T06:39:24+08:00",
       "id": "abc-meituan-activate-27q1",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xkjhl20261223.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:34+08:00",
+      "attempted_at": "2026-12-29T06:39:25+08:00",
       "id": "abc-meituan-installment-27q1",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/fqmj20261223.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:35+08:00",
+      "attempted_at": "2026-12-29T06:39:26+08:00",
       "id": "abc-daily-cashback-27q1",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ttfx20261223.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:37+08:00",
+      "attempted_at": "2026-12-29T06:39:27+08:00",
       "id": "abc-mastercard-pos-2701",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/wsdkxfyl20261224.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "attempted_at": "2026-12-29T06:39:29+08:00",
       "id": "abc-invited-draw-2701",
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/yyzxdlzy20261223.htm",
       "review_required": false
     },
     {
       "status": "robots_or_access_unconfirmed",
-      "attempted_at": "2026-12-28T14:54:26+08:00",
+      "attempted_at": "2026-12-29T06:39:15+08:00",
       "id": "ccb-bj-4in1-claim-2612",
       "url": "https://www3.ccb.com/chn/2026-10/08/article_2026100811342229587.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
+      "attempted_at": "2026-12-29T06:39:49+08:00",
       "changed": false,
       "digest": "2b6689fd37b3cf18123c37944939af8560f6c8c0a57b9b5c611f8645fca74f65",
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "last_read_at": "2026-12-29T06:39:49+08:00",
       "id": "psbc-ctrip-first-2601",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
+      "attempted_at": "2026-12-29T06:39:49+08:00",
       "changed": false,
       "digest": "2b6689fd37b3cf18123c37944939af8560f6c8c0a57b9b5c611f8645fca74f65",
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "last_read_at": "2026-12-29T06:39:49+08:00",
       "id": "psbc-ctrip-monthly-2601",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
+      "attempted_at": "2026-12-29T06:39:49+08:00",
       "changed": false,
       "digest": "2b6689fd37b3cf18123c37944939af8560f6c8c0a57b9b5c611f8645fca74f65",
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "last_read_at": "2026-12-29T06:39:49+08:00",
       "id": "psbc-ctrip-spring-2612",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:59+08:00",
+      "attempted_at": "2026-12-29T06:39:50+08:00",
       "changed": false,
       "digest": "2ee3c129284ccafa82aa124263bb3de13d85a6712e7a3e0ebf94e91a367e0a61",
-      "last_read_at": "2026-12-28T14:54:59+08:00",
+      "last_read_at": "2026-12-29T06:39:50+08:00",
       "id": "psbc-qunar-first-2601",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:59+08:00",
+      "attempted_at": "2026-12-29T06:39:50+08:00",
       "changed": false,
       "digest": "2ee3c129284ccafa82aa124263bb3de13d85a6712e7a3e0ebf94e91a367e0a61",
-      "last_read_at": "2026-12-28T14:54:59+08:00",
+      "last_read_at": "2026-12-29T06:39:50+08:00",
       "id": "psbc-qunar-monthly-2601",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:59+08:00",
+      "attempted_at": "2026-12-29T06:39:50+08:00",
       "changed": false,
       "digest": "2ee3c129284ccafa82aa124263bb3de13d85a6712e7a3e0ebf94e91a367e0a61",
-      "last_read_at": "2026-12-28T14:54:59+08:00",
+      "last_read_at": "2026-12-29T06:39:50+08:00",
       "id": "psbc-qunar-spring-2612",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:33+08:00",
+      "attempted_at": "2026-12-29T06:39:24+08:00",
       "changed": false,
       "digest": "c3cd0757022378196b26e02dc100f5214575536e222737325f7a91095495907c",
-      "last_read_at": "2026-12-28T14:54:33+08:00",
+      "last_read_at": "2026-12-29T06:39:24+08:00",
       "id": "psbc-taobao-first-autopay-2610",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202609/t20260930_467040.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:23+08:00",
+      "attempted_at": "2026-12-29T06:39:15+08:00",
       "changed": false,
       "digest": "608c8063f1e3258a5eefd3f9ba7d85cc1643a545c6412adc0a400c00fae53197",
-      "last_read_at": "2026-12-28T14:54:23+08:00",
+      "last_read_at": "2026-12-29T06:39:15+08:00",
       "id": "psbc-opening-gift-2612",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:45+08:00",
+      "attempted_at": "2026-12-29T06:39:36+08:00",
       "changed": false,
       "digest": "663f98bdae0d82e3756ff5dd928878ca908d8eee7287144b075e0c6854889ab0",
-      "last_read_at": "2026-12-28T14:54:45+08:00",
+      "last_read_at": "2026-12-29T06:39:36+08:00",
       "id": "hxb-ctrip-202607",
       "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026082116471843918/index.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:47+08:00",
+      "attempted_at": "2026-12-29T06:39:38+08:00",
       "changed": false,
       "digest": "680c031c38d4e1307e78de54a9afc46f08da6d69d9d8b07676d7bfc5b4f35d6e",
-      "last_read_at": "2026-12-28T14:54:47+08:00",
+      "last_read_at": "2026-12-29T06:39:38+08:00",
       "id": "hxb-monthly-202612",
       "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026120115090934540/index.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:49+08:00",
+      "attempted_at": "2026-12-29T06:39:40+08:00",
       "changed": false,
       "digest": "c88ca72f0b3bfd320da2b943a735726daa14998a8f3a5bf28d35da0fb07110f7",
-      "last_read_at": "2026-12-28T14:54:49+08:00",
+      "last_read_at": "2026-12-29T06:39:40+08:00",
       "id": "hxb-bind-202608",
       "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026082116423840303/index.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:38+08:00",
+      "attempted_at": "2026-12-29T06:39:28+08:00",
       "changed": false,
       "digest": "c84e5e4ca872a51bd48dce7505e9662b3496a03044c14ffdfb5a6698317a8a9e",
-      "last_read_at": "2026-12-28T14:54:38+08:00",
+      "last_read_at": "2026-12-29T06:39:28+08:00",
       "id": "hxb-gold-2027",
       "url": "https://creditcard.hxb.com.cn/creditcard/khfw/zygg/2026122117200252374/index.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:51+08:00",
+      "attempted_at": "2026-12-29T06:39:42+08:00",
       "changed": false,
       "digest": "098c164c7f4d812edfdec116924d7cfb785b2f1ebf1e944191790bdc34aa2810",
-      "last_read_at": "2026-12-28T14:54:51+08:00",
+      "last_read_at": "2026-12-29T06:39:42+08:00",
       "id": "hxb-new-202604",
       "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026051202580471101/index.shtml",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:29+08:00",
+      "attempted_at": "2026-12-29T06:39:17+08:00",
       "changed": false,
       "digest": "748f05b69ef30ab8cd12b2bc2c7e70b8e0c608a6480f4661e9279be525c41257",
-      "last_read_at": "2026-12-28T14:54:29+08:00",
+      "last_read_at": "2026-12-29T06:39:17+08:00",
       "id": "citic-nine-26q4",
       "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:54+08:00",
+      "attempted_at": "2026-12-29T06:39:47+08:00",
       "changed": false,
       "digest": "a3a6850480a1d14c32656ba44ec9204fb36ed057fa3247004bc62edd92f19083",
-      "last_read_at": "2026-12-28T14:54:54+08:00",
+      "last_read_at": "2026-12-29T06:39:47+08:00",
       "id": "meituan-sh-digital-26",
       "url": "https://source.meituan.com/flash-sale/national-subsidy-month",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:54:57+08:00",
+      "attempted_at": "2026-12-29T06:39:51+08:00",
       "changed": false,
       "digest": "f00ad8be8c825c8a47c6ace557ac0d6b9b69291ff17667a6ec903020c9303942",
-      "last_read_at": "2026-12-28T14:54:57+08:00",
+      "last_read_at": "2026-12-29T06:39:51+08:00",
       "id": "meituan-new-store-2610",
       "url": "https://source.meituan.com/food-delivery/xindian-shichi-fanxian",
       "review_required": false
     },
     {
       "status": "read",
-      "attempted_at": "2026-12-28T14:55:02+08:00",
+      "attempted_at": "2026-12-29T06:39:55+08:00",
       "changed": false,
       "digest": "b3acea49ec6cf1a97222ca9abbc35f1266be612d03a64d37ee6326d64dd0a3c7",
-      "last_read_at": "2026-12-28T14:55:02+08:00",
+      "last_read_at": "2026-12-29T06:39:55+08:00",
       "id": "meituan-allowance-2610",
       "url": "https://source.meituan.com/food-delivery/tiantian-jintie-fanxian",
       "review_required": false

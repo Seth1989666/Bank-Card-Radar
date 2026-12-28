@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-28T14:55:18.051972+08:00",
+  "generated_at": "2026-12-29T06:40:09.962505+08:00",
   "scan": {
     "registered": 128,
     "attempted": 128,
@@ -8,10 +8,10 @@
     "failed_or_unverified": 74,
     "skipped": 0,
     "detail_attempts": 16,
-    "detail_read": 3,
+    "detail_read": 7,
     "offer_checks": 97,
     "offer_checks_read": 48,
-    "review_required": 0
+    "review_required": 3
   },
   "offers": [
     {
@@ -50,7 +50,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减20元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-coffee-2610",
@@ -90,7 +90,7 @@
         "cn-6e0ba3e991a10f88cca5",
         "cn-ca81494b81ec14cf9d5a"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-store-2609",
@@ -128,7 +128,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ali-2612",
@@ -167,7 +167,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-points-2612",
@@ -218,7 +218,7 @@
       "excluded_product_ids": [
         "cn-fb7ef5cb3e70c30019d7"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-fuel-2612",
@@ -258,7 +258,7 @@
       "short_benefit": "减15元",
       "main": true,
       "card_requirement": "62开头主卡",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "boc-fee-2026",
@@ -294,7 +294,7 @@
       "product_ids": [
         "cn-76bbe5b0304a55dea204"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "ccb-bj-26q4",
@@ -335,7 +335,7 @@
         "cn-afcd9e0c3236867cfdab",
         "cn-bbbcc1e2a18a8ab2e491"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "bcm-trip-2604",
@@ -367,7 +367,7 @@
       "platforms": [],
       "deal_type": "返现",
       "short_benefit": "返5%刷卡金",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cmb-visa-26h2",
@@ -411,7 +411,7 @@
         "cn-256173401892dbbdf47b",
         "cn-76c9f3b044a69ad7ce74"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "type": "信用卡",
@@ -469,7 +469,7 @@
         "cn-f222ffaf2798be08fb2b",
         "cn-2033fba59adaff99717e"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "type": "信用卡",
@@ -514,7 +514,7 @@
       "product_ids": [
         "cn-7cdd160e5c0f82891bb7"
       ],
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "bank": "中信银行",
@@ -548,7 +548,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减5元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "bank": "中信银行",
@@ -582,7 +582,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减10元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "bcm-wx-2611",
@@ -651,7 +651,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减88元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "citic-fuel-2612",
@@ -685,7 +685,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减88元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "citic-meiyijia-2612",
@@ -719,7 +719,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减5元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "ccb-bj-666-26q4",
@@ -760,7 +760,7 @@
         "cn-afcd9e0c3236867cfdab",
         "cn-bbbcc1e2a18a8ab2e491"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "citic-ali-shopping-2611",
@@ -840,7 +840,7 @@
       "short_benefit": "减20至66元",
       "network": "银联",
       "card_requirement": "62开头，排除特殊卡种",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-qunar-2612",
@@ -876,7 +876,7 @@
       "deal_type": "随机减",
       "short_benefit": "最高减99元",
       "card_requirement": "62开头，单位卡、专项分期卡除外",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-mobilepay-2612",
@@ -913,7 +913,7 @@
       "short_benefit": "返1%刷卡金",
       "network": "银联",
       "card_requirement": "62银联卡或银联与Visa、万事达双标卡",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-jd-2612",
@@ -947,7 +947,7 @@
       ],
       "deal_type": "优惠券",
       "short_benefit": "1分购20元券包",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-transit-2611",
@@ -1045,7 +1045,7 @@
       "excluded_product_ids": [
         "cn-fb7ef5cb3e70c30019d7"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-meituan-pay-27q1",
@@ -1086,7 +1086,7 @@
       "product_ids": [
         "cn-7cdd160e5c0f82891bb7"
       ],
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-online-points-2027",
@@ -1134,7 +1134,7 @@
       "deal_type": "积分",
       "short_benefit": "1元积1分",
       "main": true,
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ctrip-snow-2612",
@@ -1176,7 +1176,7 @@
         "cn-ca81494b81ec14cf9d5a",
         "cn-f222ffaf2798be08fb2b"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-duoduo-2609",
@@ -1217,7 +1217,7 @@
         "cn-ca81494b81ec14cf9d5a",
         "cn-f222ffaf2798be08fb2b"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-unionpay-2605",
@@ -1255,7 +1255,7 @@
         "cn-f37100748f7b2ee35cdf",
         "cn-22161f2e9efc20f8d7cb"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-alipay-tap-2612",
@@ -1293,7 +1293,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-kfc-2612",
@@ -1332,7 +1332,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-wanda-mall-2611",
@@ -1372,7 +1372,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-wanda-parking-2611",
@@ -1412,7 +1412,7 @@
         "cn-6e0ba3e991a10f88cca5",
         "cn-ca81494b81ec14cf9d5a"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-snacks-2611",
@@ -1452,7 +1452,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-douyin-debit-2612",
@@ -1486,7 +1486,7 @@
       ],
       "deal_type": "首绑礼",
       "short_benefit": "最高减16.88元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-meituan-hotel-2608",
@@ -1521,7 +1521,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减18.8元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-pdd-debit-2607",
@@ -1555,7 +1555,7 @@
       ],
       "deal_type": "首绑礼",
       "short_benefit": "首绑减5元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-qunar-debit-2608",
@@ -1590,7 +1590,7 @@
       ],
       "deal_type": "首绑礼",
       "short_benefit": "首单减6元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ctrip-debit-2607",
@@ -1625,7 +1625,7 @@
       ],
       "deal_type": "随机减",
       "short_benefit": "最高减20元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "citic-jdmart-2609",
@@ -1672,7 +1672,7 @@
         "合肥",
         "盐城"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "citic-cyts-2609",
@@ -1713,7 +1713,7 @@
       "product_ids": [
         "cn-b66cfda8a3e0e2c824e9"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-debit-draw-2612",
@@ -1746,7 +1746,7 @@
       "platforms": [],
       "deal_type": "抽奖",
       "short_benefit": "抽最高500元券",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-pdd-cash-2608",
@@ -1783,7 +1783,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-pdd-first-2608",
@@ -1820,7 +1820,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-meituan-first-2611",
@@ -1858,7 +1858,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-jd-first-2607",
@@ -1897,7 +1897,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-ali-first-2610",
@@ -1934,7 +1934,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-douyin-26q4",
@@ -1972,7 +1972,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-douyin-first-2608",
@@ -2010,7 +2010,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-bank-douyin-2607",
@@ -2047,7 +2047,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-vip-2608",
@@ -2084,7 +2084,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-didi-first-2608",
@@ -2122,7 +2122,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-bank-didi-2607",
@@ -2159,7 +2159,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-ctrip-2609",
@@ -2197,7 +2197,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-qunar-2609",
@@ -2235,7 +2235,7 @@
       "excluded_product_ids": [
         "cn-979f6736b9f06b38be08"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-draw-26q4",
@@ -2294,7 +2294,7 @@
         "cn-9d93c216619c57eb8e9b",
         "cn-6b1947ca7df901612c22"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cib-platinum-fee-2610",
@@ -2342,7 +2342,7 @@
         "cn-1b8e5f1d1d7960a21776",
         "cn-ca95b4247bf28e84ee85"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "icbc-ev-2601",
@@ -2385,7 +2385,8 @@
         "cn-6e4e617dcb803e522ac2",
         "cn-77e20058d4cc94f2a23c"
       ],
-      "status": "verified_today"
+      "review_required": true,
+      "status": "needs_recheck"
     },
     {
       "id": "icbc-guangmang-26",
@@ -2422,7 +2423,8 @@
       "product_ids": [
         "cn-2e805926856f01ed3602"
       ],
-      "status": "verified_today"
+      "review_required": true,
+      "status": "needs_recheck"
     },
     {
       "id": "icbc-shangrila-2602",
@@ -2461,7 +2463,8 @@
       "product_ids": [
         "cn-54b33b809559d49dbb57"
       ],
-      "status": "verified_today"
+      "review_required": true,
+      "status": "needs_recheck"
     },
     {
       "id": "spdb-jd-261228",
@@ -2502,7 +2505,7 @@
       "product_ids": [
         "cn-ffb0947f95d8a80698e2"
       ],
-      "status": "verified_today"
+      "status": "expired"
     },
     {
       "id": "spdb-yishenghuo-26",
@@ -2542,7 +2545,7 @@
         "cn-0d125c928b6c22a3668d",
         "cn-877060b54d1e54b14422"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "ceb-hn-2602",
@@ -2647,7 +2650,7 @@
       "product_ids": [
         "cn-76bbe5b0304a55dea204"
       ],
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "cmb-life-fee-2607",
@@ -2682,7 +2685,7 @@
       "product_ids": [
         "cn-5dfcad64e936f8629a38"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "cmb-classic-chip-2609",
@@ -2731,7 +2734,7 @@
         "cn-256173401892dbbdf47b",
         "cn-afc046672d7de416b23e"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-taobao-autopay-2610",
@@ -2766,7 +2769,7 @@
       "checked_at": "2026-12-28T11:25:51+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-wx-first-2612",
@@ -2799,7 +2802,7 @@
       "checked_at": "2026-12-28T11:25:54+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-pdd-tier-2612",
@@ -2834,7 +2837,7 @@
       "checked_at": "2026-12-28T11:26:55+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-pdd-first-2701",
@@ -2869,7 +2872,7 @@
       "checked_at": "2026-12-28T11:26:55+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-invited-points-27q1",
@@ -2921,7 +2924,7 @@
       "checked_at": "2026-12-28T11:25:33+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-invited-rebate-27q1",
@@ -2960,7 +2963,7 @@
       "checked_at": "2026-12-28T11:26:29+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-meituan-activate-27q1",
@@ -3007,7 +3010,7 @@
       "checked_at": "2026-12-28T11:26:29+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-meituan-installment-27q1",
@@ -3049,7 +3052,7 @@
       "checked_at": "2026-12-28T11:25:36+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-daily-cashback-27q1",
@@ -3099,7 +3102,7 @@
       "checked_at": "2026-12-28T11:36:34+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "abc-mastercard-pos-2701",
@@ -3188,7 +3191,7 @@
       "checked_at": "2026-12-28T11:27:40+08:00",
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "ccb-bj-4in1-claim-2612",
@@ -3228,7 +3231,7 @@
       "source": "公开规则",
       "eligibility": "个人资格和剩余名额以官方页面为准",
       "product_ids": [],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ctrip-first-2601",
@@ -3270,7 +3273,7 @@
       "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」首次绑定并选本人邮储信用卡，确认优惠后支付",
       "quota": "每日不少于200个名额，0点更新，每人多卡合计限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ctrip-monthly-2601",
@@ -3312,7 +3315,7 @@
       "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
       "quota": "每日不少于200个名额，0点更新，每人每自然月限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-ctrip-spring-2612",
@@ -3354,7 +3357,7 @@
       "channel": "携程旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
       "quota": "两档每日分别不少于50、20个名额，0点更新，每人全期每档限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、途家民宿、组合订单、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-qunar-first-2601",
@@ -3396,7 +3399,7 @@
       "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」首次绑定并选本人邮储信用卡，确认优惠后支付",
       "quota": "每日不少于200个名额，0点更新，每人多卡合计限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-qunar-monthly-2601",
@@ -3438,7 +3441,7 @@
       "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
       "quota": "每日不少于200个名额，0点更新，每人每自然月限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-qunar-spring-2612",
@@ -3480,7 +3483,7 @@
       "channel": "去哪儿旅行 App → 预订酒店、机票、国内火车票、门票、旅游或租车用车 → 收银台「程支付」选本人邮储信用卡，确认优惠后支付",
       "quota": "两档每日分别不少于50、20个名额，0点更新，每人全期每档限1次",
       "conditions": "分享卡、悦享分期卡、外币单标卡不参加。酒店到店付、民宿洋房、12306直购、抢票、保险及后付费等除外。不支持第三方支付或礼品卡，每单仅选一档，不叠加，退款不返次数。",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-taobao-first-autopay-2610",
@@ -3520,7 +3523,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "psbc-opening-gift-2612",
@@ -3567,7 +3570,7 @@
         "cn-bacfad20bd04a569c271",
         "cn-e79c78a1489f2f94de91"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "hxb-ctrip-202607",
@@ -3604,7 +3607,7 @@
       "short_benefit": "满300随机减6至66元",
       "network": "银联",
       "card_requirement": "须为62开头的银联信用卡",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "hxb-monthly-202612",
@@ -3640,7 +3643,7 @@
       "main": true,
       "network": "银联",
       "card_requirement": "限62开头的银联信用卡主卡，卡产品须在活动前已发行",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "hxb-bind-202608",
@@ -3677,7 +3680,7 @@
       "main": true,
       "network": "银联",
       "card_requirement": "2026年1月前开卡的银联或银联双标信用卡主卡，须符合官方首次绑卡条件",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "id": "hxb-gold-2027",
@@ -3713,7 +3716,7 @@
       "product_ids": [
         "cn-bbcd54584fada94444ca"
       ],
-      "status": "upcoming"
+      "status": "needs_recheck"
     },
     {
       "id": "hxb-new-202604",
@@ -3766,7 +3769,7 @@
         "cn-76fb5c9689fd90501059",
         "cn-fd9f69efc200f1844394"
       ],
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "bank": "中信银行",
@@ -3801,7 +3804,7 @@
       "card_requirement": "中信信用卡主卡，持卡超过12个月，非仅持公务卡或蓝卡",
       "deal_type": "积分",
       "short_benefit": "达标加9积分兑券",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "bank": "不限银行卡",
@@ -3843,7 +3846,7 @@
       "card_requirement": "云闪付绑定的62开头银行卡",
       "deal_type": "补贴",
       "short_benefit": "补贴15% 最高500元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "bank": "不限银行卡",
@@ -3877,7 +3880,7 @@
       "conditions": "仅限本会场商户。全部或部分退款、拼好饭、自取、神枪手商品券、使用超级外卖福利或叠叠券页面优惠券的订单不返。预订单须次日23:59前完成",
       "deal_type": "返现",
       "short_benefit": "门店返现 示例最高10元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     },
     {
       "bank": "不限银行卡",
@@ -3911,7 +3914,7 @@
       "conditions": "自取订单不参与。新客三单任务不计抽返现页面订单。多张津贴由平台决定抵扣顺序，部分退款不退津贴",
       "deal_type": "满减",
       "short_benefit": "随机津贴 示例减3.5元",
-      "status": "verified_today"
+      "status": "needs_recheck"
     }
   ],
   "notice": "公开条款不代表个人资格或库存。请按北京时间重算当日状态，过期、未开始或待核验不推送。"
