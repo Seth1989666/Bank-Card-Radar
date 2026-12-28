@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:45:25.302569+08:00",
+  "generated_at": "2026-12-28T14:55:18.051972+08:00",
   "pending_pages": [
     {
       "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/528036.html",
@@ -23,6 +23,48 @@
     }
   ],
   "unverified_leads": [
+    {
+      "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
+    {
+      "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
+    {
+      "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202512/t20251229_387697.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
+    {
+      "title": "美团会员4件套5.2折起活动",
+      "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
+    {
+      "title": "美团外卖天天津贴-下单返现金活动",
+      "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
+    {
+      "title": "美团外卖热烤四件套 5折起活动",
+      "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2026-12-28T14:54:08+08:00"
+    },
     {
       "title": "2026年10月八达岭精奥莱建行信用卡营销活动",
       "url": "https://www3.ccb.com/chn/2026-09/29/article_2026092914201778190.shtml",
@@ -104,48 +146,6 @@
       "title": "2026年二季度“享‘趣’玩•惠游中华”活动",
       "url": "https://www3.ccb.com/chn/2026-04/07/article_2026040716232148380.shtml",
       "bank_or_publisher": "中国建设银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
-      "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
-      "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202512/t20251229_387697.html",
-      "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "美团会员4件套5.2折起活动",
-      "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
-      "bank_or_publisher": "美团",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "美团外卖天天津贴-下单返现金活动",
-      "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
-      "bank_or_publisher": "美团",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-28T00:48:18+08:00"
-    },
-    {
-      "title": "美团外卖热烤四件套 5折起活动",
-      "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
-      "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
       "last_seen": "2026-12-28T00:48:18+08:00"
     },
