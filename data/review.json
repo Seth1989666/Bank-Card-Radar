@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:40:09.962505+08:00",
+  "generated_at": "2026-12-29T15:23:00.475203+08:00",
   "pending_pages": [
     {
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
@@ -889,53 +889,144 @@
   ],
   "unverified_leads": [
     {
+      "title": "2026年12月-2027年3月邮储银行信用卡支付宝积分抵现活动",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499475.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "中国邮政储蓄银行信用卡中心 2027年1-3月新客开卡礼营销活动方案",
+      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261228_499157.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "中石油加油买单满200元立减15元",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/zsyjymd20261229.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "中石化加油买单满200元立减15元",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/zshjymd20261229.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "尊然白金卡，新客达标免年费！（2027年一季度）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/zrbjkxkdb20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "天天返现-周末惊喜（2027年1月）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/zmjx20261229.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "微信五倍积分月包（2027年1季度）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/wxwbjfyb20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "微信五倍积分年包（2027年1季度）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/wxwbjfnb20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "石化钱包与加油卡满500元立减至高88元",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/shqbyjyk20261229.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "石化农行日-周五消费赠双倍积分",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/shnhr20261229.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "东航出行享2倍积分（2027年1月-3月）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ebjf20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "多渠道五倍积分月包（2027年1季度）",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/dqdwbjfyb20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
+      "title": "邀约专享，消费达标享航空里程特惠兑换",
+      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/cyzx20261228.htm",
+      "bank_or_publisher": "中国农业银行",
+      "first_seen": "2026-12-29T15:21:40+08:00",
+      "last_seen": "2026-12-29T15:21:40+08:00"
+    },
+    {
       "title": "2027年1月至3月邮储信用卡“越刷越精彩，万元享好礼”大额达标营销活动",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261228_499155.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-29T06:38:59+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202512/t20251229_387697.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "美团会员4件套5.2折起活动",
       "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "美团外卖天天津贴-下单返现金活动",
       "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "美团外卖热烤四件套 5折起活动",
       "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-29T06:38:59+08:00"
+      "last_seen": "2026-12-29T15:21:40+08:00"
     },
     {
       "title": "2026年10月八达岭精奥莱建行信用卡营销活动",
