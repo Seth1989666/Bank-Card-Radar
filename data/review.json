@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:08:23.748510+08:00",
+  "generated_at": "2026-12-30T14:47:35.011896+08:00",
   "pending_pages": [
     {
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
@@ -597,7 +597,7 @@
         {
           "id": "meituan-sh-digital-26",
           "end": "2026-12-31",
-          "reason": "当日待复核"
+          "reason": "核查来源或条款冲突"
         }
       ]
     },
@@ -893,63 +893,63 @@
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499475.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-29T15:21:40+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "中国邮政储蓄银行信用卡中心 2027年1-3月新客开卡礼营销活动方案",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261228_499157.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-29T15:21:40+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "2027年1月至3月邮储信用卡“越刷越精彩，万元享好礼”大额达标营销活动",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261228_499155.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-29T06:38:59+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202512/t20251229_387697.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "美团会员4件套5.2折起活动",
       "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "美团外卖天天津贴-下单返现金活动",
       "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "美团外卖热烤四件套 5折起活动",
       "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
       "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-30T04:07:20+08:00"
+      "last_seen": "2026-12-30T14:46:26+08:00"
     },
     {
       "title": "中石油加油买单满200元立减15元",

@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T04:08:23.748510+08:00",
+  "generated_at": "2026-12-30T14:47:35.011896+08:00",
   "scan": {
     "registered": 128,
     "attempted": 128,
-    "read": 53,
-    "failed_or_unverified": 75,
+    "read": 55,
+    "failed_or_unverified": 73,
     "skipped": 0,
     "detail_attempts": 16,
-    "detail_read": 6,
+    "detail_read": 3,
     "offer_checks": 97,
-    "offer_checks_read": 48,
-    "review_required": 3
+    "offer_checks_read": 49,
+    "review_required": 4
   },
   "offers": [
     {
@@ -3846,6 +3846,7 @@
       "card_requirement": "云闪付绑定的62开头银行卡",
       "deal_type": "补贴",
       "short_benefit": "补贴15% 最高500元",
+      "review_required": true,
       "status": "needs_recheck"
     },
     {
