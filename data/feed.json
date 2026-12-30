@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generated_at": "2026-12-30T14:47:35.011896+08:00",
+  "generated_at": "2026-12-31T03:42:56.456755+08:00",
   "scan": {
     "registered": 128,
     "attempted": 128,
-    "read": 55,
-    "failed_or_unverified": 73,
+    "read": 53,
+    "failed_or_unverified": 75,
     "skipped": 0,
     "detail_attempts": 16,
-    "detail_read": 3,
+    "detail_read": 10,
     "offer_checks": 97,
-    "offer_checks_read": 49,
-    "review_required": 4
+    "offer_checks_read": 48,
+    "review_required": 6
   },
   "offers": [
     {
@@ -128,6 +128,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
+      "review_required": true,
       "status": "needs_recheck"
     },
     {
@@ -1452,6 +1453,7 @@
         "cn-22161f2e9efc20f8d7cb",
         "cn-6e0ba3e991a10f88cca5"
       ],
+      "review_required": true,
       "status": "needs_recheck"
     },
     {
