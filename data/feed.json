@@ -1,16 +1,16 @@
 {
   "version": 3,
-  "generated_at": "2026-12-31T03:42:56.456755+08:00",
+  "generated_at": "2026-12-31T14:46:06.288131+08:00",
   "scan": {
     "registered": 128,
     "attempted": 128,
-    "read": 53,
-    "failed_or_unverified": 75,
+    "read": 54,
+    "failed_or_unverified": 74,
     "skipped": 0,
     "detail_attempts": 16,
-    "detail_read": 10,
+    "detail_read": 7,
     "offer_checks": 97,
-    "offer_checks_read": 48,
+    "offer_checks_read": 49,
     "review_required": 6
   },
   "offers": [
