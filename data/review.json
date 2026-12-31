@@ -1,626 +1,6 @@
 {
-  "generated_at": "2026-12-31T14:46:06.288131+08:00",
+  "generated_at": "2027-01-01T03:58:41.968640+08:00",
   "pending_pages": [
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202610/t20261023_475224.html",
-      "items": [
-        {
-          "id": "psbc-wx-2611",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202611/t20261118_485941.html",
-      "items": [
-        {
-          "id": "psbc-coffee-2610",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458058.html",
-      "items": [
-        {
-          "id": "psbc-store-2609",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490115.html",
-      "items": [
-        {
-          "id": "psbc-ali-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/kjzfmyq20261214.htm",
-      "items": [
-        {
-          "id": "abc-points-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/cN/CreditCard/Special0ffers/All/zsyjymd20261127.htm",
-      "items": [
-        {
-          "id": "abc-fuel-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.boc.cn/bcservice/bi2/202511/t20251114_25568422.html",
-      "items": [
-        {
-          "id": "boc-fee-2026",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://m.ccb.com/chn/2026-09/22/article_2026092209025541442.shtml",
-      "items": [
-        {
-          "id": "ccb-bj-26q4",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcardapp.bankcomm.com/acsweb/activity/share?actId=20250928094824",
-      "items": [
-        {
-          "id": "bcm-trip-2604",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://market.cmbchina.com/MPage/online/260630151515932/ctfo.html",
-      "items": [
-        {
-          "id": "cmb-visa-26h2",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.ecitic.com/h5/youhui/250530/index.html",
-      "items": [
-        {
-          "id": "citic-kfc-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "citic-watsons-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "citic-hotpot-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "citic-fuel-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "citic-meiyijia-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www3.ccb.com/chn/2026-10/08/article_2026100809480890286.shtml",
-      "items": [
-        {
-          "id": "ccb-bj-666-26q4",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/hdldhg20261221.htm",
-      "items": [
-        {
-          "id": "abc-hotpot-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/cn/PersonalServices/ABCPromotion/National/qnecx20261201.htm",
-      "items": [
-        {
-          "id": "abc-qunar-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ylsjpjn20261223.htm",
-      "items": [
-        {
-          "id": "abc-mobilepay-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/xyksqqb20261222.htm",
-      "items": [
-        {
-          "id": "abc-jd-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ysfcgjdtxjf20261202.htm",
-      "items": [
-        {
-          "id": "abc-transit-2611",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yhhd/202608/t20260831_458064.html",
-      "items": [
-        {
-          "id": "psbc-duoduo-2609",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yhhd/202610/t20261029_479332.html",
-      "items": [
-        {
-          "id": "psbc-snacks-2611",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202612/t20261208_492379.html",
-      "items": [
-        {
-          "id": "psbc-douyin-debit-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202607/t20260727_447304.html",
-      "items": [
-        {
-          "id": "psbc-meituan-hotel-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435966.html",
-      "items": [
-        {
-          "id": "psbc-pdd-debit-2607",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435969.html",
-      "items": [
-        {
-          "id": "psbc-qunar-debit-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202606/t20260629_435970.html",
-      "items": [
-        {
-          "id": "psbc-ctrip-debit-2607",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.ecitic.com/heyue/xieyi500.html",
-      "items": [
-        {
-          "id": "citic-jdmart-2609",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.ecitic.com/heyue/xieyi488.html",
-      "items": [
-        {
-          "id": "citic-cyts-2609",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202607/t20260703_437077.html",
-      "items": [
-        {
-          "id": "psbc-debit-draw-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260819_2.html",
-      "items": [
-        {
-          "id": "cib-pdd-cash-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260819_1.html",
-      "items": [
-        {
-          "id": "cib-pdd-first-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20261116.html",
-      "items": [
-        {
-          "id": "cib-meituan-first-2611",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260707_3.html",
-      "items": [
-        {
-          "id": "cib-jd-first-2607",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260916.html",
-      "items": [
-        {
-          "id": "cib-ali-first-2610",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260930.html",
-      "items": [
-        {
-          "id": "cib-douyin-26q4",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260812.html",
-      "items": [
-        {
-          "id": "cib-douyin-first-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260707.html",
-      "items": [
-        {
-          "id": "cib-bank-douyin-2607",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260812_2.html",
-      "items": [
-        {
-          "id": "cib-vip-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260819.html",
-      "items": [
-        {
-          "id": "cib-didi-first-2608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260707_1.html",
-      "items": [
-        {
-          "id": "cib-bank-didi-2607",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260917.html",
-      "items": [
-        {
-          "id": "cib-ctrip-2609",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20260917_1.html",
-      "items": [
-        {
-          "id": "cib-qunar-2609",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.cib.com.cn/promotion/national/20261008.html",
-      "items": [
-        {
-          "id": "cib-draw-26q4",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.zj.icbc.com.cn/column/796035264404348929.html",
-      "items": [
-        {
-          "id": "icbc-ev-2601",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://www.bj.icbc.com.cn/column/1438058389145272634.html",
-      "items": [
-        {
-          "id": "icbc-guangmang-26",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://www.icbc.com.cn/column/1438058476973998439.html",
-      "items": [
-        {
-          "id": "icbc-shangrila-2602",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://ccc.spdb.com.cn/miniSite/2240/d763c97/tk2.shtml",
-      "items": [
-        {
-          "id": "spdb-yishenghuo-26",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://yghsh.cebbank.com/static/coupon/batch/share/new/528036.html",
-      "items": [
-        {
-          "id": "ceb-hn-2602",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/cn/CreditCard/Special0ffers/All/tbtm20261010.htm",
-      "items": [
-        {
-          "id": "abc-taobao-autopay-2610",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.abchina.com/Cn/PersonalServices/ABCPromotion/National/wxzfsbyh20261027.htm",
-      "items": [
-        {
-          "id": "abc-wx-first-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
-      "items": [
-        {
-          "id": "psbc-ctrip-first-2601",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "psbc-ctrip-monthly-2601",
-          "end": "2027-02-28",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "psbc-ctrip-spring-2612",
-          "end": "2027-02-10",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
-      "items": [
-        {
-          "id": "psbc-qunar-first-2601",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "psbc-qunar-monthly-2601",
-          "end": "2027-02-28",
-          "reason": "当日待复核"
-        },
-        {
-          "id": "psbc-qunar-spring-2612",
-          "end": "2027-02-10",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261201_490108.html",
-      "items": [
-        {
-          "id": "psbc-opening-gift-2612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026120115090934540/index.shtml",
-      "items": [
-        {
-          "id": "hxb-monthly-202612",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026082116423840303/index.shtml",
-      "items": [
-        {
-          "id": "hxb-bind-202608",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026051202580471101/index.shtml",
-      "items": [
-        {
-          "id": "hxb-new-202604",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://creditcard.ecitic.com/jieshao/jieshao06.html",
-      "items": [
-        {
-          "id": "citic-nine-26q4",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://source.meituan.com/flash-sale/national-subsidy-month",
-      "items": [
-        {
-          "id": "meituan-sh-digital-26",
-          "end": "2026-12-31",
-          "reason": "核查来源或条款冲突"
-        }
-      ]
-    },
-    {
-      "url": "https://source.meituan.com/food-delivery/xindian-shichi-fanxian",
-      "items": [
-        {
-          "id": "meituan-new-store-2610",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
-    {
-      "url": "https://source.meituan.com/food-delivery/tiantian-jintie-fanxian",
-      "items": [
-        {
-          "id": "meituan-allowance-2610",
-          "end": "2026-12-31",
-          "reason": "当日待复核"
-        }
-      ]
-    },
     {
       "url": "https://www.abchina.com/CN/PERSONALSERVICES/ABCPromotion/National/ddzfjtmj20261228.htm",
       "items": [
@@ -667,6 +47,36 @@
         {
           "id": "abc-invited-draw-2701",
           "end": "2027-01-31",
+          "reason": "当日待复核"
+        }
+      ]
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391833.html",
+      "items": [
+        {
+          "id": "psbc-ctrip-monthly-2601",
+          "end": "2027-02-28",
+          "reason": "当日待复核"
+        },
+        {
+          "id": "psbc-ctrip-spring-2612",
+          "end": "2027-02-10",
+          "reason": "当日待复核"
+        }
+      ]
+    },
+    {
+      "url": "https://www.psbc.com/cn/grfw/yhhd/202601/t20260116_391831.html",
+      "items": [
+        {
+          "id": "psbc-qunar-monthly-2601",
+          "end": "2027-02-28",
+          "reason": "当日待复核"
+        },
+        {
+          "id": "psbc-qunar-spring-2612",
+          "end": "2027-02-10",
           "reason": "当日待复核"
         }
       ]
@@ -737,12 +147,12 @@
         {
           "id": "psbc-wanda-mall-2611",
           "end": "2027-03-31",
-          "reason": "当日待复核"
+          "reason": "核查来源或条款冲突"
         },
         {
           "id": "psbc-wanda-parking-2611",
           "end": "2027-03-31",
-          "reason": "当日待复核"
+          "reason": "核查来源或条款冲突"
         }
       ]
     },
@@ -893,63 +303,98 @@
       "url": "https://creditcard.hxb.com.cn/creditcard/ykyh/ykyhhd/2026123113014135005/index.shtml",
       "bank_or_publisher": "华夏银行",
       "first_seen": "2026-12-31T14:45:03+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡京东支付享大促满减优惠",
       "url": "https://www.psbc.com/cn/grfw/yhhd/202612/t20261229_499515.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡绑定京东支付，信用卡积分当钱花",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499512.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡绑定京东支付享福利",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499510.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡绑定拼多多享优惠 首绑立减5元",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499501.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡绑定抖音支付享优惠 最高立减50元",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499493.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡绑定抖音支付享优惠 首绑立减5元",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499491.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "2027年支付宝年货节 支付“天天减”",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499489.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "邮储信用卡 周六5折 ——麦当劳天天立减，喜欢您来！",
       "url": "https://www.psbc.com/cn/grfw/xyk/tyhd/qgthhd/202612/t20261229_499487.html",
       "bank_or_publisher": "中国邮政储蓄银行",
       "first_seen": "2026-12-31T03:41:45+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
+      "last_seen": "2027-01-01T03:57:51+08:00"
+    },
+    {
+      "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2027-01-01T03:57:51+08:00"
+    },
+    {
+      "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
+      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
+      "bank_or_publisher": "中国邮政储蓄银行",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2027-01-01T03:57:51+08:00"
+    },
+    {
+      "title": "美团会员4件套5.2折起活动",
+      "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2027-01-01T03:57:51+08:00"
+    },
+    {
+      "title": "美团外卖天天津贴-下单返现金活动",
+      "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2027-01-01T03:57:51+08:00"
+    },
+    {
+      "title": "美团外卖热烤四件套 5折起活动",
+      "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
+      "bank_or_publisher": "美团",
+      "first_seen": "2026-12-28T00:44:47+08:00",
+      "last_seen": "2027-01-01T03:57:51+08:00"
     },
     {
       "title": "2027年1月至3月邮储信用卡“越刷越精彩，万元享好礼”大额达标营销活动",
@@ -959,44 +404,9 @@
       "last_seen": "2026-12-31T14:45:03+08:00"
     },
     {
-      "title": "中国邮政储蓄银行借记卡支付达标享好礼活动细则",
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260313_404502.html",
-      "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
-    },
-    {
-      "title": "中国邮政储蓄银行借记卡去哪儿首绑立减6元活动细则",
-      "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202603/t20260310_403868.html",
-      "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
-    },
-    {
       "title": "中国邮政储蓄银行借记卡春运去哪儿满减活动细则",
       "url": "https://www.psbc.com/cn/grfw/yxk/jjkyhhd/202512/t20251229_387697.html",
       "bank_or_publisher": "中国邮政储蓄银行",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
-    },
-    {
-      "title": "美团会员4件套5.2折起活动",
-      "url": "https://source.meituan.com/meituan-member/4pc-set-52off",
-      "bank_or_publisher": "美团",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
-    },
-    {
-      "title": "美团外卖天天津贴-下单返现金活动",
-      "url": "https://source.meituan.com/food-delivery/tiantian-jintie-rebate",
-      "bank_or_publisher": "美团",
-      "first_seen": "2026-12-28T00:44:47+08:00",
-      "last_seen": "2026-12-31T14:45:03+08:00"
-    },
-    {
-      "title": "美团外卖热烤四件套 5折起活动",
-      "url": "https://source.meituan.com/food-delivery/hot-roast-4pc-half-price",
-      "bank_or_publisher": "美团",
       "first_seen": "2026-12-28T00:44:47+08:00",
       "last_seen": "2026-12-31T14:45:03+08:00"
     },
